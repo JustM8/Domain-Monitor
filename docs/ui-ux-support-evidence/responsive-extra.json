@@ -1,0 +1,338 @@
+[
+  {
+    "name": "tickets",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Звернення · Портал керування",
+    "width": 2560
+  },
+  {
+    "name": "tickets",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Звернення · Портал керування",
+    "width": 1440
+  },
+  {
+    "name": "tickets",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Звернення · Портал керування",
+    "width": 1024
+  },
+  {
+    "name": "tickets",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Звернення · Портал керування",
+    "width": 768
+  },
+  {
+    "name": "ticket",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Звернення · Портал керування",
+    "width": 2560
+  },
+  {
+    "name": "ticket",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Звернення · Портал керування",
+    "width": 1440
+  },
+  {
+    "name": "ticket",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Звернення · Портал керування",
+    "width": 1024
+  },
+  {
+    "name": "ticket",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Звернення · Портал керування",
+    "width": 768
+  },
+  {
+    "name": "analytics",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Дашборд підтримки · Портал керування",
+    "width": 2560
+  },
+  {
+    "name": "analytics",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Дашборд підтримки · Портал керування",
+    "width": 1440
+  },
+  {
+    "name": "analytics",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Дашборд підтримки · Портал керування",
+    "width": 1024
+  },
+  {
+    "name": "analytics",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Дашборд підтримки · Портал керування",
+    "width": 768
+  },
+  {
+    "name": "clients",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Клієнти підтримки · Портал керування",
+    "width": 2560
+  },
+  {
+    "name": "clients",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Клієнти підтримки · Портал керування",
+    "width": 1440
+  },
+  {
+    "name": "clients",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Клієнти підтримки · Портал керування",
+    "width": 1024
+  },
+  {
+    "name": "clients",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Клієнти підтримки · Портал керування",
+    "width": 768
+  },
+  {
+    "name": "settings",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Налаштування підтримки · Портал керування",
+    "width": 2560
+  },
+  {
+    "name": "settings",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Налаштування підтримки · Портал керування",
+    "width": 1440
+  },
+  {
+    "name": "settings",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Налаштування підтримки · Портал керування",
+    "width": 1024
+  },
+  {
+    "name": "settings",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Налаштування підтримки · Портал керування",
+    "width": 768
+  },
+  {
+    "name": "companies",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Мої компанії · Портал керування",
+    "width": 2560
+  },
+  {
+    "name": "companies",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Мої компанії · Портал керування",
+    "width": 1440
+  },
+  {
+    "name": "companies",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Мої компанії · Портал керування",
+    "width": 1024
+  },
+  {
+    "name": "companies",
+    "overflow": 0,
+    "theme": "light",
+    "title": "Мої компанії · Портал керування",
+    "width": 768
+  },
+  {
+    "name": "tickets",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Звернення · Портал керування",
+    "width": 2560
+  },
+  {
+    "name": "tickets",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Звернення · Портал керування",
+    "width": 1440
+  },
+  {
+    "name": "tickets",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Звернення · Портал керування",
+    "width": 1024
+  },
+  {
+    "name": "tickets",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Звернення · Портал керування",
+    "width": 768
+  },
+  {
+    "name": "ticket",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Звернення · Портал керування",
+    "width": 2560
+  },
+  {
+    "name": "ticket",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Звернення · Портал керування",
+    "width": 1440
+  },
+  {
+    "name": "ticket",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Звернення · Портал керування",
+    "width": 1024
+  },
+  {
+    "name": "ticket",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Звернення · Портал керування",
+    "width": 768
+  },
+  {
+    "name": "analytics",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Дашборд підтримки · Портал керування",
+    "width": 2560
+  },
+  {
+    "name": "analytics",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Дашборд підтримки · Портал керування",
+    "width": 1440
+  },
+  {
+    "name": "analytics",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Дашборд підтримки · Портал керування",
+    "width": 1024
+  },
+  {
+    "name": "analytics",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Дашборд підтримки · Портал керування",
+    "width": 768
+  },
+  {
+    "name": "clients",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Клієнти підтримки · Портал керування",
+    "width": 2560
+  },
+  {
+    "name": "clients",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Клієнти підтримки · Портал керування",
+    "width": 1440
+  },
+  {
+    "name": "clients",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Клієнти підтримки · Портал керування",
+    "width": 1024
+  },
+  {
+    "name": "clients",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Клієнти підтримки · Портал керування",
+    "width": 768
+  },
+  {
+    "name": "settings",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Налаштування підтримки · Портал керування",
+    "width": 2560
+  },
+  {
+    "name": "settings",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Налаштування підтримки · Портал керування",
+    "width": 1440
+  },
+  {
+    "name": "settings",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Налаштування підтримки · Портал керування",
+    "width": 1024
+  },
+  {
+    "name": "settings",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Налаштування підтримки · Портал керування",
+    "width": 768
+  },
+  {
+    "name": "companies",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Мої компанії · Портал керування",
+    "width": 2560
+  },
+  {
+    "name": "companies",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Мої компанії · Портал керування",
+    "width": 1440
+  },
+  {
+    "name": "companies",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Мої компанії · Портал керування",
+    "width": 1024
+  },
+  {
+    "name": "companies",
+    "overflow": 0,
+    "theme": "dark",
+    "title": "Мої компанії · Портал керування",
+    "width": 768
+  }
+]

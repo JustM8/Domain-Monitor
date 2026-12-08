@@ -1,0 +1,116 @@
+[
+  {
+    "accessible": true,
+    "module": "ftp",
+    "overflow": 0,
+    "readOnlyPicker": "false",
+    "removeEnabled": true,
+    "role": "admin",
+    "save": true,
+    "searchVisible": true
+  },
+  {
+    "accessible": true,
+    "module": "hosting",
+    "overflow": 0,
+    "removeEnabled": false,
+    "role": "admin",
+    "save": true,
+    "searchVisible": false
+  },
+  {
+    "accessible": true,
+    "module": "hosting-accounts",
+    "overflow": 0,
+    "readOnlyPicker": "false",
+    "removeEnabled": true,
+    "role": "admin",
+    "save": true,
+    "searchVisible": true
+  },
+  {
+    "accessible": true,
+    "module": "ftp",
+    "overflow": 0,
+    "readOnlyPicker": "true",
+    "removeEnabled": false,
+    "role": "pm",
+    "save": false,
+    "searchVisible": false
+  },
+  {
+    "accessible": true,
+    "module": "hosting",
+    "overflow": 0,
+    "removeEnabled": false,
+    "role": "pm",
+    "save": false,
+    "searchVisible": false
+  },
+  {
+    "accessible": true,
+    "module": "hosting-accounts",
+    "overflow": 0,
+    "readOnlyPicker": "true",
+    "removeEnabled": false,
+    "role": "pm",
+    "save": false,
+    "searchVisible": false
+  },
+  {
+    "accessible": true,
+    "module": "ftp",
+    "overflow": 0,
+    "readOnlyPicker": "false",
+    "removeEnabled": true,
+    "role": "developer",
+    "save": true,
+    "searchVisible": true
+  },
+  {
+    "accessible": true,
+    "module": "hosting",
+    "overflow": 0,
+    "removeEnabled": false,
+    "role": "developer",
+    "save": true,
+    "searchVisible": false
+  },
+  {
+    "accessible": true,
+    "module": "hosting-accounts",
+    "overflow": 0,
+    "readOnlyPicker": "false",
+    "removeEnabled": true,
+    "role": "developer",
+    "save": true,
+    "searchVisible": true
+  },
+  {
+    "accessible": false,
+    "module": "ftp",
+    "overflow": 0,
+    "removeEnabled": false,
+    "role": "manager",
+    "save": false,
+    "searchVisible": false
+  },
+  {
+    "accessible": false,
+    "module": "hosting",
+    "overflow": 0,
+    "removeEnabled": false,
+    "role": "manager",
+    "save": false,
+    "searchVisible": false
+  },
+  {
+    "accessible": false,
+    "module": "hosting-accounts",
+    "overflow": 0,
+    "removeEnabled": false,
+    "role": "manager",
+    "save": false,
+    "searchVisible": false
+  }
+]

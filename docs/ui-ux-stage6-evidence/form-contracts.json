@@ -1,0 +1,38 @@
+[
+  {
+    "name": "ftp-index",
+    "equal": true
+  },
+  {
+    "name": "ftp-add",
+    "equal": true
+  },
+  {
+    "name": "ftp-edit",
+    "equal": true
+  },
+  {
+    "name": "hosting-index",
+    "equal": true
+  },
+  {
+    "name": "hosting-add",
+    "equal": true
+  },
+  {
+    "name": "hosting-edit",
+    "equal": true
+  },
+  {
+    "name": "accounts-index",
+    "equal": true
+  },
+  {
+    "name": "accounts-add",
+    "equal": true
+  },
+  {
+    "name": "accounts-edit",
+    "equal": true
+  }
+]

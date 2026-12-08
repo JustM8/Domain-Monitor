@@ -39,11 +39,15 @@
 
 PM має sites.control, але не sites.write: це важливо для нової форми. Developer може запустити перевірку через маршрут картки з sites.read, хоча не має доступу до розділу моніторингу.
 
+Локальне оновлення Companies, 2026-10-16: company_support_assignments пов’язує компанію, наявний SupportTopic і User; Manager/PM можуть мати кілька напрямів. Admin/PM керують через чинне companies.assign; Profile показує унікальні власні компанії та власні напрями. Неактивні призначення зберігаються; глобальна support_topic_user і робота ботів не змінені. Нова міграція 2026_10_16_000001_replace_company_support_manager_with_assignments.php перевіряє відсутність старих призначень перед видаленням support_manager_id; rollback із новими призначеннями заборонений. FTP-пакет та порядок викладки — deploy-update/DEPLOY.txt; production цим оновленням не змінювався.
+
+Локальні read-only екрани Support/Users: Support → Звернення → «Мої компанії» показує Manager лише власні компанії/напрями; Admin/PM можуть вибрати співробітника або всі компанії. Users → «Перегляд» доступний Admin/PM через users.read без надання PM users.write. Дані Support Clients беруться лише за реальним company_id; зіставлення назв відсутнє. Нові маршрути portal.support.companies.index/show та portal.users.show; міграції не потрібні. Старі Support/Tickets, призначення Companies та permissions не змінено.
+
 ## Основні потоки
 
 1. Створення сайту: SiteController перевіряє дані, шифрує доступи/ключ, створює запис, ревізію та аудит. Команда керування автоматично не відправляється.
 2. Керування: SiteControlService змінює бажаний стан/версію; SiteSyncService надсилає HTTPS-команду та перевіряє збіг підтвердженого стану й версії. Невдала доставка не доводить виконання команди.
-3. Monitoring V2: cron → monitoring:run → MonitorRunner/Heartbeat evaluator → DB claim → HTTP/TCP probe → fenced state/span/Kyiv rollup commit → immutable events → persistent deliveries через Access-бот. Routine success не створює raw row. Monitoring Settings typed; nullable Monitor overrides; UTC DATETIME(6), Europe/Kyiv calendar і display-only preferences. Site checkbox керує primary HTTP relation; старі Monitoring Site columns видаляються cutover migration.
+3. Monitoring V2: cron → monitoring:run → MonitorRunner/Heartbeat evaluator → DB claim → HTTP/TCP probe → fenced state/span/Kyiv rollup commit → immutable events → persistent deliveries через Access-бот. Routine success не створює raw row. Monitoring Settings typed; nullable Monitor overrides; UTC DATETIME(6), Europe/Kyiv calendar і, з 2026-10-06, обов’язкове Kyiv display у всьому порталі. UTC storage збережено; docs/KYIV-TIME-PATCH.md — точковий список файлів. Site checkbox керує primary HTTP relation; старі Monitoring Site columns видаляються cutover migration.
 4. Підтримка: окремий Telegram webhook → inbox/обробник → клієнти, сесії, тікети й повідомлення → сервіс доставки відповідей. Staff-відповіді з Telegram-груп атрибутуються до підтверджених портал-користувачів через `users.telegram_chat_id`; відповідальні за напрям (`support_topic_user`) і фактичні виконавці в аналітиці розділені.
 
 ## Експлуатаційний контекст

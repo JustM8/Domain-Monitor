@@ -68,7 +68,7 @@
                                         {{ $item->hosting?->name ?? __('portal.empty') }}
                                     @endif
                                 </td>
-                                <td>{{ $item->deleted_at }}</td>
+                                <td>{{ \App\Modules\Shared\Support\PortalTime::display($item->deleted_at, 'd.m.Y H:i:s') }}</td>
                                 <td class="text-end">
                                     <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#trashModal" data-trash-title="{{ $item->name ?? $item->title ?? $item->host }}" data-trash-body="{{ e(json_encode($trashPayload, JSON_UNESCAPED_UNICODE)) }}">
                                         {{ __('portal.details') }}

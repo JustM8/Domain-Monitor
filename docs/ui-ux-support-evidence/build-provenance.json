@@ -1,0 +1,145 @@
+{
+  "application_files": 23,
+  "source_files": 18,
+  "build_files": 5,
+  "files": [
+    "resources/js/app.js",
+    "resources/js/portal/support-charts.js",
+    "resources/js/portal/support.js",
+    "resources/sass/app.scss",
+    "resources/sass/portal/_support.scss",
+    "resources/views/portal/support/analytics.blade.php",
+    "resources/views/portal/support/clients/_form.blade.php",
+    "resources/views/portal/support/clients/add.blade.php",
+    "resources/views/portal/support/clients/edit.blade.php",
+    "resources/views/portal/support/clients/index.blade.php",
+    "resources/views/portal/support/companies/assignments.blade.php",
+    "resources/views/portal/support/companies/clients.blade.php",
+    "resources/views/portal/support/companies/index.blade.php",
+    "resources/views/portal/support/companies/show.blade.php",
+    "resources/views/portal/support/index.blade.php",
+    "resources/views/portal/support/settings.blade.php",
+    "resources/views/portal/support/show.blade.php",
+    "resources/views/portal/support/topic-row.blade.php",
+    "public/build/assets/app-BSlP_Tqz.css",
+    "public/build/assets/app-By-MWfOG.js",
+    "public/build/assets/bootstrap-icons-BOrJxbIo.woff",
+    "public/build/assets/bootstrap-icons-BtvjY1KL.woff2",
+    "public/build/manifest.json"
+  ],
+  "protected_files_unchanged": 202,
+  "sources": {
+    "resources/js/app.js": "changed",
+    "resources/js/portal/support-charts.js": "new",
+    "resources/js/portal/support.js": "new",
+    "resources/sass/app.scss": "changed",
+    "resources/sass/portal/_support.scss": "new",
+    "resources/views/portal/support/analytics.blade.php": "changed",
+    "resources/views/portal/support/clients/_form.blade.php": "changed",
+    "resources/views/portal/support/clients/add.blade.php": "changed",
+    "resources/views/portal/support/clients/edit.blade.php": "changed",
+    "resources/views/portal/support/clients/index.blade.php": "changed",
+    "resources/views/portal/support/companies/assignments.blade.php": "changed",
+    "resources/views/portal/support/companies/clients.blade.php": "changed",
+    "resources/views/portal/support/companies/index.blade.php": "changed",
+    "resources/views/portal/support/companies/show.blade.php": "changed",
+    "resources/views/portal/support/index.blade.php": "changed",
+    "resources/views/portal/support/settings.blade.php": "changed",
+    "resources/views/portal/support/show.blade.php": "changed",
+    "resources/views/portal/support/topic-row.blade.php": "new"
+  },
+  "provenance": {
+    "resources/js/app.js": {
+      "sha256": "714554067cefa5eb57f176214baa8927003464075331b22925f3c2835dad46e3",
+      "bytes": 1055
+    },
+    "resources/js/portal/support-charts.js": {
+      "sha256": "81c933eb5a6b6e7898de78e6f7f97cea0928cf337a36807ec27788d3b3bebf92",
+      "bytes": 8352
+    },
+    "resources/js/portal/support.js": {
+      "sha256": "4dc50e1d0eb9d687e10342737838ac5b9e04baa11f1b526174c0a96e153b1d87",
+      "bytes": 5947
+    },
+    "resources/sass/app.scss": {
+      "sha256": "786151210f14c6df3eeae92ba5c8b8303c027f2337dc309659e8c0be71b493bd",
+      "bytes": 350
+    },
+    "resources/sass/portal/_support.scss": {
+      "sha256": "82660ab9d7d2bac0d6d1601290f6843654d1f6ce6084c7073a56c14563340450",
+      "bytes": 14989
+    },
+    "resources/views/portal/support/analytics.blade.php": {
+      "sha256": "79958090cbee7a4d20d8022c9d1746d4ce4999a6fac751203a68b0889502b8c3",
+      "bytes": 9027
+    },
+    "resources/views/portal/support/clients/_form.blade.php": {
+      "sha256": "9e21f48cedf3a35ea848973dd349e121249481403c56b0a2ddaa496470f03dc7",
+      "bytes": 3717
+    },
+    "resources/views/portal/support/clients/add.blade.php": {
+      "sha256": "d34aa4896807027428116d3172ac2fefb75e14a000e7142a6b8f2493b38e53a3",
+      "bytes": 1038
+    },
+    "resources/views/portal/support/clients/edit.blade.php": {
+      "sha256": "af669b77ef0aea5b1e505441bb89836aa70b45a408c59b8c96bf8533be67d41b",
+      "bytes": 1380
+    },
+    "resources/views/portal/support/clients/index.blade.php": {
+      "sha256": "0a9db7e38635fa29e7e9bb3dc57d5e3b79765ec74d3a320f4e79889e23110564",
+      "bytes": 5360
+    },
+    "resources/views/portal/support/companies/assignments.blade.php": {
+      "sha256": "cb5fd05c6345d591c01a9009955b40fc392505faa557f26fe0a8694102e6a1c2",
+      "bytes": 715
+    },
+    "resources/views/portal/support/companies/clients.blade.php": {
+      "sha256": "3ac7d60f0476a94ac81a8f743a58e49c7b71b94e0e448bf2a2de6acdcfc417c7",
+      "bytes": 646
+    },
+    "resources/views/portal/support/companies/index.blade.php": {
+      "sha256": "8ab32012d7f6f947cb07a2b04a33972e88b86d9e1860f80e1fd9b672ea92f0b3",
+      "bytes": 4802
+    },
+    "resources/views/portal/support/companies/show.blade.php": {
+      "sha256": "c66ede4790847130a590ead63c95dd6e207e41b80ffc876cf7eaf19efab28c41",
+      "bytes": 1731
+    },
+    "resources/views/portal/support/index.blade.php": {
+      "sha256": "e077035c40c084de2ccfe630196c5a59c5b89bda83459dcbe838b2a8d7a5f214",
+      "bytes": 10823
+    },
+    "resources/views/portal/support/settings.blade.php": {
+      "sha256": "8819331692edeb1488baf308aa19d85d0fdb4ce9037c4c55496d087885b66229",
+      "bytes": 2657
+    },
+    "resources/views/portal/support/show.blade.php": {
+      "sha256": "3f4cc0211383c796402b4b45d9ad3522e624238aa68bfc210208df9dad1f1955",
+      "bytes": 14391
+    },
+    "resources/views/portal/support/topic-row.blade.php": {
+      "sha256": "03e628a682df3823bcbf394652254ec54bf49efc5a2fa92d965a3b15e4cc3b4f",
+      "bytes": 5765
+    },
+    "public/build/assets/app-BSlP_Tqz.css": {
+      "sha256": "a92cdf11d1800fa30abfd47e6642a557dbc6f56b2db1eaffb21b92d73de473f8",
+      "bytes": 374508
+    },
+    "public/build/assets/app-By-MWfOG.js": {
+      "sha256": "c449f728706730820d90e20cb7771e5b7897b5b9d1acd856379126f16516e48f",
+      "bytes": 352050
+    },
+    "public/build/assets/bootstrap-icons-BOrJxbIo.woff": {
+      "sha256": "bb1de989b83970f6f4e54de1cd974c5cba55b73582da5e1b225a6d0edf029483",
+      "bytes": 176032
+    },
+    "public/build/assets/bootstrap-icons-BtvjY1KL.woff2": {
+      "sha256": "476adf42b40325098fcfa8b36ab3e769186bb4f6ce6a249753e2e1a9c22bf99e",
+      "bytes": 130396
+    },
+    "public/build/manifest.json": {
+      "sha256": "5969303d5f5d53f400007503f46160077ea13ed2562361c5055cd7b505bc9174",
+      "bytes": 679
+    }
+  }
+}

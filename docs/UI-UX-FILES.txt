@@ -1,0 +1,109 @@
+# ADM Portal — точний inventory першої UI-ітерації
+# 2026-10-12. Погоджено: спільна оболонка + Monitoring V2; локальна реалізація.
+# Корінь: D:/OSPanel6/home/adm.chk
+# Порівняння з ui-iteration1-baseline; попередні незакомічені зміни не включено.
+
+[MODIFY]
+docs/UI-UX-FILES.txt
+docs/UI-UX-AUDIT.md
+lang/en/portal.php
+lang/uk/portal.php
+package-lock.json
+package.json
+resources/js/app.js
+resources/js/bootstrap.js
+resources/sass/_variables.scss
+resources/sass/app.scss
+resources/views/layouts/portal.blade.php
+resources/views/portal/monitoring/fields.blade.php
+resources/views/portal/monitoring/index.blade.php
+resources/views/portal/monitoring/settings.blade.php
+resources/views/portal/monitoring/show.blade.php
+
+[CREATE]
+docs/licenses/tailadmin-MIT.txt
+resources/js/portal/charts.js
+resources/js/portal/forms.js
+resources/js/portal/help.js
+resources/js/portal/monitoring.js
+resources/js/portal/shell.js
+resources/js/portal/theme.js
+resources/sass/portal/_components.scss
+resources/sass/portal/_responsive.scss
+resources/sass/portal/_shell.scss
+resources/sass/portal/_tokens.scss
+resources/views/components/monitoring/evidence.blade.php
+resources/views/components/monitoring/status.blade.php
+resources/views/components/ui/alert.blade.php
+resources/views/components/ui/badge.blade.php
+resources/views/components/ui/breadcrumbs.blade.php
+resources/views/components/ui/button.blade.php
+resources/views/components/ui/checkbox.blade.php
+resources/views/components/ui/confirm-dialog.blade.php
+resources/views/components/ui/dropdown.blade.php
+resources/views/components/ui/empty-state.blade.php
+resources/views/components/ui/field-error.blade.php
+resources/views/components/ui/filter-toolbar.blade.php
+resources/views/components/ui/info-help.blade.php
+resources/views/components/ui/info-tooltip.blade.php
+resources/views/components/ui/input.blade.php
+resources/views/components/ui/kpi-card.blade.php
+resources/views/components/ui/loading-state.blade.php
+resources/views/components/ui/modal.blade.php
+resources/views/components/ui/page-header.blade.php
+resources/views/components/ui/pagination.blade.php
+resources/views/components/ui/select.blade.php
+resources/views/components/ui/table.blade.php
+resources/views/components/ui/tabs.blade.php
+resources/views/components/ui/textarea.blade.php
+resources/views/components/ui/toast.blade.php
+resources/views/components/ui/tooltip.blade.php
+resources/views/components/ui/validation-summary.blade.php
+resources/views/layouts/partials/assets.blade.php
+resources/views/layouts/partials/flash.blade.php
+resources/views/layouts/partials/header.blade.php
+resources/views/layouts/partials/legacy-scripts.blade.php
+resources/views/layouts/partials/legacy-styles.blade.php
+resources/views/layouts/partials/notifications.blade.php
+resources/views/layouts/partials/sidebar.blade.php
+resources/views/layouts/partials/theme-bootstrap.blade.php
+resources/views/layouts/partials/user-menu.blade.php
+resources/views/portal/monitoring/help.blade.php
+resources/views/portal/monitoring/presentation-message.blade.php
+tests/Feature/MonitoringUiPresentationTest.php
+tests/Feature/PortalUiContractsTest.php
+docs/UI-UX-IMPLEMENTATION.md
+
+[GENERATE: Vite; ignored build output]
+public/build/manifest.json
+public/build/assets/*
+
+[KEEP: backend / permissions / routes / DB / cron]
+app/**
+routes/**
+database/**
+config/**
+composer.json
+composer.lock
+vite.config.js
+
+[KEEP: legacy content / handlers]
+resources/views/portal/sites/**
+resources/views/portal/support/**
+resources/views/portal/ftp/**
+resources/views/portal/hosting/**
+resources/views/portal/hosting-accounts/**
+resources/views/portal/users/**
+resources/views/portal/dashboard.blade.php
+resources/views/portal/monitoring/options.blade.php
+resources/views/auth/**
+resources/views/layouts/app.blade.php
+resources/views/welcome.blade.php
+public/css/portal-ui.css
+public/js/portal-ui.js
+# Інші portal views також незмінні; нове content styling scoped .monitoring-ui.
+# legacy-styles / legacy-scripts збережено з початкового portal layout.
+# Без глобальної validation.php: Heartbeat API error messages незмінні.
+# Нова package dependency лише bootstrap-icons@1.11.3; інших upgrades немає.
+# Browser fixtures / screenshots / test logs — у task/ui-iteration1-preview, не app.
+# Масовий редизайн інших модулів відкладено до оцінки цієї ітерації.

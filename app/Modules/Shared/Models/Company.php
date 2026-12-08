@@ -23,6 +23,12 @@ class Company extends Model
         'deleted_by',
     ];
 
+    public function supportUsers()
+    {
+        return $this->belongsToMany(\App\Models\User::class, 'company_support_assignments')
+            ->withPivot('support_topic_id')->withTimestamps();
+    }
+
     public function sites()
     {
         return $this->hasMany(\App\Modules\Site\Models\Site::class);

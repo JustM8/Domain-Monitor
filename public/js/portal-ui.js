@@ -24,7 +24,7 @@
    });
    narrow.addEventListener('change', close); close();
   }
-  document.querySelectorAll('.portal-content table').forEach(table => { if (!table.closest('.table-responsive')) { const wrap=document.createElement('div'); wrap.className='table-responsive'; table.before(wrap); wrap.append(table); } });
+  document.querySelectorAll('.portal-content table').forEach(table => { if (!table.closest('[data-ui-table-region]') && !table.closest('.table-responsive')) { const wrap=document.createElement('div'); wrap.className='table-responsive'; table.before(wrap); wrap.append(table); } });
   document.querySelectorAll('form.row[method=GET]').forEach(form => {
    if(form.querySelectorAll('select').length <= 2) return;
    form.classList.add('portal-filter-grid');
@@ -34,6 +34,8 @@
    narrow.addEventListener('change',()=>{panel.open=!narrow.matches;});
   });
   document.querySelectorAll('.portal-content .table-responsive').forEach(wrap=>{
+   if (wrap.closest('[data-ui-table]') || wrap.dataset.portalTableReady === 'true') return;
+   wrap.dataset.portalTableReady = 'true';
    wrap.tabIndex=0; wrap.setAttribute('role','region'); wrap.setAttribute('aria-label','Таблиця з горизонтальним прокручуванням');
    const hint=document.createElement('p'); hint.className='portal-table-hint'; hint.textContent='Прокрутіть таблицю вбік, щоб побачити всі дані та дії.'; wrap.before(hint);
   });

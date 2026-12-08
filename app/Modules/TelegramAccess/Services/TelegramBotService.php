@@ -2,6 +2,7 @@
 
 namespace App\Modules\TelegramAccess\Services;
 
+use App\Models\User;
 use Illuminate\Http\Client\PendingRequest;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Log;
@@ -82,12 +83,25 @@ class TelegramBotService
             return ['ok' => false, 'description' => 'Telegram bot is disabled or chat ID is empty.'];
         }
 
+        $payload = array_merge([
+            'chat_id' => (string) $chatId,
+            'text' => $text,
+            'parse_mode' => 'HTML',
+            'protect_content' => $this->protectContentFor((string) $chatId),
+            'disable_web_page_preview' => true,
+        ], $options);
+        if ($payload['parse_mode'] === null) {
+            unset($payload['parse_mode']);
+        }
+
         if (mb_strlen($text) > 3800) {
             // Plain text chunks avoid broken HTML tags or entities across Telegram's limit.
-            $plain = html_entity_decode(strip_tags($text), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+            $plain = isset($payload['parse_mode']) ? html_entity_decode(strip_tags($text), ENT_QUOTES | ENT_HTML5, 'UTF-8') : $text;
+            unset($payload['parse_mode']);
             $result = ['ok' => true];
             foreach (mb_str_split($plain, 3500) as $chunk) {
-                $result = $this->request('sendMessage', array_merge(['chat_id' => (string) $chatId, 'text' => $chunk, 'protect_content' => true, 'disable_web_page_preview' => true], $options, ['parse_mode' => null]));
+                $payload['text'] = $chunk;
+                $result = $this->request('sendMessage', $payload);
                 if (! ($result['ok'] ?? false)) {
                     return $result;
                 }
@@ -96,13 +110,19 @@ class TelegramBotService
             return $result;
         }
 
-        return $this->request('sendMessage', array_merge([
-            'chat_id' => (string) $chatId,
-            'text' => $text,
-            'parse_mode' => 'HTML',
-            'protect_content' => true,
-            'disable_web_page_preview' => true,
-        ], $options));
+        return $this->request('sendMessage', $payload);
+    }
+
+    private function protectContentFor(string $chatId): bool
+    {
+        // Access linking stores the Telegram user ID from the private chat.
+        if (! preg_match('/\A[1-9][0-9]*\z/', $chatId)) {
+            return true;
+        }
+
+        $user = User::with('role')->where('telegram_chat_id', $chatId)->first();
+
+        return ! ($user && $user->telegramIsLinked() && $user->isAdmin());
     }
 
     public function editMessageText(string|int $chatId, int $messageId, string $text, array $options = []): array

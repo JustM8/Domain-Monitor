@@ -1,0 +1,453 @@
+@media (max-width: 1279.98px) {
+    body.portal-shell-v2 .adm-header-clock {
+        display: none;
+    }
+}
+
+@media (min-width: 1024px) {
+    .monitoring-ui {
+        .adm-monitor-head,
+        .adm-monitor-row {
+            min-width: 880px;
+        }
+    }
+}
+
+@media (max-width: 1023.98px) {
+    .monitoring-ui {
+        .adm-monitor-list {
+            padding: 16px;
+        }
+
+        .adm-monitor-head {
+            display: none;
+        }
+
+        .adm-monitor-row {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+            margin-bottom: 12px;
+            padding: 18px;
+            border: 1px solid var(--adm-border);
+            border-radius: 10px;
+
+            &:last-child {
+                margin-bottom: 0;
+            }
+        }
+
+        .adm-monitor-title {
+            grid-column: 1 / -1;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--adm-border);
+        }
+
+        .adm-monitor-fact {
+            > .adm-monitor-label {
+                display: block;
+                margin-bottom: 5px;
+                color: var(--adm-muted);
+                font-size: 11px;
+                font-weight: 500;
+            }
+
+            &[data-label]::before {
+                display: block;
+                content: attr(data-label);
+                margin-bottom: 5px;
+                color: var(--adm-muted);
+                font-size: 11px;
+                font-weight: 500;
+            }
+
+            &[data-label] > .adm-monitor-label {
+                display: none;
+            }
+        }
+
+        .adm-kpi-grid,
+        .adm-stat-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .adm-detail-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
+@media (max-width: 1023.98px) {
+    body.portal-shell-v2 {
+        --adm-content-padding: 20px;
+
+        .portal-shell {
+            display: block !important;
+        }
+
+        .portal-sidebar {
+            position: fixed;
+            inset: 0 auto 0 0;
+            z-index: 1050;
+            width: min(300px, 86vw);
+            height: 100vh;
+            height: 100dvh;
+            padding: 24px 16px !important;
+            transform: translateX(-105%);
+            visibility: hidden;
+            transition: transform .2s ease, visibility .2s ease;
+
+            .adm-brand {
+                padding-right: 44px;
+            }
+        }
+
+        .portal-topbar,
+        .adm-shell-header {
+            gap: 12px;
+            min-height: 76px;
+        }
+
+        .adm-nav-open,
+        .adm-nav-close,
+        .portal-nav-open,
+        .portal-nav-close {
+            display: inline-flex;
+        }
+
+        .adm-nav-close,
+        .portal-nav-close {
+            position: absolute;
+            top: 20px;
+            right: 12px;
+            width: 44px;
+            height: 44px;
+            min-height: 44px;
+            border: 0;
+            background: transparent;
+            font-size: 19px;
+        }
+
+        .adm-sidebar-toggle,
+        .portal-sidebar-toggle {
+            display: none;
+        }
+
+        .adm-nav-backdrop:not([hidden]),
+        .portal-nav-backdrop:not([hidden]) {
+            display: block;
+            position: fixed;
+            inset: 0;
+            z-index: 1040;
+            border: 0;
+            background: rgba(16, 24, 40, .6);
+            backdrop-filter: blur(2px);
+        }
+
+        &.portal-nav-visible {
+            overflow: hidden;
+
+            .portal-sidebar {
+                transform: translateX(0);
+                visibility: visible;
+                transition: transform .2s ease;
+            }
+        }
+    }
+
+    .monitoring-ui {
+        .adm-chart-wrap {
+            height: 260px;
+        }
+
+        .adm-card,
+        .adm-panel {
+            scroll-margin-top: 96px;
+        }
+    }
+}
+
+@media (max-width: 767.98px) {
+    body.portal-shell-v2 {
+        --adm-content-padding: 16px;
+
+        .portal-topbar,
+        .adm-shell-header {
+            gap: 8px;
+            min-height: 72px;
+            padding-top: 12px !important;
+            padding-bottom: 12px !important;
+
+            > .d-flex {
+                gap: 8px !important;
+            }
+        }
+
+        .adm-header-actions {
+            gap: 6px;
+        }
+
+        .adm-header-title,
+        .portal-topbar .portal-page-title {
+            font-size: 14px;
+        }
+
+        .adm-user-name,
+        .adm-user-chevron,
+        .adm-header-clock,
+        .adm-header-subtitle {
+            display: none;
+        }
+
+        .adm-user-trigger {
+            padding: 3px;
+            gap: 0;
+        }
+
+        .adm-breadcrumbs {
+            font-size: 12px;
+        }
+    }
+
+    .monitoring-ui {
+        .adm-page-header {
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .adm-page-title {
+            font-size: 24px;
+        }
+
+        .adm-page-actions {
+            width: 100%;
+        }
+
+        .adm-kpi-grid,
+        .adm-stat-grid {
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .adm-kpi-card {
+            padding: 16px;
+        }
+
+        .adm-kpi-icon {
+            width: 38px;
+            height: 38px;
+            margin-bottom: 12px;
+            font-size: 19px;
+        }
+
+        .adm-kpi-value {
+            font-size: 26px;
+        }
+
+        .adm-kpi-label {
+            font-size: 12px;
+        }
+
+        .adm-card,
+        .adm-panel {
+            margin-bottom: 20px;
+            scroll-margin-top: 88px;
+        }
+
+        .adm-card-header,
+        .adm-panel-header,
+        .adm-card-body,
+        .adm-panel-body {
+            padding: 18px 16px;
+        }
+
+        .adm-card-header h2,
+        .adm-panel-header h2 {
+            font-size: 17px;
+        }
+
+        .adm-filter-toolbar {
+            align-items: stretch;
+            padding: 16px;
+
+            > .adm-field {
+                flex-basis: 100%;
+            }
+
+            > .adm-button {
+                flex: 1 1 auto;
+            }
+        }
+
+        .adm-monitor-list {
+            padding: 12px;
+        }
+
+        .adm-monitor-row {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px 12px;
+            padding: 16px;
+        }
+
+        .adm-monitor-name {
+            font-size: 15px;
+        }
+
+        .adm-form-grid,
+        .adm-help-grid {
+            grid-template-columns: 1fr;
+            gap: 18px;
+        }
+
+        .adm-form-actions {
+            align-items: stretch;
+
+            > .adm-button {
+                flex: 1 1 160px;
+            }
+        }
+
+        .form-control,
+        .form-select {
+            font-size: 16px !important;
+        }
+
+        .adm-facts,
+        .adm-evidence-grid {
+            gap: 16px;
+        }
+
+        .adm-detail-grid {
+            gap: 20px;
+        }
+
+        .adm-section-nav {
+            gap: 6px;
+            margin-bottom: 20px;
+
+            a {
+                padding: 7px 10px;
+                font-size: 12px;
+            }
+        }
+
+        .adm-chart-wrap {
+            height: 240px;
+        }
+
+        .adm-table {
+            font-size: 12px;
+
+            th,
+            td {
+                padding: 11px 12px;
+            }
+        }
+
+        .adm-empty-state {
+            min-height: 180px;
+            padding: 28px 16px;
+        }
+
+        .adm-pagination {
+            padding: 16px;
+
+            .adm-pagination-summary { margin: 0; }
+
+            .page-link {
+                min-width: 34px;
+                padding: 6px 8px;
+                font-size: 12px;
+            }
+
+            nav > .d-sm-flex {
+                gap: 12px;
+                flex-wrap: wrap;
+            }
+        }
+
+        .adm-help-popover {
+            max-height: min(340px, calc(100dvh - 100px));
+            overflow-y: auto;
+        }
+    }
+}
+
+@media (max-width: 379.98px) {
+    body.portal-shell-v2 {
+        .adm-header-actions {
+            gap: 4px;
+        }
+
+        .adm-theme-switch,
+        .adm-header-icon {
+            width: 38px;
+            height: 42px;
+            flex-basis: 38px;
+        }
+    }
+
+    .monitoring-ui {
+        .adm-kpi-grid,
+        .adm-stat-grid {
+            gap: 10px;
+        }
+
+        .adm-kpi-card {
+            padding: 13px;
+        }
+
+        .adm-kpi-value {
+            font-size: 23px;
+        }
+
+        .adm-facts,
+        .adm-evidence-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .adm-badge {
+            font-size: 11px;
+            padding: 4px 7px;
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body.portal-shell-v2 .portal-sidebar,
+    body.portal-shell-v2 .portal-sidebar .nav-link,
+    .monitoring-ui .adm-monitor-row {
+        transition: none;
+    }
+
+}
+
+@media print {
+    body.portal-shell-v2 {
+        .portal-sidebar,
+        .portal-topbar,
+        .adm-nav-backdrop,
+        .portal-nav-backdrop {
+            display: none !important;
+        }
+
+        .portal-content {
+            padding: 0;
+        }
+    }
+
+    .monitoring-ui {
+        .adm-page-actions,
+        .adm-section-nav,
+        .adm-form-actions,
+        .adm-pagination {
+            display: none !important;
+        }
+
+        .adm-card,
+        .adm-kpi-card {
+            break-inside: avoid;
+            box-shadow: none;
+        }
+    }
+}

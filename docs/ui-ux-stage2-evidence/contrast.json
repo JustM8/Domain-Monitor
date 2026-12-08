@@ -1,0 +1,308 @@
+[
+  {
+    "theme": "dark",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(215, 221, 229)",
+    "font": "10.5px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "#d7dde5",
+    "contrast": 15.363423715943586
+  },
+  {
+    "theme": "dark",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(255, 255, 255)",
+    "font": "10.5px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "#ffffff",
+    "contrast": 21
+  },
+  {
+    "theme": "dark",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(0, 0, 0)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "#000000",
+    "contrast": 21
+  },
+  {
+    "theme": "dark",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(119, 119, 119)",
+    "font": "10.5px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "#777777",
+    "contrast": 4.68949989000882
+  },
+  {
+    "theme": "dark",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(100, 116, 139)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "#64748b",
+    "contrast": 4.758842787868666
+  },
+  {
+    "theme": "dark",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(70, 95, 255)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "#465fff",
+    "contrast": 4.837258711782667
+  },
+  {
+    "theme": "dark",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(255, 0, 0)",
+    "font": "10.5px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "#ff0000",
+    "contrast": 5.252
+  },
+  {
+    "theme": "dark",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(0, 255, 0)",
+    "font": "10.5px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "#00ff00",
+    "contrast": 15.303999999999998
+  },
+  {
+    "theme": "dark",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(0, 0, 255)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "#0000ff",
+    "contrast": 8.592471358428805
+  },
+  {
+    "theme": "dark",
+    "path": "/portal/statuses/add",
+    "background": "rgb(15, 122, 74)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "Можна видаляти",
+    "contrast": 5.380466175915259
+  },
+  {
+    "theme": "dark",
+    "path": "/portal/statuses/add",
+    "background": "rgb(11, 94, 215)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "Прод",
+    "contrast": 5.838896108048675
+  },
+  {
+    "theme": "dark",
+    "path": "/portal/statuses/add",
+    "background": "rgb(243, 199, 66)",
+    "font": "10.5px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "В роботі",
+    "contrast": 13.058976370395813
+  },
+  {
+    "theme": "dark",
+    "path": "/portal/statuses/add",
+    "background": "rgb(193, 18, 31)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "Заблоковано",
+    "contrast": 6.224436119827816
+  },
+  {
+    "theme": "dark",
+    "path": "/portal/statuses/add",
+    "background": "rgb(111, 66, 193)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "Бекап",
+    "contrast": 6.5111464409038255
+  },
+  {
+    "theme": "dark",
+    "path": "/portal/statuses/add",
+    "background": "rgb(215, 221, 229)",
+    "font": "10.5px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "Партнер",
+    "contrast": 15.363423715943586
+  },
+  {
+    "theme": "dark",
+    "path": "/portal/sites/1",
+    "background": "rgb(215, 221, 229)",
+    "font": "12px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "Stage2 light business",
+    "contrast": 15.363423715943586
+  },
+  {
+    "theme": "dark",
+    "path": "/portal/sites/1",
+    "background": "rgb(215, 221, 229)",
+    "font": "12px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "Stage2 light business",
+    "contrast": 15.363423715943586
+  },
+  {
+    "theme": "light",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(215, 221, 229)",
+    "font": "10.5px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "#d7dde5",
+    "contrast": 15.363423715943586
+  },
+  {
+    "theme": "light",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(255, 255, 255)",
+    "font": "10.5px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "#ffffff",
+    "contrast": 21
+  },
+  {
+    "theme": "light",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(0, 0, 0)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "#000000",
+    "contrast": 21
+  },
+  {
+    "theme": "light",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(119, 119, 119)",
+    "font": "10.5px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "#777777",
+    "contrast": 4.68949989000882
+  },
+  {
+    "theme": "light",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(100, 116, 139)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "#64748b",
+    "contrast": 4.758842787868666
+  },
+  {
+    "theme": "light",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(70, 95, 255)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "#465fff",
+    "contrast": 4.837258711782667
+  },
+  {
+    "theme": "light",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(255, 0, 0)",
+    "font": "10.5px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "#ff0000",
+    "contrast": 5.252
+  },
+  {
+    "theme": "light",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(0, 255, 0)",
+    "font": "10.5px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "#00ff00",
+    "contrast": 15.303999999999998
+  },
+  {
+    "theme": "light",
+    "path": "/__stage2-ui-fixture",
+    "background": "rgb(0, 0, 255)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "#0000ff",
+    "contrast": 8.592471358428805
+  },
+  {
+    "theme": "light",
+    "path": "/portal/statuses/add",
+    "background": "rgb(15, 122, 74)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "Можна видаляти",
+    "contrast": 5.380466175915259
+  },
+  {
+    "theme": "light",
+    "path": "/portal/statuses/add",
+    "background": "rgb(11, 94, 215)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "Прод",
+    "contrast": 5.838896108048675
+  },
+  {
+    "theme": "light",
+    "path": "/portal/statuses/add",
+    "background": "rgb(243, 199, 66)",
+    "font": "10.5px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "В роботі",
+    "contrast": 13.058976370395813
+  },
+  {
+    "theme": "light",
+    "path": "/portal/statuses/add",
+    "background": "rgb(193, 18, 31)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "Заблоковано",
+    "contrast": 6.224436119827816
+  },
+  {
+    "theme": "light",
+    "path": "/portal/statuses/add",
+    "background": "rgb(111, 66, 193)",
+    "font": "10.5px",
+    "foreground": "rgb(255, 255, 255)",
+    "text": "Бекап",
+    "contrast": 6.5111464409038255
+  },
+  {
+    "theme": "light",
+    "path": "/portal/statuses/add",
+    "background": "rgb(215, 221, 229)",
+    "font": "10.5px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "Партнер",
+    "contrast": 15.363423715943586
+  },
+  {
+    "theme": "light",
+    "path": "/portal/sites/1",
+    "background": "rgb(215, 221, 229)",
+    "font": "12px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "Stage2 light business",
+    "contrast": 15.363423715943586
+  },
+  {
+    "theme": "light",
+    "path": "/portal/sites/1",
+    "background": "rgb(215, 221, 229)",
+    "font": "12px",
+    "foreground": "rgb(0, 0, 0)",
+    "text": "Stage2 light business",
+    "contrast": 15.363423715943586
+  }
+]

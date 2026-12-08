@@ -171,6 +171,7 @@ class SupportAnalyticsController extends Controller
             ->whereHas('responsibleUsers', fn ($query) => $query->where('users.id', $user->id))
             ->orderBy('sort_order')
             ->get()
+            ->toBase()
             ->map(fn (SupportTopic $topic) => $topic->displayLabel());
 
         $workedTopics = $tickets

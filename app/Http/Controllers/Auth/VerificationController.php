@@ -20,12 +20,14 @@ class VerificationController extends Controller
 
     use VerifiesEmails;
 
-    /**
-     * Where to redirect users after verification.
-     *
-     * @var string
-     */
-    protected $redirectTo = '/portal';
+    protected function redirectTo(): string
+    {
+        $user = auth()->user();
+        $home = $user->portalHome();
+
+        return $home === '/portal/sites' && ! $user->canPortal('sites.read')
+            ? '/portal/profile' : $home;
+    }
 
     /**
      * Create a new controller instance.

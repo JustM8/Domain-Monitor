@@ -1,0 +1,734 @@
+[
+  {
+    "name": "index",
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8796/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": null,
+        "fields": [
+          "search",
+          "status_id",
+          "company_id",
+          "site_type",
+          "environment",
+          "display_mode"
+        ],
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/2/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/3/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/4/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/5/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/6/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/7/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/8/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/9/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/10/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/11/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/12/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/13/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/14/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/15/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/16/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/17/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/18/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/19/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/20/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      }
+    ],
+    "overflow": 0,
+    "title": "Сайти · Портал керування",
+    "width": 1920
+  },
+  {
+    "name": "index",
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8796/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": null,
+        "fields": [
+          "search",
+          "status_id",
+          "company_id",
+          "site_type",
+          "environment",
+          "display_mode"
+        ],
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/2/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/3/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/4/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/5/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/6/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/7/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/8/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/9/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/10/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/11/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/12/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/13/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/14/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/15/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/16/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/17/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/18/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/19/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/20/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      }
+    ],
+    "overflow": 0,
+    "title": "Сайти · Портал керування",
+    "width": 390
+  },
+  {
+    "name": "detail",
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8796/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/sync",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/remote-control",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/enable",
+        "fields": [
+          "_token",
+          "control_reason"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1",
+        "fields": [
+          "_token",
+          "_method"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1",
+        "fields": [
+          "_token",
+          "_method",
+          "name",
+          "url",
+          "site_type",
+          "environment",
+          "remote_control_enabled",
+          "monitoring_enabled",
+          "monitoring_enabled",
+          "display_mode",
+          "embed_origins_text",
+          "admin_url",
+          "admin_login",
+          "admin_password",
+          "status_id",
+          "company_id",
+          "repo_url",
+          "branch",
+          "cms",
+          "version",
+          "note"
+        ],
+        "method": "post"
+      }
+    ],
+    "overflow": 0,
+    "title": "Сайти · Портал керування",
+    "width": 1920
+  },
+  {
+    "name": "detail",
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8796/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/sync",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/remote-control",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/enable",
+        "fields": [
+          "_token",
+          "control_reason"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1",
+        "fields": [
+          "_token",
+          "_method"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1",
+        "fields": [
+          "_token",
+          "_method",
+          "name",
+          "url",
+          "site_type",
+          "environment",
+          "remote_control_enabled",
+          "monitoring_enabled",
+          "monitoring_enabled",
+          "display_mode",
+          "embed_origins_text",
+          "admin_url",
+          "admin_login",
+          "admin_password",
+          "status_id",
+          "company_id",
+          "repo_url",
+          "branch",
+          "cms",
+          "version",
+          "note"
+        ],
+        "method": "post"
+      }
+    ],
+    "overflow": 22,
+    "title": "Сайти · Портал керування",
+    "width": 390
+  },
+  {
+    "name": "add",
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8796/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites",
+        "fields": [
+          "_token",
+          "name",
+          "url",
+          "admin_login",
+          "admin_password",
+          "company_id",
+          "status_id",
+          "site_type",
+          "environment",
+          "remote_control_enabled",
+          "monitoring_enabled",
+          "monitoring_enabled",
+          "display_mode",
+          "embed_origins_text",
+          "admin_url",
+          "repo_url",
+          "branch",
+          "cms",
+          "version",
+          "note"
+        ],
+        "method": "post"
+      }
+    ],
+    "overflow": 0,
+    "title": "Сайти · Портал керування",
+    "width": 1920
+  },
+  {
+    "name": "add",
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8796/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites",
+        "fields": [
+          "_token",
+          "name",
+          "url",
+          "admin_login",
+          "admin_password",
+          "company_id",
+          "status_id",
+          "site_type",
+          "environment",
+          "remote_control_enabled",
+          "monitoring_enabled",
+          "monitoring_enabled",
+          "display_mode",
+          "embed_origins_text",
+          "admin_url",
+          "repo_url",
+          "branch",
+          "cms",
+          "version",
+          "note"
+        ],
+        "method": "post"
+      }
+    ],
+    "overflow": 0,
+    "title": "Сайти · Портал керування",
+    "width": 390
+  },
+  {
+    "name": "edit",
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8796/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/sync",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/remote-control",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/enable",
+        "fields": [
+          "_token",
+          "control_reason"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1",
+        "fields": [
+          "_token",
+          "_method"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1",
+        "fields": [
+          "_token",
+          "_method",
+          "name",
+          "url",
+          "site_type",
+          "environment",
+          "remote_control_enabled",
+          "monitoring_enabled",
+          "monitoring_enabled",
+          "display_mode",
+          "embed_origins_text",
+          "admin_url",
+          "admin_login",
+          "admin_password",
+          "status_id",
+          "company_id",
+          "repo_url",
+          "branch",
+          "cms",
+          "version",
+          "note"
+        ],
+        "method": "post"
+      }
+    ],
+    "overflow": 0,
+    "title": "Сайти · Портал керування",
+    "width": 1920
+  },
+  {
+    "name": "edit",
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8796/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/check",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/sync",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/remote-control",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1/enable",
+        "fields": [
+          "_token",
+          "control_reason"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1",
+        "fields": [
+          "_token",
+          "_method"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8796/portal/sites/1",
+        "fields": [
+          "_token",
+          "_method",
+          "name",
+          "url",
+          "site_type",
+          "environment",
+          "remote_control_enabled",
+          "monitoring_enabled",
+          "monitoring_enabled",
+          "display_mode",
+          "embed_origins_text",
+          "admin_url",
+          "admin_login",
+          "admin_password",
+          "status_id",
+          "company_id",
+          "repo_url",
+          "branch",
+          "cms",
+          "version",
+          "note"
+        ],
+        "method": "post"
+      }
+    ],
+    "overflow": 22,
+    "title": "Сайти · Портал керування",
+    "width": 390
+  }
+]

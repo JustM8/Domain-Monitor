@@ -1,0 +1,63 @@
+{
+  "applicationFiles": 25,
+  "totalFiles": 26,
+  "stage6Views": [
+    "resources/views/portal/ftp/index.blade.php",
+    "resources/views/portal/ftp/add.blade.php",
+    "resources/views/portal/ftp/edit.blade.php",
+    "resources/views/portal/ftp/fields.blade.php",
+    "resources/views/portal/hosting/index.blade.php",
+    "resources/views/portal/hosting/add.blade.php",
+    "resources/views/portal/hosting/edit.blade.php",
+    "resources/views/portal/hosting/fields.blade.php",
+    "resources/views/portal/hosting-accounts/index.blade.php",
+    "resources/views/portal/hosting-accounts/add.blade.php",
+    "resources/views/portal/hosting-accounts/edit.blade.php",
+    "resources/views/portal/hosting-accounts/fields.blade.php"
+  ],
+  "sharedUi": [
+    "resources/views/components/ui/site-picker.blade.php",
+    "resources/views/components/ui/secret-field.blade.php",
+    "resources/views/layouts/partials/legacy-scripts.blade.php",
+    "resources/js/portal/selectors.js",
+    "resources/js/portal/access-ui.js",
+    "resources/sass/portal/_access.scss",
+    "resources/js/app.js",
+    "resources/sass/app.scss"
+  ],
+  "assets": [
+    "public/build/manifest.json",
+    "public/build/assets/app-DezQGfjS.css",
+    "public/build/assets/app-Di3gLuBC.js",
+    "public/build/assets/bootstrap-icons-BOrJxbIo.woff",
+    "public/build/assets/bootstrap-icons-BtvjY1KL.woff2"
+  ],
+  "protectedAreasUnchanged": true,
+  "sha256": {
+    "resources/views/portal/ftp/index.blade.php": "afdbed4f9c0511f1a3260489484e931c1aa7d4ccbf8e1b400ba916102b09847a",
+    "resources/views/portal/ftp/add.blade.php": "f222480093b9b5e842b122905f130678241a09c80910148d5efb8d039c02e18a",
+    "resources/views/portal/ftp/edit.blade.php": "c6f62a646f289774ab70633b4b3a2332b3d811098b4dee95d9025aede90d3d31",
+    "resources/views/portal/ftp/fields.blade.php": "f71ef026898896c428ff2dca34ea24b763c9f4cdfed79739391271a49ff6492c",
+    "resources/views/portal/hosting/index.blade.php": "a90141bc4724fbf93d62fd5166fea5703d561e13c11b1214091c24cf999b1e0f",
+    "resources/views/portal/hosting/add.blade.php": "9d485f17df506e9b2134dcb87c9ad5fe0dca401cba1ef66a60fba2c47a8daa05",
+    "resources/views/portal/hosting/edit.blade.php": "0e554d3a8c60a8674e04733216a37680e90e2662616f1755ca007b2bd9f602fa",
+    "resources/views/portal/hosting/fields.blade.php": "2f836e3e405d3c6570003cc825a8fd33760f71c49d3df5b1be84f5194e509dd2",
+    "resources/views/portal/hosting-accounts/index.blade.php": "2bc00f5703b5c4ff6975bfda8034a2c1168dd2470edd57461ff69b0db94e6056",
+    "resources/views/portal/hosting-accounts/add.blade.php": "9e088b9cdd61e095094ca15f91234ef63c17bee5367bca333614614b7f86867b",
+    "resources/views/portal/hosting-accounts/edit.blade.php": "8946b3e49582674effe4940dd25bd3cae22b9d6cf405a7339da83ea4b0bd27e7",
+    "resources/views/portal/hosting-accounts/fields.blade.php": "a9c486eefbb72a5f69c6daa076e39ec9717700f66addcd8cbd86a8bfb85db6ce",
+    "resources/views/components/ui/site-picker.blade.php": "d8887176c38f4d049940a4c5a4f6c0b7e65407a9de487bffcd25d9fccc56b140",
+    "resources/views/components/ui/secret-field.blade.php": "ea3a30f7efe062cd22fd1671a25b68b1393a21bc786437ce8a340020c601d3cd",
+    "resources/views/layouts/partials/legacy-scripts.blade.php": "ea6dced55ea4e33929c0ab20439dbaf44dddbc775f06eea92247b2c1e13d28c2",
+    "resources/js/portal/selectors.js": "80889dd31a57bd8d2b43b21cef15bba3f0ac5e985bad3d01a609738d95ed2cd6",
+    "resources/js/portal/access-ui.js": "66c7b66b47d01bd0cea123bd4c41d7e9a60d23f32fa98821f4cd5084ae5f25ec",
+    "resources/sass/portal/_access.scss": "f7f215ad577a51508308ca596b797981c254470dd8b291022f06c7544671e30f",
+    "resources/js/app.js": "82305801472bf0526f0ba1ac20dad60cbe785c8b0d882ef8df7be5fa508ae658",
+    "resources/sass/app.scss": "075f2bdba7ef4e3eac12fc4080063193031cbb185f1f0324177cc065a2920fbf",
+    "public/build/manifest.json": "b3f0f00302910ce4890b8a805d58291690a1743e6a91d451d43d488a77bb388e",
+    "public/build/assets/app-DezQGfjS.css": "c6cdfae08f747de9a5bb161b0c7111807c0b065e6b30542a2fac3492ea12464e",
+    "public/build/assets/app-Di3gLuBC.js": "b2e90ae2e893bc38b994e4f8003c36a641992336620a3c3ed15601ab94c1bbf7",
+    "public/build/assets/bootstrap-icons-BOrJxbIo.woff": "bb1de989b83970f6f4e54de1cd974c5cba55b73582da5e1b225a6d0edf029483",
+    "public/build/assets/bootstrap-icons-BtvjY1KL.woff2": "476adf42b40325098fcfa8b36ab3e769186bb4f6ce6a249753e2e1a9c22bf99e"
+  }
+}

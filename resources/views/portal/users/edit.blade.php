@@ -84,7 +84,7 @@
 
                 <div class="col-md-6">
                     <label class="form-label">{{ __('portal.email_verification') }}</label>
-                    <input @readonly(! auth()->user()->canPortal('users.write')) class="form-control" value="{{ $user->email_verified_at?->format('d.m.Y H:i') ?? __('portal.not_verified') }}" readonly>
+                    <input @readonly(! auth()->user()->canPortal('users.write')) class="form-control" value="{{ \App\Modules\Shared\Support\PortalTime::display($user->email_verified_at, 'd.m.Y H:i', __('portal.not_verified')) }}" readonly>
                 </div>
                 <div class="col-md-6">
                     <label class="form-label">{{ __('portal.new_password') }}</label>
@@ -122,8 +122,8 @@
         <div class="portal-card p-4 h-100">
             <h3 class="h5 mb-3">{{ __('portal.user_card') }}</h3>
             <div class="vstack gap-3">
-                <div><div class="portal-soft small">{{ __('portal.last_login') }}</div><div class="fw-semibold">{{ $user->last_login_at?->format('d.m.Y H:i') ?? __('portal.empty') }}</div></div>
-                <div><div class="portal-soft small">{{ __('portal.created_at') }}</div><div class="fw-semibold">{{ $user->created_at?->format('d.m.Y H:i') ?? __('portal.empty') }}</div></div>
+                <div><div class="portal-soft small">{{ __('portal.last_login') }}</div><div class="fw-semibold">{{ \App\Modules\Shared\Support\PortalTime::display($user->last_login_at, 'd.m.Y H:i', __('portal.empty')) }}</div></div>
+                <div><div class="portal-soft small">{{ __('portal.created_at') }}</div><div class="fw-semibold">{{ \App\Modules\Shared\Support\PortalTime::display($user->created_at, 'd.m.Y H:i', __('portal.empty')) }}</div></div>
                 <div><div class="portal-soft small">{{ __('portal.account_status') }}</div><div><span class="badge rounded-pill text-bg-{{ $user->is_active ? 'success' : 'danger' }}">{{ $user->is_active ? __('portal.active') : __('portal.disabled') }}</span></div></div>
                 <div><div class="portal-soft small">{{ __('portal.role') }}</div><div class="fw-semibold">{{ $user->role?->label ?? __('portal.empty') }}</div></div>
             </div>
@@ -158,11 +158,11 @@
                     </div>
                     <div class="small">
                         <span class="portal-soft">{{ __('portal.telegram_link_requested_at') }}:</span>
-                        <span class="fw-semibold">{{ $user->telegram_link_requested_at?->format('d.m.Y H:i') ?? __('portal.empty') }}</span>
+                        <span class="fw-semibold">{{ \App\Modules\Shared\Support\PortalTime::display($user->telegram_link_requested_at, 'd.m.Y H:i', __('portal.empty')) }}</span>
                     </div>
                     <div class="small">
                         <span class="portal-soft">{{ __('portal.telegram_verified_at') }}:</span>
-                        <span class="fw-semibold">{{ $user->telegram_verified_at?->format('d.m.Y H:i') ?? __('portal.empty') }}</span>
+                        <span class="fw-semibold">{{ \App\Modules\Shared\Support\PortalTime::display($user->telegram_verified_at, 'd.m.Y H:i', __('portal.empty')) }}</span>
                     </div>
                 </div>
 

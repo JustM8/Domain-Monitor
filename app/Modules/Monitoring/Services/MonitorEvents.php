@@ -33,7 +33,9 @@ final class MonitorEvents
         $site = DB::table('sites')->where('id', $m->site_id)->first();
         $c = json_decode($m->config, true);
         $sequence = ++$s->event_sequence;
-        $snapshot = ['monitor_name' => $m->name, 'site_name' => $site->name, 'target' => self::target($c['url'] ?? $c['hostname'] ?? $site->url),
+        $url = $c['url'] ?? $site->url;
+        $target = str_starts_with($type, 'monitor_') ? (HttpProbe::origin($url) ?? '—') : self::target($url);
+        $snapshot = ['monitor_name' => $m->name, 'site_name' => $site->name, 'target' => $target,
             'timezone' => MonitoringTime::zone($m->site_id), 'transition' => $type] + $details;
         $id = DB::table('monitoring_events')->insertGetId(['monitor_id' => $m->id, 'event_sequence' => $sequence, 'incident_id' => $s->active_incident_id, 'type' => $type,
             'occurred_at' => MonitoringTime::store($at), 'snapshot' => json_encode($snapshot)]);
@@ -48,10 +50,15 @@ final class MonitorEvents
     public function message(object $event): string
     {
         $d = json_decode($event->snapshot, true);
-        $label = ['monitor_down' => '🔴 DOWN', 'monitor_recovered' => '🟢 Відновлено', 'heartbeat_missed' => '🔴 Heartbeat пропущено', 'heartbeat_recovered' => '🟢 Heartbeat відновлено', 'ssl_warning' => '⚠️ SSL warning', 'ssl_critical' => '🔴 SSL critical', 'ssl_renewed' => '🟢 SSL оновлено'][$event->type] ?? $event->type;
+        $label = ['monitor_down' => '🔴 DOWN', 'monitor_reason_changed' => '🔴 DOWN · '.__('portal.monitoring.labels.reason_changed'), 'monitor_recovered' => '🟢 Відновлено', 'heartbeat_missed' => '🔴 Heartbeat пропущено', 'heartbeat_recovered' => '🟢 Heartbeat відновлено', 'ssl_warning' => '⚠️ SSL warning', 'ssl_critical' => '🔴 SSL critical', 'ssl_renewed' => '🟢 SSL оновлено'][$event->type] ?? $event->type;
+        $cause = $d['cause'] ?? '';
+        if ($cause !== '' && in_array($event->type, ['monitor_down', 'monitor_reason_changed', 'monitor_recovered'], true)) {
+            $cause = MonitorRunner::reason($cause);
+        }
 
-        return $label."\n".$d['site_name'].' / '.$d['monitor_name']."\n".$d['target']."\n".MonitoringTime::display($event->occurred_at, $d['timezone']).' '.$d['timezone']."\n".($d['cause'] ?? '')
-            .(isset($d['started_at']) ? "\nIncident start: ".MonitoringTime::display($d['started_at'], $d['timezone']) : '');
+        return $label."\n".$d['site_name'].' / '.$d['monitor_name']."\n".$d['target']."\n".MonitoringTime::display($event->occurred_at).' '.MonitoringTime::CALENDAR."\n".$cause
+            .(isset($d['evidence']['http_status']) ? "\nHTTP ".$d['evidence']['http_status'] : '')
+            .(isset($d['started_at']) ? "\nIncident start: ".MonitoringTime::display($d['started_at']) : '');
     }
 
     public function deliver(int $limit = 20, ?float $budget = null): int
@@ -75,7 +82,8 @@ final class MonitorEvents
             $event = DB::table('monitoring_events')->where('id', $d->event_id)->first();
             $m = DB::table('monitoring_monitors')->where('id', $event->monitor_id)->first();
             $u = User::with('role')->find($d->user_id);
-            $allowed = $u && $u->canPortal('monitoring.read') && $u->canUseAccessBot() && $u->telegramIsLinked() && $m->enabled && DB::table('sites')->where('id', $m->site_id)->whereNull('deleted_at')->exists() && in_array((int) $u->id, $this->recipients($m), true);
+            $allowed = $u && $u->canPortal('monitoring.read') && $u->canUseAccessBot() && $u->telegramIsLinked() && $m
+                && MonitoringEligibility::allows($m) && in_array((int) $u->id, $this->recipients($m), true);
             $ack = DB::table('monitoring_deliveries')->where('id', $d->id)->where('claim_token', $token)->where('status', 'claimed');
             if (! $allowed) {
                 $ack->update(['status' => 'cancelled', 'terminal_at' => $at, 'claim_token' => null]);

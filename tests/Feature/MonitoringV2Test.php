@@ -11,7 +11,6 @@ use App\Modules\Monitoring\Services\MonitoringTime;
 use App\Modules\Monitoring\Services\MonitorManager;
 use App\Modules\Monitoring\Services\MonitorRetention;
 use App\Modules\Monitoring\Services\MonitorRunner;
-use App\Modules\Monitoring\Services\TcpProbe;
 use App\Modules\Shared\Http\OutboundAddressPolicy;
 use App\Modules\Site\Services\SiteMetadataService;
 use Carbon\CarbonImmutable;
@@ -48,7 +47,7 @@ class MonitoringV2Test extends TestCase
 
     private function monitor(): object
     {
-        return app(MonitorManager::class)->primary($this->site());
+        return app(MonitorManager::class)->primary($this->productionSite());
     }
 
     private function state(object $m): object
@@ -61,14 +60,14 @@ class MonitoringV2Test extends TestCase
         return ['up' => $up, 'response_ms' => 120, 'http_status' => $up ? 200 : 503, 'error_kind' => $up ? null : 'http', 'certificate' => null];
     }
 
-    private function tick(object $m, bool $up = true): void
+    private function tick(object $m, bool|array $up = true): void
     {
         $s = $this->state($m);
         CarbonImmutable::setTestNow(MonitoringTime::parse($s->next_due_at)->max(MonitoringTime::now()));
         $runner = app(MonitorRunner::class);
         $c = $runner->claim($m->id);
         $this->assertNotNull($c);
-        $this->assertTrue($runner->commit($c, $this->probeResult($up)));
+        $this->assertTrue($runner->commit($c, is_array($up) ? $up : $this->probeResult($up)));
     }
 
     public function test_1000_healthy_probes_have_compressed_storage_and_no_raw_stream(): void
@@ -112,6 +111,167 @@ class MonitoringV2Test extends TestCase
         $this->assertSame('up', $this->state($m)->availability);
         $this->assertDatabaseHas('monitoring_incidents', ['id' => $incident->id, 'close_reason' => 'recovered']);
         $this->assertSame(2, DB::table('monitoring_events')->count());
+    }
+
+    public function test_migration_moves_partner_and_retires_tcp_without_removing_history(): void
+    {
+        $site = $this->productionSite();
+        $production = $site->status_id;
+        $partner = DB::table('statuses')->insertGetId(['code' => 'partner', 'name' => 'Partner']);
+        $blocked = DB::table('statuses')->insertGetId(['code' => 'blocked', 'name' => 'Blocked']);
+        $other = $this->site(['status_id' => $blocked]);
+        $deleted = $this->site(['status_id' => $partner]);
+        $deleted->delete();
+        DB::table('sites')->where('id', $site->id)->update(['status_id' => $partner]);
+        $before = (array) DB::table('sites')->find($site->id);
+        $at = MonitoringTime::now();
+        $tcp = DB::table('monitoring_monitors')->insertGetId([
+            'site_id' => $site->id, 'name' => 'Old service', 'enabled' => true, 'type' => 'tcp',
+            'config' => '{"hostname":"example.com","port":443}', 'activated_at' => MonitoringTime::store($at),
+        ]);
+        app(MonitorManager::class)->initializeState($tcp, true, $at);
+        DB::table('monitoring_diagnostics')->insert([
+            'monitor_id' => $tcp, 'kind' => 'failed', 'day' => $at->toDateString(),
+            'recorded_at' => MonitoringTime::store($at), 'expires_at' => MonitoringTime::store($at->addDay()), 'evidence' => '{"error_kind":"connect"}',
+        ]);
+        $migration = require database_path('migrations/2026_12_08_000001_update_sites_monitoring_eligibility.php');
+        $migration->up();
+        $migration->up();
+        $this->assertSame(array_replace($before, ['status_id' => $production]), (array) DB::table('sites')->find($site->id));
+        $this->assertDatabaseHas('sites', ['id' => $deleted->id, 'status_id' => $production]);
+        $this->assertDatabaseHas('sites', ['id' => $other->id, 'status_id' => $blocked]);
+        $this->assertDatabaseMissing('statuses', ['code' => 'partner']);
+        $this->assertDatabaseHas('monitoring_monitors', ['id' => $tcp, 'enabled' => false, 'type' => 'tcp']);
+        $this->assertDatabaseHas('monitoring_diagnostics', ['monitor_id' => $tcp, 'kind' => 'failed']);
+        $this->assertNull(app(MonitorRunner::class)->claim($tcp));
+        $this->assertFalse(app(MonitorRunner::class)->manual($tcp)['persisted']);
+        Http::assertNothingSent();
+        $this->actingAs($this->portalUser())->get('/portal/monitoring')->assertOk()->assertDontSee('Old service');
+        $this->get('/portal/monitoring/monitors/'.$tcp)->assertOk()->assertSee('Old service')->assertDontSee('#settings');
+        $this->post('/portal/monitoring/monitors', ['site_id' => $site->id, 'type' => 'tcp', 'enabled' => 1, 'name' => 'Retired'])->assertSessionHasErrors('type');
+    }
+
+    public function test_site_eligibility_fences_checks_and_closes_without_recovery(): void
+    {
+        $site = $this->productionSite(['environment' => 'dev', 'remote_control_enabled' => true]);
+        $primary = app(MonitorManager::class)->primary($site);
+        $secondary = app(MonitorManager::class)->create($site->id, ['name' => 'Extra HTTP', 'type' => 'http', 'enabled' => true, 'config' => []]);
+        $this->tick($primary, false);
+        $this->tick($primary, false);
+        $runner = app(MonitorRunner::class);
+        CarbonImmutable::setTestNow(MonitoringTime::parse($this->state($primary)->next_due_at));
+        $claim = $runner->claim($primary->id);
+        $changes = app(SiteMetadataService::class);
+        $changes->update($site, ['status_id' => null]);
+        $this->assertNull($this->state($secondary)->period_id);
+        $this->assertSame('site_ineligible', $runner->probe($claim['monitor'], $claim['effective'])['error_kind']);
+        $this->assertFalse($runner->commit($claim, $this->probeResult()));
+        $this->assertSame(0, $runner->run());
+        Http::assertNothingSent();
+        $this->assertDatabaseHas('monitoring_incidents', ['monitor_id' => $primary->id, 'close_reason' => 'site_ineligible', 'recovered_at' => null]);
+        $this->assertSame(['monitor_down'], DB::table('monitoring_events')->pluck('type')->all());
+        $this->actingAs($this->portalUser())->get('/portal/monitoring')->assertOk()
+            ->assertViewHas('totals', fn ($totals) => $totals['total'] === 0)
+            ->assertViewHas('siteRows', fn ($rows) => $rows->total() === 0);
+        $this->get('/portal/sites')->assertOk()->assertSee($site->name);
+        $changes->update($site, ['status_id' => $site->status_id, 'monitoring_enabled' => false]);
+        $this->assertNull($this->state($secondary)->next_due_at);
+        $changes->update($site, ['monitoring_enabled' => true]);
+        $this->assertNotNull($this->state($secondary)->next_due_at);
+        $this->assertSame('unknown', $this->state($primary)->availability);
+        $this->assertNull($this->state($primary)->last_observed_at);
+    }
+
+    public function test_http_content_and_redirect_diagnostics_use_the_bounded_response(): void
+    {
+        $cases = [
+            'healthy' => ['<h1>Website</h1><p>Cloudflare maintenance and error reference</p>', null],
+            'spa' => ['<div id="app"></div><script type="module" src="/app.js"></script>', null],
+            'blank' => ['<html><head><title>Site</title></head><body> &nbsp; <!-- empty --> </body></html>', 'empty_content'],
+            'empty' => [" \r\n", 'empty_response'],
+            'fatal' => ['<br /><b>Fatal error</b>: Uncaught Error in index.php on line 5', 'application_error'],
+            'database' => ['<h1>Error establishing a database connection</h1>', 'database_error'],
+            'hosting' => ['<title>Account Suspended</title>', 'hosting_suspended'],
+            'origin' => ['<div id="cf-error-details"><h1>Web server is down</h1></div>', 'cloudflare_error'],
+        ];
+        $responses = [];
+        foreach ($cases as $path => [$html]) {
+            $responses['https://probe.example/'.$path] = Http::response($html);
+        }
+        Http::fake($responses + [
+            'http://probe.example/start*' => Http::response('', 301, ['Location' => 'https://www.probe.example/uk?token=hidden']),
+            'https://www.probe.example/uk*' => Http::response('<h1>Website</h1>'),
+            'https://probe.example/a' => Http::response('', 302, ['Location' => '/b']),
+            'https://probe.example/b' => Http::response('', 302, ['Location' => '/a']),
+            'https://probe.example/hop/*' => fn ($r) => Http::response('', 302, ['Location' => '/hop/'.((int) basename($r->url()) + 1)]),
+            'https://probe.example/foreign' => Http::response('', 302, ['Location' => 'https://brand.example/']),
+            'https://brand.example/' => Http::response('<h1>Brand site</h1>'),
+        ]);
+        $probe = app(\App\Modules\Monitoring\Services\HttpProbe::class);
+        foreach ($cases as $path => [, $reason]) {
+            $result = $probe->run('https://probe.example/'.$path, [], 6);
+            $this->assertSame([$reason === null, $reason, 200], [$result['up'], $result['error_kind'], $result['http_status']], $path);
+        }
+        $redirect = $probe->run('http://probe.example/start?secret=1', [], 6);
+        $this->assertTrue($redirect['up']);
+        $this->assertSame('https://www.probe.example/', $redirect['http_context']['final_url']);
+        $this->assertSame(1, $redirect['http_context']['redirect_count']);
+        $this->assertStringNotContainsString('hidden', json_encode($redirect));
+        $this->assertSame('redirect_loop', $probe->run('https://probe.example/a', [], 6)['error_kind']);
+        $this->assertSame('too_many_redirects', $probe->run('https://probe.example/hop/0', [], 6)['error_kind']);
+        $external = $probe->run('https://probe.example/foreign', [], 6);
+        $this->assertSame([true, 'unexpected_redirect'], [$external['unknown'], $external['error_kind']]);
+        $this->assertTrue($probe->run('https://probe.example/foreign', ['content' => 'Brand site'], 6)['up']);
+    }
+
+    public function test_http_response_inspector_requires_both_s3d_shell_markers(): void
+    {
+        $container = '<div id="js-s3d__wrapper"></div>';
+        $module = '<script type="module" src="/build/assets/s3d/scripts/index-app.js?v=1"></script>';
+        $inspector = app(\App\Modules\Monitoring\Services\HttpResponseInspector::class);
+
+        foreach ([
+            '3D shell' => [$container.$module, [], [null, false]],
+            'empty HTML' => ['<!-- empty -->', [], ['empty_content', false]],
+            'container without module' => [$container, [], ['empty_content', false]],
+            'module without container' => [$module, [], ['empty_content', false]],
+            'filename only in query' => [$container.'<script type="module" src="/other.js?name=index-app.js"></script>', [], ['empty_content', false]],
+            'hosting error takes priority' => ['<h1>Account Suspended</h1>'.$container.$module, [], ['hosting_suspended', false]],
+            'Cloudflare challenge takes priority' => [$container.$module, ['cf-mitigated' => 'challenge'], ['cloudflare_challenge', true]],
+        ] as $case => [$body, $headers, $expected]) {
+            $response = new \Illuminate\Http\Client\Response(new \GuzzleHttp\Psr7\Response(200, $headers, '<html><body>'.$body.'</body></html>'));
+            $this->assertSame($expected, $inspector->inspect($response, [], false), $case);
+        }
+    }
+
+    public function test_inconclusive_http_breaks_confirmation_and_changed_cause_is_reported_once(): void
+    {
+        $m = $this->monitor();
+        Http::fake([
+            'https://evidence.example/challenge' => Http::response('<title>Just a moment</title>', 403, ['cf-mitigated' => 'challenge']),
+            'https://evidence.example/database' => Http::response('<h1>Error establishing a database connection</h1>', 200),
+            'https://evidence.example/hosting' => Http::response('<title>Account Suspended</title>', 200),
+        ]);
+        $probe = app(\App\Modules\Monitoring\Services\HttpProbe::class);
+        $database = $probe->run('https://evidence.example/database', [], 6);
+        $challenge = $probe->run('https://evidence.example/challenge', [], 6);
+        $hosting = $probe->run('https://evidence.example/hosting', [], 6);
+        $this->tick($m, $database);
+        $this->tick($m, $challenge);
+        $this->assertSame(['unknown', 'cloudflare_challenge'], [$this->state($m)->availability, $this->state($m)->error_kind]);
+        $this->tick($m, $database);
+        $this->assertSame(0, DB::table('monitoring_incidents')->count());
+        $this->tick($m, $database);
+        $this->tick($m, $hosting);
+        $this->assertSame(1, DB::table('monitoring_events')->count());
+        $this->tick($m, $hosting);
+        $this->tick($m, $hosting);
+        $this->tick($m);
+        $this->assertSame(1, DB::table('monitoring_incidents')->count());
+        $this->assertSame(['monitor_down', 'monitor_reason_changed', 'monitor_recovered'], DB::table('monitoring_events')->orderBy('id')->pluck('type')->all());
+        $change = DB::table('monitoring_events')->where('type', 'monitor_reason_changed')->first();
+        $this->assertStringContainsString(__('portal.monitoring.causes.hosting_suspended'), app(MonitorEvents::class)->message($change));
+        $this->assertStringContainsString('HTTP 200', app(MonitorEvents::class)->message($change));
     }
 
     public function test_manual_check_is_isolated_and_bounded(): void
@@ -171,7 +331,7 @@ class MonitoringV2Test extends TestCase
         $deadline = $this->state($hb)->deadline_at;
         $this->assertNull($m->custom_interval_seconds);
         $this->assertLessThan(300, MonitoringTime::now()->diffInSeconds(MonitoringTime::parse($this->state($m)->next_due_at)));
-        $data = MonitoringSettings::DEFAULTS + ['tcp_allowed_ports' => [80, 443]];
+        $data = MonitoringSettings::DEFAULTS;
         $data['default_check_interval_seconds'] = 900;
         app(MonitoringSettings::class)->update($data);
         $this->assertSame(900, app(MonitoringSettings::class)->effective($m)['interval']);
@@ -207,7 +367,7 @@ class MonitoringV2Test extends TestCase
 
     public function test_heartbeat_initial_miss_ping_duplicate_rotation_revoke_and_observer_gap(): void
     {
-        $site = $this->site();
+        $site = $this->productionSite();
         $h = app(MonitorHeartbeat::class);
         $m = app(MonitorManager::class)->create($site->id, ['name' => 'DB backup', 'type' => 'heartbeat', 'enabled' => true, 'config' => ['expected_interval_seconds' => 600, 'grace_seconds' => 60]]);
         $this->assertSame('unknown', $this->state($m)->availability);
@@ -242,7 +402,7 @@ class MonitoringV2Test extends TestCase
 
     public function test_heartbeat_https_post_endpoint_and_body_timestamp_is_not_authoritative(): void
     {
-        $site = $this->site();
+        $site = $this->productionSite();
         $m = app(MonitorManager::class)->create($site->id, ['name' => 'Job', 'type' => 'heartbeat', 'enabled' => true, 'config' => ['expected_interval_seconds' => 600, 'grace_seconds' => 60]]);
         $token = app(MonitorHeartbeat::class)->rotate($m->id);
         $this->postJson('/api/monitoring/heartbeat', [], ['Authorization' => 'Bearer '.$token])->assertStatus(400);
@@ -273,37 +433,6 @@ class MonitoringV2Test extends TestCase
         DB::transaction(fn () => $ssl->observe($other, $this->state($other), $cert, MonitoringTime::now()));
         $this->assertSame(0, DB::table('monitoring_events')->where('monitor_id', $other->id)->where('type', 'ssl_warning')->count());
         $this->assertSame(1, DB::table('monitoring_events')->where('monitor_id', $other->id)->where('type', 'ssl_critical')->count());
-    }
-
-    public function test_tcp_all_addresses_must_be_public_pinned_ip_and_port_policy(): void
-    {
-        $tcp = new class extends TcpProbe
-        {
-            public array $ips = [];
-
-            public ?string $connected = null;
-
-            protected function resolve(string $host): array
-            {
-                return $this->ips;
-            }
-
-            protected function connect(string $numeric, int $port, float $timeout): bool
-            {
-                $this->connected = $numeric;
-
-                return true;
-            }
-        };
-        foreach ([['10.1.2.3'], ['127.0.0.1'], ['fc00::1'], ['fe80::1'], ['::1'], ['::ffff:127.0.0.1'], ['169.254.169.254'], ['93.184.216.34', '192.168.1.1']] as $ips) {
-            $tcp->ips = $ips;
-            $this->assertFalse($tcp->run(['hostname' => 'db.example.com', 'port' => 443], 6)['up']);
-            $this->assertNull($tcp->connected);
-        }
-        $tcp->ips = ['93.184.216.34'];
-        $this->assertTrue($tcp->run(['hostname' => 'db.example.com', 'port' => 443], 6)['up']);
-        $this->assertSame('93.184.216.34', $tcp->connected);
-        $this->assertFalse($tcp->run(['hostname' => 'db.example.com', 'port' => 6379], 6)['up']);
     }
 
     public function test_recipient_modes_immutable_snapshot_retry_and_current_eligibility(): void
@@ -350,14 +479,14 @@ class MonitoringV2Test extends TestCase
 
     public function test_pause_url_revision_soft_delete_restore_and_planned_read_only(): void
     {
-        $site = $this->site(['remote_control_enabled' => false]);
+        $site = $this->productionSite(['remote_control_enabled' => false]);
         $m = app(MonitorManager::class)->primary($site);
         $this->tick($m, false);
         $this->tick($m, false);
         $before = $site->fresh()->only(['api_token', 'is_active', 'control_version', 'confirmed_state']);
         app(SiteMetadataService::class)->update($site, ['monitoring_enabled' => false]);
         $this->assertNull($this->state($m)->next_due_at);
-        $this->assertDatabaseHas('monitoring_incidents', ['close_reason' => 'paused']);
+        $this->assertDatabaseHas('monitoring_incidents', ['close_reason' => 'site_ineligible']);
         $this->assertSame(1, DB::table('monitoring_events')->count());
         $this->assertSame($before, $site->fresh()->only(array_keys($before)));
         app(SiteMetadataService::class)->update($site, ['monitoring_enabled' => true]);
@@ -368,7 +497,7 @@ class MonitoringV2Test extends TestCase
         $this->assertSame(false, (bool) $site->fresh()->is_active);
         $site->delete();
         $this->assertNull($this->state($m)->period_id);
-        $settings = MonitoringSettings::DEFAULTS + ['tcp_allowed_ports' => [80, 443]];
+        $settings = MonitoringSettings::DEFAULTS;
         $settings['default_check_interval_seconds'] = 600;
         app(MonitoringSettings::class)->update($settings);
         $this->assertNull($this->state($m)->period_id);
@@ -395,7 +524,7 @@ class MonitoringV2Test extends TestCase
 
     public function test_unchanged_site_checkbox_and_global_interval_leave_custom_observations_intact(): void
     {
-        $site = $this->site();
+        $site = $this->productionSite();
         $m = app(MonitorManager::class)->primary($site);
         $this->tick($m, false);
         $this->tick($m, false);
@@ -405,20 +534,20 @@ class MonitoringV2Test extends TestCase
         $custom = app(MonitorManager::class)->create($site->id, ['name' => 'Custom', 'type' => 'http', 'enabled' => true, 'custom_interval_seconds' => 600, 'config' => []]);
         $this->tick($custom);
         $before = $this->state($custom);
-        $data = MonitoringSettings::DEFAULTS + ['tcp_allowed_ports' => [80, 443]];
+        $data = MonitoringSettings::DEFAULTS;
         $data['default_check_interval_seconds'] = 900;
         app(MonitoringSettings::class)->update($data);
         $this->assertEquals($before, $this->state($custom));
     }
 
-    public function test_display_preference_does_not_change_calendar_or_latency_histogram(): void
+    public function test_legacy_display_preferences_cannot_override_kyiv_or_change_calendar_or_latency_histogram(): void
     {
         $company = \App\Modules\Shared\Models\Company::create(['name' => 'Timezone']);
-        $site = $this->site(['company_id' => $company->id]);
+        $site = $this->productionSite(['company_id' => $company->id]);
         DB::table('monitoring_company_preferences')->insert(['company_id' => $company->id, 'display_timezone' => 'America/New_York']);
-        $this->assertSame('America/New_York', MonitoringTime::zone($site->id));
+        $this->assertSame('Europe/Kyiv', MonitoringTime::zone($site->id));
         DB::table('monitoring_site_preferences')->insert(['site_id' => $site->id, 'display_timezone' => 'Asia/Tokyo']);
-        $this->assertSame('Asia/Tokyo', MonitoringTime::zone($site->id));
+        $this->assertSame('Europe/Kyiv', MonitoringTime::zone($site->id));
         $m = app(MonitorManager::class)->primary($site);
         $this->tick($m);
         $summary = MonitorHistory::summary(app(MonitorHistory::class)->report($m->id));
@@ -430,7 +559,7 @@ class MonitoringV2Test extends TestCase
     public function test_confirmation_retry_can_exceed_short_custom_observation_freshness(): void
     {
         DB::table('monitoring_settings')->where('id', 1)->update(['failure_retry_seconds' => 300]);
-        $site = $this->site();
+        $site = $this->productionSite();
         $m = app(MonitorManager::class)->create($site->id, ['name' => 'Short cadence', 'type' => 'http', 'enabled' => true, 'custom_interval_seconds' => 60, 'config' => []]);
         $this->tick($m, false);
         $this->tick($m, false);
@@ -474,7 +603,7 @@ class MonitoringV2Test extends TestCase
 
     public function test_read_only_verification_baseline_and_credentials(): void
     {
-        $this->site();
+        $this->productionSite();
         $path = storage_path('logs/v2-test-baseline-'.bin2hex(random_bytes(8)).'.json');
         try {
             $this->artisan('monitoring:verify', ['--save' => $path])->assertSuccessful();
@@ -511,7 +640,7 @@ class MonitoringV2Test extends TestCase
         $this->get('/portal/monitoring/monitors/'.$m->id)->assertOk();
         $this->get('/portal/monitoring/settings')->assertOk();
         $this->get('/portal/sites/'.$m->site_id)->assertOk();
-        $data = MonitoringSettings::DEFAULTS + ['tcp_allowed_ports' => '80,443'];
+        $data = MonitoringSettings::DEFAULTS;
         $this->post('/portal/monitoring/settings', $data)->assertRedirect();
         $data['ssl_critical_days'] = 30;
         $this->post('/portal/monitoring/settings', $data)->assertSessionHasErrors('ssl_critical_days');

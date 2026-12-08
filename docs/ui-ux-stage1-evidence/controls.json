@@ -1,0 +1,1322 @@
+[
+  {
+    "path": "/portal/ftp",
+    "width": 2560,
+    "client": 2560,
+    "controls": [
+      {
+        "left": 2056.875,
+        "right": 2316.875,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 2324.875,
+        "right": 2401.09375,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 2409.09375,
+        "right": 2511,
+        "text": "Новий FTP",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/ftp",
+    "width": 1920,
+    "client": 1920,
+    "controls": [
+      {
+        "left": 1416.875,
+        "right": 1676.875,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1684.875,
+        "right": 1761.09375,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1769.09375,
+        "right": 1871,
+        "text": "Новий FTP",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/ftp",
+    "width": 1440,
+    "client": 1440,
+    "controls": [
+      {
+        "left": 936.875,
+        "right": 1196.875,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1204.875,
+        "right": 1281.09375,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1289.09375,
+        "right": 1391,
+        "text": "Новий FTP",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/ftp",
+    "width": 1366,
+    "client": 1366,
+    "controls": [
+      {
+        "left": 862.875,
+        "right": 1122.875,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1130.875,
+        "right": 1207.09375,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1215.09375,
+        "right": 1317,
+        "text": "Новий FTP",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/ftp",
+    "width": 1024,
+    "client": 1024,
+    "controls": [
+      {
+        "left": 520.875,
+        "right": 780.875,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 788.875,
+        "right": 865.09375,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 873.09375,
+        "right": 975,
+        "text": "Новий FTP",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/ftp",
+    "width": 768,
+    "client": 768,
+    "controls": [
+      {
+        "left": 276.875,
+        "right": 536.875,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 544.875,
+        "right": 621.09375,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 629.09375,
+        "right": 731,
+        "text": "Новий FTP",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/ftp",
+    "width": 390,
+    "client": 390,
+    "controls": [
+      {
+        "left": 33,
+        "right": 272.78125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 280.78125,
+        "right": 357,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 33,
+        "right": 134.90625,
+        "text": "Новий FTP",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/ftp",
+    "width": 320,
+    "client": 320,
+    "controls": [
+      {
+        "left": 33,
+        "right": 202.78125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 210.78125,
+        "right": 287,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 33,
+        "right": 134.90625,
+        "text": "Новий FTP",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting",
+    "width": 2560,
+    "client": 2560,
+    "controls": [
+      {
+        "left": 2027.34375,
+        "right": 2287.34375,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 2295.34375,
+        "right": 2371.5625,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 2379.5625,
+        "right": 2511,
+        "text": "Новий хостинг",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting",
+    "width": 1920,
+    "client": 1920,
+    "controls": [
+      {
+        "left": 1387.34375,
+        "right": 1647.34375,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1655.34375,
+        "right": 1731.5625,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1739.5625,
+        "right": 1871,
+        "text": "Новий хостинг",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting",
+    "width": 1440,
+    "client": 1440,
+    "controls": [
+      {
+        "left": 907.34375,
+        "right": 1167.34375,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1175.34375,
+        "right": 1251.5625,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1259.5625,
+        "right": 1391,
+        "text": "Новий хостинг",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting",
+    "width": 1366,
+    "client": 1366,
+    "controls": [
+      {
+        "left": 833.34375,
+        "right": 1093.34375,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1101.34375,
+        "right": 1177.5625,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1185.5625,
+        "right": 1317,
+        "text": "Новий хостинг",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting",
+    "width": 1024,
+    "client": 1024,
+    "controls": [
+      {
+        "left": 329,
+        "right": 589,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 597,
+        "right": 673.21875,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 681.21875,
+        "right": 812.65625,
+        "text": "Новий хостинг",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting",
+    "width": 768,
+    "client": 768,
+    "controls": [
+      {
+        "left": 247.34375,
+        "right": 507.34375,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 515.34375,
+        "right": 591.5625,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 599.5625,
+        "right": 731,
+        "text": "Новий хостинг",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting",
+    "width": 390,
+    "client": 390,
+    "controls": [
+      {
+        "left": 33,
+        "right": 272.78125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 280.78125,
+        "right": 357,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 33,
+        "right": 164.4375,
+        "text": "Новий хостинг",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting",
+    "width": 320,
+    "client": 320,
+    "controls": [
+      {
+        "left": 33,
+        "right": 202.78125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 210.78125,
+        "right": 287,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 33,
+        "right": 164.4375,
+        "text": "Новий хостинг",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting-accounts",
+    "width": 2560,
+    "client": 2560,
+    "controls": [
+      {
+        "left": 1974.28125,
+        "right": 2234.28125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 2242.28125,
+        "right": 2318.5,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 2326.5,
+        "right": 2511,
+        "text": "Новий хостинг-акаунт",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting-accounts",
+    "width": 1920,
+    "client": 1920,
+    "controls": [
+      {
+        "left": 1334.28125,
+        "right": 1594.28125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1602.28125,
+        "right": 1678.5,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1686.5,
+        "right": 1871,
+        "text": "Новий хостинг-акаунт",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting-accounts",
+    "width": 1440,
+    "client": 1440,
+    "controls": [
+      {
+        "left": 854.28125,
+        "right": 1114.28125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1122.28125,
+        "right": 1198.5,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1206.5,
+        "right": 1391,
+        "text": "Новий хостинг-акаунт",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting-accounts",
+    "width": 1366,
+    "client": 1366,
+    "controls": [
+      {
+        "left": 780.28125,
+        "right": 1040.28125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1048.28125,
+        "right": 1124.5,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1132.5,
+        "right": 1317,
+        "text": "Новий хостинг-акаунт",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting-accounts",
+    "width": 1024,
+    "client": 1024,
+    "controls": [
+      {
+        "left": 329,
+        "right": 589,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 597,
+        "right": 673.21875,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 681.21875,
+        "right": 865.71875,
+        "text": "Новий хостинг-акаунт",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting-accounts",
+    "width": 768,
+    "client": 768,
+    "controls": [
+      {
+        "left": 37,
+        "right": 297,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 305,
+        "right": 381.21875,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 389.21875,
+        "right": 573.71875,
+        "text": "Новий хостинг-акаунт",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting-accounts",
+    "width": 390,
+    "client": 390,
+    "controls": [
+      {
+        "left": 33,
+        "right": 272.78125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 280.78125,
+        "right": 357,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 33,
+        "right": 217.5,
+        "text": "Новий хостинг-акаунт",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/hosting-accounts",
+    "width": 320,
+    "client": 320,
+    "controls": [
+      {
+        "left": 33,
+        "right": 202.78125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 210.78125,
+        "right": 287,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 33,
+        "right": 217.5,
+        "text": "Новий хостинг-акаунт",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/companies",
+    "width": 2560,
+    "client": 2560,
+    "controls": [
+      {
+        "left": 2026.03125,
+        "right": 2286.03125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 2294.03125,
+        "right": 2370.25,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 2378.25,
+        "right": 2511,
+        "text": "Нова компанія",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/companies",
+    "width": 1920,
+    "client": 1920,
+    "controls": [
+      {
+        "left": 1386.03125,
+        "right": 1646.03125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1654.03125,
+        "right": 1730.25,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1738.25,
+        "right": 1871,
+        "text": "Нова компанія",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/companies",
+    "width": 1440,
+    "client": 1440,
+    "controls": [
+      {
+        "left": 906.03125,
+        "right": 1166.03125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1174.03125,
+        "right": 1250.25,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1258.25,
+        "right": 1391,
+        "text": "Нова компанія",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/companies",
+    "width": 1366,
+    "client": 1366,
+    "controls": [
+      {
+        "left": 832.03125,
+        "right": 1092.03125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1100.03125,
+        "right": 1176.25,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1184.25,
+        "right": 1317,
+        "text": "Нова компанія",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/companies",
+    "width": 1024,
+    "client": 1024,
+    "controls": [
+      {
+        "left": 490.03125,
+        "right": 750.03125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 758.03125,
+        "right": 834.25,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 842.25,
+        "right": 975,
+        "text": "Нова компанія",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/companies",
+    "width": 768,
+    "client": 768,
+    "controls": [
+      {
+        "left": 246.03125,
+        "right": 506.03125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 514.03125,
+        "right": 590.25,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 598.25,
+        "right": 731,
+        "text": "Нова компанія",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/companies",
+    "width": 390,
+    "client": 390,
+    "controls": [
+      {
+        "left": 33,
+        "right": 272.78125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 280.78125,
+        "right": 357,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 33,
+        "right": 165.75,
+        "text": "Нова компанія",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/companies",
+    "width": 320,
+    "client": 320,
+    "controls": [
+      {
+        "left": 33,
+        "right": 202.78125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 210.78125,
+        "right": 287,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 33,
+        "right": 165.75,
+        "text": "Нова компанія",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/users",
+    "width": 2560,
+    "client": 2560,
+    "controls": [
+      {
+        "left": 1999.765625,
+        "right": 2259.765625,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 2267.765625,
+        "right": 2343.984375,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 2351.984375,
+        "right": 2511,
+        "text": "Новий користувач",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/users",
+    "width": 1920,
+    "client": 1920,
+    "controls": [
+      {
+        "left": 1359.765625,
+        "right": 1619.765625,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1627.765625,
+        "right": 1703.984375,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1711.984375,
+        "right": 1871,
+        "text": "Новий користувач",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/users",
+    "width": 1440,
+    "client": 1440,
+    "controls": [
+      {
+        "left": 879.765625,
+        "right": 1139.765625,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1147.765625,
+        "right": 1223.984375,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1231.984375,
+        "right": 1391,
+        "text": "Новий користувач",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/users",
+    "width": 1366,
+    "client": 1366,
+    "controls": [
+      {
+        "left": 805.765625,
+        "right": 1065.765625,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1073.765625,
+        "right": 1149.984375,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1157.984375,
+        "right": 1317,
+        "text": "Новий користувач",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/users",
+    "width": 1024,
+    "client": 1024,
+    "controls": [
+      {
+        "left": 329,
+        "right": 589,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 597,
+        "right": 673.21875,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 681.21875,
+        "right": 840.234375,
+        "text": "Новий користувач",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/users",
+    "width": 768,
+    "client": 768,
+    "controls": [
+      {
+        "left": 37,
+        "right": 297,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 305,
+        "right": 381.21875,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 389.21875,
+        "right": 548.234375,
+        "text": "Новий користувач",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/users",
+    "width": 390,
+    "client": 390,
+    "controls": [
+      {
+        "left": 33,
+        "right": 272.78125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 280.78125,
+        "right": 357,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 33,
+        "right": 192.015625,
+        "text": "Новий користувач",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/users",
+    "width": 320,
+    "client": 320,
+    "controls": [
+      {
+        "left": 33,
+        "right": 202.78125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 210.78125,
+        "right": 287,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 33,
+        "right": 192.015625,
+        "text": "Новий користувач",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/support/clients",
+    "width": 2560,
+    "client": 2560,
+    "controls": [
+      {
+        "left": 1960.671875,
+        "right": 2220.671875,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 2228.671875,
+        "right": 2304.890625,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 2312.890625,
+        "right": 2511,
+        "text": "Новий клієнт підтримки",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/support/clients",
+    "width": 1920,
+    "client": 1920,
+    "controls": [
+      {
+        "left": 1320.671875,
+        "right": 1580.671875,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1588.671875,
+        "right": 1664.890625,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1672.890625,
+        "right": 1871,
+        "text": "Новий клієнт підтримки",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/support/clients",
+    "width": 1440,
+    "client": 1440,
+    "controls": [
+      {
+        "left": 840.671875,
+        "right": 1100.671875,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1108.671875,
+        "right": 1184.890625,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1192.890625,
+        "right": 1391,
+        "text": "Новий клієнт підтримки",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/support/clients",
+    "width": 1366,
+    "client": 1366,
+    "controls": [
+      {
+        "left": 766.671875,
+        "right": 1026.671875,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 1034.671875,
+        "right": 1110.890625,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 1118.890625,
+        "right": 1317,
+        "text": "Новий клієнт підтримки",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/support/clients",
+    "width": 1024,
+    "client": 1024,
+    "controls": [
+      {
+        "left": 329,
+        "right": 589,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 597,
+        "right": 673.21875,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 681.21875,
+        "right": 879.328125,
+        "text": "Новий клієнт підтримки",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/support/clients",
+    "width": 768,
+    "client": 768,
+    "controls": [
+      {
+        "left": 37,
+        "right": 297,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 305,
+        "right": 381.21875,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 389.21875,
+        "right": 587.328125,
+        "text": "Новий клієнт підтримки",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/support/clients",
+    "width": 390,
+    "client": 390,
+    "controls": [
+      {
+        "left": 33,
+        "right": 272.78125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 280.78125,
+        "right": 357,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 33,
+        "right": 231.109375,
+        "text": "Новий клієнт підтримки",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/support/clients",
+    "width": 320,
+    "client": 320,
+    "controls": [
+      {
+        "left": 33,
+        "right": 202.78125,
+        "text": "",
+        "visible": true
+      },
+      {
+        "left": 210.78125,
+        "right": 287,
+        "text": "Знайти",
+        "visible": true
+      },
+      {
+        "left": 33,
+        "right": 231.109375,
+        "text": "Новий клієнт підтримки",
+        "visible": true
+      }
+    ]
+  },
+  {
+    "path": "/portal/sites/1",
+    "width": 2560,
+    "client": 2545,
+    "controls": [
+      {
+        "left": 329,
+        "right": 2247.625,
+        "text": "Проєкт 01 — Інтернет-магазин\n                \n                    Бажаний стан: Активний\n                \n                            \n            https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "visible": true
+      }
+    ],
+    "href": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "url": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  {
+    "path": "/portal/sites/1",
+    "width": 1920,
+    "client": 1905,
+    "controls": [
+      {
+        "left": 329,
+        "right": 1856,
+        "text": "Проєкт 01 — Інтернет-магазин\n                \n                    Бажаний стан: Активний\n                \n                            \n            https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "visible": true
+      }
+    ],
+    "href": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "url": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  {
+    "path": "/portal/sites/1",
+    "width": 1440,
+    "client": 1425,
+    "controls": [
+      {
+        "left": 329,
+        "right": 1376,
+        "text": "Проєкт 01 — Інтернет-магазин\n                \n                    Бажаний стан: Активний\n                \n                            \n            https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "visible": true
+      }
+    ],
+    "href": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "url": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  {
+    "path": "/portal/sites/1",
+    "width": 1366,
+    "client": 1351,
+    "controls": [
+      {
+        "left": 329,
+        "right": 1302,
+        "text": "Проєкт 01 — Інтернет-магазин\n                \n                    Бажаний стан: Активний\n                \n                            \n            https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "visible": true
+      }
+    ],
+    "href": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "url": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  {
+    "path": "/portal/sites/1",
+    "width": 1024,
+    "client": 1009,
+    "controls": [
+      {
+        "left": 329,
+        "right": 960,
+        "text": "Проєкт 01 — Інтернет-магазин\n                \n                    Бажаний стан: Активний\n                \n                            \n            https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "visible": true
+      }
+    ],
+    "href": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "url": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  {
+    "path": "/portal/sites/1",
+    "width": 768,
+    "client": 753,
+    "controls": [
+      {
+        "left": 37,
+        "right": 716,
+        "text": "Проєкт 01 — Інтернет-магазин\n                \n                    Бажаний стан: Активний\n                \n                            \n            https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "visible": true
+      }
+    ],
+    "href": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "url": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  {
+    "path": "/portal/sites/1",
+    "width": 390,
+    "client": 375,
+    "controls": [
+      {
+        "left": 33,
+        "right": 342,
+        "text": "Проєкт 01 — Інтернет-магазин\n                \n                    Бажаний стан: Активний\n                \n                            \n            https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "visible": true
+      }
+    ],
+    "href": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "url": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  {
+    "path": "/portal/sites/1",
+    "width": 320,
+    "client": 305,
+    "controls": [
+      {
+        "left": 33,
+        "right": 272,
+        "text": "Проєкт 01 — Інтернет-магазин\n                \n                    Бажаний стан: Активний\n                \n                            \n            https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "visible": true
+      }
+    ],
+    "href": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "url": "https://stage1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.test/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  }
+]

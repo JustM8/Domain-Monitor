@@ -1,0 +1,294 @@
+[
+  {
+    "case": "neutral-confirm-open",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nArchive fix",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ]
+  },
+  {
+    "case": "neutral-confirm-Tab",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ]
+  },
+  {
+    "case": "neutral-confirm-Tab",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "Скасувати",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ]
+  },
+  {
+    "case": "neutral-confirm-Tab",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "Archive fixture",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ]
+  },
+  {
+    "case": "neutral-confirm-Tab",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ]
+  },
+  {
+    "case": "neutral-confirm-Shift+Tab",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "Archive fixture",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ]
+  },
+  {
+    "case": "neutral-confirm-Shift+Tab",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "Скасувати",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ]
+  },
+  {
+    "case": "neutral-confirm-Shift+Tab",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ]
+  },
+  {
+    "case": "neutral-confirm-Shift+Tab",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "Archive fixture",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ]
+  },
+  {
+    "case": "neutral-cancel-focus-return",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "Archive fixture",
+    "delta": 0,
+    "open": []
+  },
+  {
+    "case": "neutral-escape-focus-return",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "Save fixture",
+    "delta": 0,
+    "open": []
+  },
+  {
+    "case": "neutral-modal-open",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ]
+  },
+  {
+    "case": "neutral-modal-Tab",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ]
+  },
+  {
+    "case": "neutral-modal-Tab",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "Close neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ]
+  },
+  {
+    "case": "neutral-modal-Tab",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ]
+  },
+  {
+    "case": "neutral-modal-Shift+Tab",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "Close neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ]
+  },
+  {
+    "case": "neutral-modal-close-focus-return",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "Open neutral modal",
+    "delta": 0,
+    "open": []
+  },
+  {
+    "case": "readonly-tab-skips-disabled-opens-help",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "",
+    "delta": 0,
+    "open": [],
+    "expanded": "true"
+  },
+  {
+    "case": "help-escape",
+    "expanded": "false"
+  },
+  {
+    "case": "neutral-confirm-submit-original-submitter",
+    "receipt": "[\n    {\n        \"path\": \"\\/__stage2-submit\",\n        \"method\": \"POST\",\n        \"fields\": {\n            \"name\": \"Fixture\",\n            \"readonly\": \"unchanged\",\n            \"intent\": \"archive\"\n        }\n    }\n]"
+  },
+  {
+    "case": "neutral-validation",
+    "activeId": "fixture-validation",
+    "activeTag": "SECTION",
+    "activeText": "Перевірте введені дані\n        \n                            The name field is re",
+    "delta": 0,
+    "open": [],
+    "summary": "Перевірте введені дані\nThe name field is required. <script>unsafe</script>",
+    "invalid": "true"
+  },
+  {
+    "case": "pilot-validation",
+    "activeId": "portal-validation-summary",
+    "activeTag": "SECTION",
+    "activeText": "Перевірте введені дані\n        \n                            The name field is re",
+    "delta": 0,
+    "open": [],
+    "summary": "Перевірте введені дані\nThe name field is required.\nThe port field must be between 1 and 65535.",
+    "fieldError": "The name field is required."
+  },
+  {
+    "case": "monitoring-field-validation",
+    "activeId": "portal-validation-summary",
+    "activeTag": "SECTION",
+    "activeText": "Перевірте введені дані\n        \n                            Поле «Назва монітора",
+    "delta": 0,
+    "open": [],
+    "fieldError": "Поле «Назва монітора» обов’язкове."
+  },
+  {
+    "case": "monitoring-explicit-recipients",
+    "hidden": null
+  },
+  {
+    "case": "monitoring-mute-recipients",
+    "hidden": ""
+  },
+  {
+    "case": "monitoring-confirm-open",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Одноразовий ключ\n        Ключ показується тільки після видачі. Збережіть його в ",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ]
+  },
+  {
+    "case": "monitoring-cancel-focus-return",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "Видати / замінити ключ",
+    "delta": 0,
+    "open": []
+  },
+  {
+    "case": "monitoring-revoke-original-submitter",
+    "receipt": "[\n    {\n        \"path\": \"\\/__stage2-submit\",\n        \"method\": \"POST\",\n        \"fields\": {\n            \"name\": \"Fixture\",\n            \"readonly\": \"unchanged\",\n            \"intent\": \"archive\"\n        }\n    },\n    {\n        \"path\": \"\\/portal\\/monitoring\\/monitors\\/3\\/credential\",\n        \"method\": \"POST\",\n        \"fields\": {\n            \"overlap_seconds\": \"0\",\n            \"revoke\": \"1\"\n        }\n    }\n]"
+  },
+  {
+    "case": "monitoring-issue-double-click",
+    "receipt": "[\n    {\n        \"path\": \"\\/__stage2-submit\",\n        \"method\": \"POST\",\n        \"fields\": {\n            \"name\": \"Fixture\",\n            \"readonly\": \"unchanged\",\n            \"intent\": \"archive\"\n        }\n    },\n    {\n        \"path\": \"\\/portal\\/monitoring\\/monitors\\/3\\/credential\",\n        \"method\": \"POST\",\n        \"fields\": {\n            \"overlap_seconds\": \"0\",\n            \"revoke\": \"1\"\n        }\n    },\n    {\n        \"path\": \"\\/portal\\/monitoring\\/monitors\\/3\\/credential\",\n        \"method\": \"POST\",\n        \"fields\": {\n            \"overlap_seconds\": \"0\"\n        }\n    }\n]"
+  },
+  {
+    "case": "monitoring-30-days",
+    "selected": "true"
+  },
+  {
+    "case": "monitoring-7-days-keyboard",
+    "selected": "true"
+  },
+  {
+    "case": "skip-to-main-keyboard",
+    "activeId": "portal-main",
+    "activeTag": "MAIN",
+    "activeText": "Сайти\n            \n                Портал\n                \n                Сайти",
+    "delta": 0,
+    "open": []
+  },
+  {
+    "case": "support-company-metadata",
+    "title": "Мої компанії · Портал керування",
+    "header": "Мої компанії",
+    "active": [
+      "Звернення"
+    ]
+  },
+  {
+    "case": "missing-confirm-dialog-blocks-submit",
+    "url": "http://127.0.0.1:8789/__stage2-ui-fixture?no_confirm_modal=1",
+    "activeId": "",
+    "activeTag": "BUTTON",
+    "activeText": "Archive fixture",
+    "delta": 0,
+    "open": []
+  }
+]

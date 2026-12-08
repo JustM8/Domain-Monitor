@@ -25,6 +25,7 @@
                 <input name="contact" class="form-control" value="{{ old('contact') }}">
             </div>
         </div>
+        @include('portal.companies.support-manager-field')
         <details class="portal-surface p-3">
             <summary class="fw-semibold">{{ __('portal.additional_fields') }}</summary>
             <div class="mt-3">

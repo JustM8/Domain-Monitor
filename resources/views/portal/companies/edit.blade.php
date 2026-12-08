@@ -24,6 +24,7 @@
                     <label class="form-label">{{ __('portal.note') }}</label>
                     <textarea @readonly(! auth()->user()->canPortal('companies.write')) name="note" class="form-control" rows="4" placeholder="{{ __('portal.note') }}">{{ $company->note }}</textarea>
                 </div>
+                @include('portal.companies.support-manager-field')
                 @can('companies.write')<button class="btn btn-dark">{{ __('portal.save') }}</button>@endcan
             </form>
         </div>

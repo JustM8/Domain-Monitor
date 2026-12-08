@@ -1,0 +1,78 @@
+[
+  {
+    "client": 1905,
+    "collapsed": "false",
+    "controls": [],
+    "delta": 0,
+    "page": 1905,
+    "regions": [
+      {
+        "client": 1527,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1527,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "light",
+    "width": 1920,
+    "wrappers": 0
+  },
+  {
+    "client": 1351,
+    "collapsed": "false",
+    "controls": [],
+    "delta": 0,
+    "page": 1351,
+    "regions": [
+      {
+        "client": 973,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1491,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "light",
+    "width": 1366,
+    "wrappers": 0
+  },
+  {
+    "client": 375,
+    "collapsed": "false",
+    "controls": [],
+    "delta": 0,
+    "page": 375,
+    "regions": [
+      {
+        "client": 309,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1755,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "light",
+    "width": 390,
+    "wrappers": 0
+  },
+  {
+    "client": 305,
+    "collapsed": "false",
+    "controls": [],
+    "delta": 0,
+    "page": 305,
+    "regions": [
+      {
+        "client": 239,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1755,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "light",
+    "width": 320,
+    "wrappers": 0
+  }
+]

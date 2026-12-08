@@ -58,3 +58,14 @@ body.portal-body[data-theme="light"] { --portal-bg: #f3f5f8; --portal-surface: #
  .portal-content .table td .fw-semibold { overflow-wrap: normal; }
  .portal-content .table td .d-flex { flex-wrap: nowrap !important; }
 }
+
+/* Stage 1: keep list controls and full site URLs inside their cards. */
+.portal-list-toolbar { flex-wrap: wrap; }
+.portal-list-toolbar > *, .portal-list-toolbar-actions, .portal-list-search { min-width: 0; max-width: 100%; }
+.portal-list-search > .form-control { flex: 1 1 260px; width: 260px; min-width: 0; }
+.portal-list-search > .btn { flex: 0 0 auto; }
+.portal-site-heading { min-width: 0; max-width: 100%; }
+.portal-site-url { overflow-wrap: anywhere; }
+@media(max-width:575.98px) {
+ .portal-list-toolbar-actions, .portal-list-search { flex: 1 1 100%; }
+}

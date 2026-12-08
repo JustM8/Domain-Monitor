@@ -1,5 +1,7 @@
 # Monitoring V2 Architecture
 
+Поточні зміни контракту від 2026-12-08 описані в [реалізації V2](MONITORING-V2-IMPLEMENTATION.md#оновлення-sites-і-monitoring-v2-2026-12-08). Цей документ зберігає історичний проєкт V2: TCP залишився лише в історії, допуск визначають Production та увімкнений Primary HTTP, а HTTP оцінює зміст відповіді.
+
 Дата: 2026-10-05. База локального коду: `d793da4`. **Architecture design only — implementation не починалася.**
 
 Цей документ замінює рекомендацію Strategy B у [MONITORING-NEXT-AUDIT.md](MONITORING-NEXT-AUDIT.md) для наступного патча, бо нові рамки дозволяють відкинути legacy Monitoring history та implementation compatibility. Попередній аудит залишається історичним описом current state. Усе нижче з позначкою **DESIGN** є запропонованим V2 contract, а не вже реалізованою функцією. **FACT** позначає перевірений поточний код або надані користувачем умови; **OPEN** — рішення, яке ще потребує погодження.

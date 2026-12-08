@@ -26,11 +26,6 @@ final class MonitoringSettings
             'failures' => $m->failure_threshold ?? $s->failure_threshold, 'recoveries' => $m->recovery_threshold ?? $s->recovery_threshold, 'retry' => $s->failure_retry_seconds, 'checks_revision' => $s->checks_revision];
     }
 
-    public function ports(): array
-    {
-        return json_decode($this->get()->tcp_allowed_ports ?? '[80,443]', true);
-    }
-
     public function recipients(array $ids): array
     {
         $ids = array_values(array_unique(array_map('intval', $ids)));
@@ -66,8 +61,6 @@ final class MonitoringSettings
         $rules['failed_run_days'] = ['required', 'integer', 'between:1,30'];
         $rules['event_days'] = ['required', 'integer', 'between:1,180'];
         $rules['delivery_days'] = ['required', 'integer', 'between:1,90'];
-        $rules['tcp_allowed_ports'] = ['required', 'array', 'min:1', 'max:32'];
-        $rules['tcp_allowed_ports.*'] = ['integer', 'distinct', 'between:1,65535'];
         $rules['recipient_ids'] = ['sometimes', 'array', 'max:100'];
         $rules['recipient_ids.*'] = ['integer', 'distinct'];
         $data = Validator::make($input, $rules)->validate();
@@ -79,16 +72,15 @@ final class MonitoringSettings
         DB::transaction(function () use ($data, $ids) {
             $old = DB::table('monitoring_settings')->where('id', 1)->lockForUpdate()->first();
             $checksChanged = false;
-            foreach (['default_check_interval_seconds', 'default_timeout_seconds', 'failure_threshold', 'failure_retry_seconds', 'recovery_threshold', 'tcp_allowed_ports'] as $k) {
-                $value = $k === 'tcp_allowed_ports' ? json_encode($data[$k]) : $data[$k];
-                if ((string) $old->$k !== (string) $value) {
+            foreach (['default_check_interval_seconds', 'default_timeout_seconds', 'failure_threshold', 'failure_retry_seconds', 'recovery_threshold'] as $k) {
+                if ((string) $old->$k !== (string) $data[$k]) {
                     $checksChanged = true;
                 }
             }
             // Flush old freshness BEFORE changing the effective defaults.
             $affected = [];
             if ($checksChanged) {
-                DB::table('monitoring_monitors')->where('type', '!=', 'heartbeat')->orderBy('id')->chunkById(100, function ($rows) use ($data, $old, &$affected) {
+                DB::table('monitoring_monitors')->where('type', 'http')->orderBy('id')->chunkById(100, function ($rows) use ($data, $old, &$affected) {
                     foreach ($rows as $m) {
                         $changed = false;
                         foreach (['custom_interval_seconds' => 'default_check_interval_seconds', 'timeout_seconds' => 'default_timeout_seconds', 'failure_threshold' => 'failure_threshold', 'recovery_threshold' => 'recovery_threshold'] as $override => $key) {
@@ -96,7 +88,7 @@ final class MonitoringSettings
                                 $changed = true;
                             }
                         }
-                        if ((int) $old->failure_retry_seconds !== (int) $data['failure_retry_seconds'] || ($m->type === 'tcp' && json_decode($old->tcp_allowed_ports ?? '[80,443]', true) !== $data['tcp_allowed_ports'])) {
+                        if ((int) $old->failure_retry_seconds !== (int) $data['failure_retry_seconds']) {
                             $changed = true;
                         }
                         if ($changed) {
@@ -106,7 +98,6 @@ final class MonitoringSettings
                     }
                 });
             }
-            $data['tcp_allowed_ports'] = json_encode($data['tcp_allowed_ports']);
             $data['checks_revision'] = $old->checks_revision + ($checksChanged ? 1 : 0);
             DB::table('monitoring_settings')->where('id', 1)->update($data);
             DB::table('monitoring_default_recipients')->delete();

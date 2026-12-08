@@ -1,0 +1,405 @@
+[
+  {
+    "case": "start-dark-320",
+    "client": 305,
+    "collapsed": "true",
+    "controls": [
+      {
+        "disabled": true,
+        "label": "Прокрутити вліво: Список сайтів",
+        "visible": true
+      },
+      {
+        "disabled": false,
+        "label": "Прокрутити вправо: Список сайтів",
+        "visible": true
+      }
+    ],
+    "delta": 0,
+    "page": 305,
+    "regions": [
+      {
+        "client": 239,
+        "left": 0,
+        "name": "Список сайтів",
+        "scroll": 1755,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 320,
+    "wrappers": 0
+  },
+  {
+    "case": "middle-after-right-arrow",
+    "client": 305,
+    "collapsed": "true",
+    "controls": [
+      {
+        "disabled": false,
+        "label": "Прокрутити вліво: Список сайтів",
+        "visible": true
+      },
+      {
+        "disabled": false,
+        "label": "Прокрутити вправо: Список сайтів",
+        "visible": true
+      }
+    ],
+    "delta": 0,
+    "page": 305,
+    "regions": [
+      {
+        "client": 239,
+        "left": 191,
+        "name": "Список сайтів",
+        "scroll": 1755,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 320,
+    "wrappers": 0
+  },
+  {
+    "case": "end-keyboard-End",
+    "client": 305,
+    "collapsed": "true",
+    "controls": [
+      {
+        "disabled": false,
+        "label": "Прокрутити вліво: Список сайтів",
+        "visible": true
+      },
+      {
+        "disabled": true,
+        "label": "Прокрутити вправо: Список сайтів",
+        "visible": true
+      }
+    ],
+    "delta": 0,
+    "page": 305,
+    "regions": [
+      {
+        "client": 239,
+        "left": 1516,
+        "name": "Список сайтів",
+        "scroll": 1755,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 320,
+    "wrappers": 0,
+    "action": {
+      "left": 201.703125,
+      "regionLeft": 33,
+      "regionRight": 272,
+      "right": 259.53125,
+      "visible": true
+    }
+  },
+  {
+    "case": "Tab-from-navigation-to-region",
+    "focus": {
+      "id": "sites-table-region",
+      "top": 1
+    }
+  },
+  {
+    "case": "resize-to-fit",
+    "client": 1905,
+    "collapsed": "true",
+    "controls": [
+      {
+        "disabled": true,
+        "label": "Прокрутити вліво: Список сайтів",
+        "visible": false
+      },
+      {
+        "disabled": true,
+        "label": "Прокрутити вправо: Список сайтів",
+        "visible": false
+      }
+    ],
+    "delta": 0,
+    "page": 1905,
+    "regions": [
+      {
+        "client": 1727,
+        "left": 0,
+        "name": "Список сайтів",
+        "scroll": 1727,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 1920,
+    "wrappers": 0
+  },
+  {
+    "case": "hidden-to-open-small",
+    "client": 768,
+    "collapsed": "true",
+    "controls": [
+      {
+        "disabled": true,
+        "label": "Прокрутити вліво: Hidden synthetic table",
+        "visible": false
+      },
+      {
+        "disabled": true,
+        "label": "Прокрутити вправо: Hidden synthetic table",
+        "visible": false
+      }
+    ],
+    "delta": 0,
+    "page": 768,
+    "regions": [
+      {
+        "client": 679,
+        "left": 0,
+        "name": "Hidden synthetic table",
+        "scroll": 679,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 768,
+    "wrappers": 0
+  },
+  {
+    "case": "dynamic-wide-content",
+    "client": 768,
+    "collapsed": "true",
+    "controls": [
+      {
+        "disabled": true,
+        "label": "Прокрутити вліво: Hidden synthetic table",
+        "visible": true
+      },
+      {
+        "disabled": false,
+        "label": "Прокрутити вправо: Hidden synthetic table",
+        "visible": true
+      }
+    ],
+    "delta": 0,
+    "page": 768,
+    "regions": [
+      {
+        "client": 679,
+        "left": 0,
+        "name": "Hidden synthetic table",
+        "scroll": 3601,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 768,
+    "wrappers": 0
+  },
+  {
+    "case": "one-step-after-double-init",
+    "client": 768,
+    "collapsed": "true",
+    "controls": [
+      {
+        "disabled": false,
+        "label": "Прокрутити вліво: Hidden synthetic table",
+        "visible": true
+      },
+      {
+        "disabled": false,
+        "label": "Прокрутити вправо: Hidden synthetic table",
+        "visible": true
+      }
+    ],
+    "delta": 0,
+    "page": 768,
+    "regions": [
+      {
+        "client": 679,
+        "left": 543,
+        "name": "Hidden synthetic table",
+        "scroll": 3601,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 768,
+    "wrappers": 0
+  },
+  {
+    "case": "cell-input-End-not-intercepted",
+    "client": 768,
+    "collapsed": "true",
+    "controls": [
+      {
+        "disabled": false,
+        "label": "Прокрутити вліво: Hidden synthetic table",
+        "visible": true
+      },
+      {
+        "disabled": false,
+        "label": "Прокрутити вправо: Hidden synthetic table",
+        "visible": true
+      }
+    ],
+    "delta": 0,
+    "page": 768,
+    "regions": [
+      {
+        "client": 679,
+        "left": 543,
+        "name": "Hidden synthetic table",
+        "scroll": 3601,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 768,
+    "wrappers": 0
+  },
+  {
+    "case": "content-shrinks-to-fit",
+    "client": 768,
+    "collapsed": "true",
+    "controls": [
+      {
+        "disabled": true,
+        "label": "Прокрутити вліво: Hidden synthetic table",
+        "visible": false
+      },
+      {
+        "disabled": true,
+        "label": "Прокрутити вправо: Hidden synthetic table",
+        "visible": false
+      }
+    ],
+    "delta": 0,
+    "page": 768,
+    "regions": [
+      {
+        "client": 679,
+        "left": 0,
+        "name": "Hidden synthetic table",
+        "scroll": 679,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 768,
+    "wrappers": 0
+  },
+  {
+    "case": "no-application-JS-native-arrow",
+    "scripts": 0,
+    "client": 753,
+    "controls": [
+      {
+        "disabled": true,
+        "label": "Прокрутити вліво: Список сайтів",
+        "visible": false
+      },
+      {
+        "disabled": true,
+        "label": "Прокрутити вправо: Список сайтів",
+        "visible": false
+      }
+    ],
+    "delta": 0,
+    "page": 753,
+    "regions": [
+      {
+        "client": 679,
+        "left": 40,
+        "name": "Список сайтів",
+        "scroll": 1755,
+        "tabindex": "0"
+      }
+    ],
+    "width": 768,
+    "wrappers": 0
+  },
+  {
+    "case": "native-horizontal-wheel",
+    "client": 390,
+    "collapsed": "true",
+    "controls": [
+      {
+        "disabled": false,
+        "label": "Прокрутити вліво: Список сайтів",
+        "visible": true
+      },
+      {
+        "disabled": false,
+        "label": "Прокрутити вправо: Список сайтів",
+        "visible": true
+      }
+    ],
+    "delta": 0,
+    "page": 390,
+    "regions": [
+      {
+        "client": 324,
+        "left": 780,
+        "name": "Список сайтів",
+        "scroll": 2031,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 390,
+    "wrappers": 0
+  },
+  {
+    "case": "resize-focused-arrow-retained",
+    "buttons": [
+      {
+        "ariaDisabled": "true",
+        "disabled": true
+      },
+      {
+        "ariaDisabled": "true",
+        "disabled": false
+      }
+    ],
+    "client": 1527,
+    "focus": "Прокрутити вправо: Список сайтів",
+    "focusedTag": "BUTTON",
+    "navVisible": true,
+    "scroll": 1527
+  },
+  {
+    "case": "resize-arrow-blur-hides-navigation",
+    "client": 1905,
+    "collapsed": "false",
+    "controls": [
+      {
+        "disabled": true,
+        "label": "Прокрутити вліво: Список сайтів",
+        "visible": false
+      },
+      {
+        "disabled": true,
+        "label": "Прокрутити вправо: Список сайтів",
+        "visible": false
+      }
+    ],
+    "delta": 0,
+    "page": 1905,
+    "regions": [
+      {
+        "client": 1527,
+        "left": 0,
+        "name": "Список сайтів",
+        "scroll": 1527,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "light",
+    "width": 1920,
+    "wrappers": 0
+  }
+]

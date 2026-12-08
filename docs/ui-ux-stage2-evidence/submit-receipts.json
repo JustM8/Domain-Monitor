@@ -1,0 +1,26 @@
+[
+    {
+        "path": "\/__stage2-submit",
+        "method": "POST",
+        "fields": {
+            "name": "Fixture",
+            "readonly": "unchanged",
+            "intent": "archive"
+        }
+    },
+    {
+        "path": "\/portal\/monitoring\/monitors\/3\/credential",
+        "method": "POST",
+        "fields": {
+            "overlap_seconds": "0",
+            "revoke": "1"
+        }
+    },
+    {
+        "path": "\/portal\/monitoring\/monitors\/3\/credential",
+        "method": "POST",
+        "fields": {
+            "overlap_seconds": "0"
+        }
+    }
+]

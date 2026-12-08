@@ -1,0 +1,1 @@
+PASS: 19 assertions (highlighted Enter, >8 results, click/touch handler, duplicates, order, remove, Escape, empty results, readonly, idempotency)

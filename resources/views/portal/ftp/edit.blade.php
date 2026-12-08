@@ -1,14 +1,13 @@
 @extends('layouts.portal')
-
+@section('page_title', __('portal.ftp_list'))
 @section('content')
-<div class="row g-3">
-    <div class="col-lg-6">
-        <div class="portal-card p-4">
-            <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap mb-3">
-                <h2 class="h5 mb-0">{{ __('portal.edit') }}: {{ $account->host }}</h2>
-                <span class="badge text-bg-light">{{ __('portal.read_only_view') }}</span>
-            </div>
-            <div class="vstack gap-3">
+<div class="adm-ui access-ui">
+<x-ui.page-header :title="(auth()->user()->canPortal('ftp.write') ? __('portal.edit') : 'Перегляд').': '.$account->host" subtitle="Поточні дані та форма зміни доступу.">
+<x-slot:actions>@can('ftp.read')<x-ui.button variant="outline" :href="route('portal.ftp.index')" icon="arrow-left">До списку</x-ui.button>@endcan
+@can('ftp.write')<x-ui.button href="#access-edit-form" variant="outline">Редагувати дані</x-ui.button>@endcan
+</x-slot:actions></x-ui.page-header>
+<x-ui.validation-summary />
+<div class="access-detail-grid"><aside class="portal-card access-read-card"><h2 class="h5">Поточні дані</h2><p class="adm-field-help">{{ __('portal.read_only_view') }}</p><div class="vstack gap-3">
                 <div>
                     <div class="portal-soft small">{{ __('portal.company') }}</div>
                     <div class="fw-semibold">{{ $account->company?->name ?? __('portal.empty') }}</div>
@@ -44,90 +43,26 @@
                     </div>
                 </div>
                 <div>
-                    <div class="portal-soft small">{{ __('portal.password') }}</div>
                     @if($passwordValue)
-                        <div class="input-group">
-                            <input
-                                id="ftp-password-view"
-                                type="text"
-                                class="form-control portal-readonly portal-secret-field"
-                                readonly
-                                value="******"
-                                data-secret-value="{{ $passwordValue }}"
-                                data-secret-masked="******"
-                            >
-                            <button class="btn btn-outline-secondary" type="button" data-secret-toggle="#ftp-password-view">
-                                <i class="bi bi-eye"></i>
-                            </button>
-                            <button class="btn btn-outline-secondary" type="button" data-secret-copy="#ftp-password-view">
-                                <i class="bi bi-copy"></i> {{ __('portal.copy') }}
-                            </button>
-                            @can('ftp.read')<a class="btn btn-outline-secondary" href="{{ route('portal.ftp.filezilla', $account) }}">
-                                <i class="bi bi-filetype-xml me-1"></i>{{ __('portal.filezilla_export') }}
-                            </a>@endcan
-                        </div>
+                        <x-ui.secret-field id="ftp-password-view" :label="__('portal.password')" :secret="$passwordValue" display-only />
                     @else
+                        <div class="portal-soft small">{{ __('portal.password') }}</div>
                         <div class="fw-semibold">{{ __('portal.empty') }}</div>
                     @endif
                 </div>
-            </div>
-        </div>
-    </div>
-    <div class="col-lg-6">
-        <div class="portal-card p-4">
-            <h2 class="h5 mb-3">{{ __('portal.edit_mode') }}</h2>
-            <form method="POST" action="{{ route('portal.ftp.update', $account) }}" class="vstack gap-2">
-                @csrf
-                @method('PUT')
-                <div>
-                    <label class="form-label">{{ __('portal.company') }}</label>
-                    <select name="company_id" class="form-select" @disabled(! auth()->user()->canPortal('ftp.write'))>
-                        <option value="">{{ __('portal.company') }}</option>
-                        @foreach($companies as $company)
-                            <option value="{{ $company->id }}" @selected($account->company_id === $company->id)>{{ $company->name }}</option>
-                        @endforeach
-                    </select>
-                </div>
-                <div>
-                    <label class="form-label">{{ __('portal.linked_sites') }}</label>
-                    <div class="portal-tags-box" data-tags-input data-tags-name="site_ids" data-tags-placeholder="{{ __('portal.new_tag') }}" data-tags-options='@json($sites->map(fn ($site) => ["id" => $site->id, "label" => $site->name, "search" => trim(($site->url ?? "") . " " . ($site->siteTypeLabel() ?? "") . " " . ($site->environmentLabel() ?? ""))])->values())' data-tags-selected='@json($account->sites->pluck("id")->values())'>
-                        <input @readonly(! auth()->user()->canPortal('ftp.write')) type="text" class="portal-tags-input" data-tags-input-field placeholder="{{ __('portal.new_tag') }}">
-                        <div class="portal-tags-suggestions d-none" data-tags-suggestions></div>
-                        <div class="portal-tags-list" data-tags-list></div>
-                        <div data-tags-hidden></div>
-                    </div>
-                </div>
-                <div>
-                    <label class="form-label">{{ __('portal.host') }}</label>
-                    <input @readonly(! auth()->user()->canPortal('ftp.write')) name="host" class="form-control" value="{{ $account->host }}" required>
-                </div>
-                <div>
-                    <label class="form-label">Port</label>
-                    <input @readonly(! auth()->user()->canPortal('ftp.write')) name="port" class="form-control" type="number" value="{{ $account->port }}">
-                </div>
-                <div>
-                    <label class="form-label">{{ __('portal.login_label') }}</label>
-                    <input @readonly(! auth()->user()->canPortal('ftp.write')) name="login" class="form-control" value="{{ $account->login }}" placeholder="{{ __('portal.login_label') }}">
-                </div>
-                <div>
-                    <label class="form-label">{{ __('portal.password') }}</label>
-                    <input @readonly(! auth()->user()->canPortal('ftp.write')) name="password" type="password" class="form-control" placeholder="{{ __('portal.password') }}">
-                </div>
-                <div>
-                    <label class="form-label">{{ __('portal.path') }}</label>
-                    <input @readonly(! auth()->user()->canPortal('ftp.write')) name="path" class="form-control" value="{{ $account->path }}" placeholder="{{ __('portal.path') }}">
-                </div>
-                <div class="form-check">
-                    <input @readonly(! auth()->user()->canPortal('ftp.write')) id="ftp-ip-access-edit" class="form-check-input" type="checkbox" name="requires_ip_access" value="1" @checked($account->requires_ip_access)>
-                    <label class="form-check-label" for="ftp-ip-access-edit">{{ __('portal.requires_ip_access') }}</label>
-                </div>
-                <div>
-                    <label class="form-label">{{ __('portal.note') }}</label>
-                    <textarea @readonly(! auth()->user()->canPortal('ftp.write')) name="note" class="form-control" rows="4" placeholder="{{ __('portal.note') }}">{{ $account->note }}</textarea>
-                </div>
-                @can('ftp.write')<button class="btn btn-dark">{{ __('portal.save') }}</button>@endcan
-            </form>
-        </div>
-    </div>
+</div>
+@if($passwordValue)
+@can('ftp.read')<a class="btn btn-outline-secondary mt-3" href="{{ route('portal.ftp.filezilla', $account) }}"><i class="bi bi-filetype-xml" aria-hidden="true"></i>{{ __('portal.filezilla_export') }}</a>@endcan
+@endif
+@if($account->note)<div class="access-note mt-3"><div class="portal-soft small">{{ __('portal.note') }}</div><div>{{ $account->note }}</div></div>@endif
+</aside><section class="access-editor">
+@cannot('ftp.write')<p class="alert alert-info">Перегляд без редагування. Ваші права не дозволяють зберігати зміни.</p>@endcannot
+<form id="access-edit-form" data-ui-form method="POST" action="{{ route('portal.ftp.update', $account) }}">
+@csrf
+@method('PUT')
+@include('portal.ftp.fields')
+@can('ftp.write')<div class="access-form-actions"><button class="btn btn-primary">{{ __('portal.save') }}</button><a class="btn btn-outline-secondary" href="{{ route('portal.ftp.index') }}">До списку</a></div>@endcan
+</form>
+</section></div>
 </div>
 @endsection

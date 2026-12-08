@@ -1,0 +1,2305 @@
+{
+  "date": "2026-10-16",
+  "origin": "https://access.smarto.agency",
+  "scope": "authorized read-only navigation; no business form submissions",
+  "index": [
+    {
+      "path": "/portal",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [
+        "https://access.smarto.agency/portal/sites/25",
+        "https://access.smarto.agency/portal/sites/24",
+        "https://access.smarto.agency/portal/sites/23"
+      ],
+      "error": false,
+      "h1": true,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/sites",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [
+        "https://access.smarto.agency/portal/sites/25",
+        "https://access.smarto.agency/portal/sites/24",
+        "https://access.smarto.agency/portal/sites/23"
+      ],
+      "error": false,
+      "h1": false,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [
+        21
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/ftp",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [],
+      "error": false,
+      "h1": false,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [
+        2
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 84,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "delta": 154,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/hosting",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [
+        "https://access.smarto.agency/portal/hosting/1/edit"
+      ],
+      "error": false,
+      "h1": false,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [
+        2
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "delta": 103,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "delta": 173,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/hosting-accounts",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [
+        "https://access.smarto.agency/portal/hosting-accounts/1/edit"
+      ],
+      "error": false,
+      "h1": false,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [
+        2
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "delta": 97,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "delta": 167,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/companies",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [
+        "https://access.smarto.agency/portal/companies/1/edit"
+      ],
+      "error": false,
+      "h1": false,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [
+        2
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "delta": 98,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "delta": 168,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/statuses",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [],
+      "error": false,
+      "h1": false,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [
+        7
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/users",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [
+        "https://access.smarto.agency/portal/users/7",
+        "https://access.smarto.agency/portal/users/7/edit",
+        "https://access.smarto.agency/portal/users/6"
+      ],
+      "error": false,
+      "h1": false,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [
+        8
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "delta": 129,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "delta": 199,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/profile",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [],
+      "error": false,
+      "h1": false,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [
+        "https://access.smarto.agency/portal/support/tickets/27",
+        "https://access.smarto.agency/portal/support/tickets/26",
+        "https://access.smarto.agency/portal/support/tickets/25"
+      ],
+      "error": false,
+      "h1": false,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [
+        21
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support/analytics",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [],
+      "error": false,
+      "h1": true,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [
+        4
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support/settings",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [],
+      "error": false,
+      "h1": false,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support/clients",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [
+        "https://access.smarto.agency/portal/support/clients/15/edit",
+        "https://access.smarto.agency/portal/support/clients/14/edit",
+        "https://access.smarto.agency/portal/support/clients/10/edit"
+      ],
+      "error": false,
+      "h1": false,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [
+        15
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "delta": 2,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "delta": 72,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support/companies",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [],
+      "error": false,
+      "h1": false,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [
+        2
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/activity",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [],
+      "error": false,
+      "h1": false,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [
+        49
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/trash",
+      "assets": [
+        "https://access.smarto.agency/css/portal-ui.css?v=20260914",
+        "https://access.smarto.agency/js/portal-ui.js?v=20260914",
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [],
+      "error": false,
+      "h1": false,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 5,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 5,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/monitoring",
+      "assets": [
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [
+        "https://access.smarto.agency/portal/monitoring/sites/9",
+        "https://access.smarto.agency/portal/monitoring/sites/9",
+        "https://access.smarto.agency/portal/monitoring/monitors/9"
+      ],
+      "error": false,
+      "h1": true,
+      "portal": true,
+      "siteCards": 25,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/monitoring/settings",
+      "assets": [
+        "https://access.smarto.agency/build/assets/app-Dx8VrkZn.css",
+        "https://access.smarto.agency/build/assets/app-CmeyzGCY.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+      ],
+      "detailLinks": [],
+      "error": false,
+      "h1": true,
+      "portal": true,
+      "siteCards": 0,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    }
+  ],
+  "detail": [
+    {
+      "path": "/portal/sites/add",
+      "error": false,
+      "inputCount": 18,
+      "portal": true,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/sites/25",
+      "error": false,
+      "inputCount": 20,
+      "portal": true,
+      "tableRows": [
+        2,
+        2
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 2,
+          "w": 390
+        },
+        {
+          "delta": 21,
+          "tableScroll": 2,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/ftp/add",
+      "error": false,
+      "inputCount": 9,
+      "portal": true,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/hosting/add",
+      "error": false,
+      "inputCount": 4,
+      "portal": true,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/hosting/1/edit",
+      "error": false,
+      "inputCount": 4,
+      "portal": true,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/hosting-accounts/add",
+      "error": false,
+      "inputCount": 11,
+      "portal": true,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/hosting-accounts/1/edit",
+      "error": false,
+      "inputCount": 11,
+      "portal": true,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/companies/add",
+      "error": false,
+      "inputCount": 24,
+      "portal": true,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/companies/1/edit",
+      "error": false,
+      "inputCount": 24,
+      "portal": true,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/statuses/add",
+      "error": false,
+      "inputCount": 4,
+      "portal": true,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/users/add",
+      "error": false,
+      "inputCount": 11,
+      "portal": true,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/users/7",
+      "error": false,
+      "inputCount": 0,
+      "portal": true,
+      "tableRows": [
+        2
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/users/7/edit",
+      "error": false,
+      "inputCount": 12,
+      "portal": true,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support/tickets/27",
+      "error": false,
+      "inputCount": 1,
+      "portal": true,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support/clients/add",
+      "error": false,
+      "inputCount": 12,
+      "portal": true,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support/clients/15/edit",
+      "error": false,
+      "inputCount": 12,
+      "portal": true,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support/companies?scope=all",
+      "error": false,
+      "inputCount": 2,
+      "portal": true,
+      "tableRows": [
+        2
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support/companies/1?scope=all",
+      "error": false,
+      "inputCount": 0,
+      "portal": true,
+      "tableRows": [],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/monitoring/sites/9",
+      "error": false,
+      "inputCount": 38,
+      "portal": true,
+      "tableRows": [
+        31,
+        3,
+        7
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 3,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 3,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 3,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 3,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/monitoring/monitors/9",
+      "error": false,
+      "inputCount": 19,
+      "portal": true,
+      "tableRows": [
+        31,
+        3,
+        7
+      ],
+      "widths": [
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "delta": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "delta": 0,
+          "tableScroll": 3,
+          "w": 1024
+        },
+        {
+          "delta": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "delta": 0,
+          "tableScroll": 3,
+          "w": 390
+        },
+        {
+          "delta": 0,
+          "tableScroll": 3,
+          "w": 320
+        }
+      ]
+    }
+  ],
+  "statusEdit": [
+    {
+      "delta": 0,
+      "w": 2560
+    },
+    {
+      "delta": 0,
+      "w": 1920
+    },
+    {
+      "delta": 0,
+      "w": 1440
+    },
+    {
+      "delta": 0,
+      "w": 1366
+    },
+    {
+      "delta": 0,
+      "w": 1024
+    },
+    {
+      "delta": 0,
+      "w": 768
+    },
+    {
+      "delta": 0,
+      "w": 390
+    },
+    {
+      "delta": 0,
+      "w": 320
+    }
+  ],
+  "tables": [
+    {
+      "path": "/portal/sites",
+      "sizes": [
+        {
+          "client": 1905,
+          "page": 1905,
+          "table": [
+            {
+              "lastCell": 1856,
+              "width": 1527,
+              "wrap": 1527
+            }
+          ],
+          "width": 1920
+        },
+        {
+          "client": 375,
+          "page": 375,
+          "table": [
+            {
+              "lastCell": 951,
+              "width": 918,
+              "wrap": 309
+            }
+          ],
+          "width": 390
+        },
+        {
+          "client": 305,
+          "page": 305,
+          "table": [
+            {
+              "lastCell": 951,
+              "width": 918,
+              "wrap": 239
+            }
+          ],
+          "width": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support",
+      "sizes": [
+        {
+          "client": 1905,
+          "page": 1905,
+          "table": [
+            {
+              "lastCell": 1903,
+              "width": 1598,
+              "wrap": 1575
+            }
+          ],
+          "width": 1920
+        },
+        {
+          "client": 375,
+          "page": 375,
+          "table": [
+            {
+              "lastCell": 1893,
+              "width": 1876,
+              "wrap": 341
+            }
+          ],
+          "width": 390
+        },
+        {
+          "client": 305,
+          "page": 305,
+          "table": [
+            {
+              "lastCell": 1893,
+              "width": 1876,
+              "wrap": 271
+            }
+          ],
+          "width": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/users",
+      "sizes": [
+        {
+          "client": 1920,
+          "page": 1920,
+          "table": [
+            {
+              "lastCell": 1871,
+              "width": 1542,
+              "wrap": 1542
+            }
+          ],
+          "width": 1920
+        },
+        {
+          "client": 375,
+          "page": 504,
+          "table": [
+            {
+              "lastCell": 1434,
+              "width": 1401,
+              "wrap": 309
+            }
+          ],
+          "width": 390
+        },
+        {
+          "client": 305,
+          "page": 504,
+          "table": [
+            {
+              "lastCell": 1434,
+              "width": 1401,
+              "wrap": 239
+            }
+          ],
+          "width": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/companies",
+      "sizes": [
+        {
+          "client": 1920,
+          "page": 1920,
+          "table": [
+            {
+              "lastCell": 1871,
+              "width": 1542,
+              "wrap": 1542
+            }
+          ],
+          "width": 1920
+        },
+        {
+          "client": 375,
+          "page": 473,
+          "table": [
+            {
+              "lastCell": 883,
+              "width": 850,
+              "wrap": 309
+            }
+          ],
+          "width": 390
+        },
+        {
+          "client": 305,
+          "page": 473,
+          "table": [
+            {
+              "lastCell": 883,
+              "width": 850,
+              "wrap": 239
+            }
+          ],
+          "width": 320
+        }
+      ]
+    }
+  ]
+}

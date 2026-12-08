@@ -231,7 +231,10 @@ class SiteController extends Controller
             return back()->with('warning', 'Ліміт ручних перевірок досягнуто.');
         }
 
-        return back()->with($result['up'] ? 'success' : 'warning', 'Результат: '.($result['error_kind'] ?? 'UP').($result['persisted'] ? '' : ' (діагностику не збережено: quota)'));
+        $reason = $result['up'] ? 'UP' : \App\Modules\Monitoring\Services\MonitorRunner::reason($result['error_kind']);
+
+        return back()->with($result['up'] ? 'success' : 'warning', __('portal.monitoring.messages.manual_result', ['result' => $reason])
+            .(! $result['persisted'] && $result['error_kind'] !== 'site_ineligible' ? ' '.__('portal.monitoring.messages.detail_quota') : ''));
     }
 
     public function sync(Site $site)

@@ -1,9 +1,53 @@
 # Monitoring V2 implementation
 
+Для актуального пакета від 2026-10-06: [MONITORING-V2-TRANSFER.md](MONITORING-V2-TRANSFER.md). Перевірено Git d793da4→dbe2997; runtime 36 файлів, obsolete 7, lang excluded, поточні Kyiv display updates включено. Актуальний повний PHPUnit: 64 tests / 2746 assertions PASS; нижче результати початкового V2 patch збережені як історичні.
+
 Дата: 2026-10-05. Локальний patch; production deployment і hosting cron не виконувалися.
 Основний contract: [MONITORING-V2-ARCHITECTURE.md](MONITORING-V2-ARCHITECTURE.md). Попередні patch/audit документи описують V1.
 
-## Реалізовано
+## Оновлення Sites і Monitoring V2, 2026-12-08
+
+- Єдине правило в MonitoringEligibility перевіряє status code prod, увімкнений primary_http і відсутність soft delete. Це бізнес-статус. Поле environment і дозвіл remote_control_enabled не беруть участі в правилі. Власний enabled кожного додаткового монітора діє окремо.
+- Міграція переводить усі Partner Sites, включно із soft-deleted, на Production за кодом довідника. Якщо Production відсутній і потрібний для перенесення, міграція його створює. Partner видаляється з довідника, а попередня історія Site/Monitor зберігається. TCP вимикається, а його записи та історія залишаються доступними для читання в архіві.
+- Втрата допуску закриває expected period та інцидент із site_ineligible, скасовує недоставлені сповіщення й анулює claims. Повернення допуску починає нове спостереження з UNKNOWN. Наявні налаштування й пороги зберігаються. TCP retire закриває інцидент із tcp_retired. Обидві причини закриття обходяться без recovery.
+- Фільтр активних моніторів застосовується до pull dispatch і commit, Heartbeat receipt/evaluation, ручного probe, активного списку та лічильників Monitoring, а також перед доставкою Telegram. Dashboard загального реєстру зберігає бізнесові лічильники. Планова read-only політика follow-Site залишається чинною для допущеного HTTP.
+- HTTP має спільний DNS/redirect/transfer deadline, максимум 3 переходи та ліміт завантаження 2 МіБ на відповідь. Аналізує перші 128 КіБ кінцевої відповіді. Порожня відповідь, достовірна сторінка збою, 4xx/5xx і транспортні помилки проходять наявне підтвердження падіння. Cloudflare challenge, сторонній хост без збігу контрольного вмісту, політика адрес або обмеження аналізу дають UNKNOWN і переривають серію підтвердження. UNKNOWN зберігає відкритий інцидент.
+- Same-host, HTTP → HTTPS, www ↔ non-www, переходи з налаштованого хоста на його піддомен, а також внутрішні та мовні редіректи проходять далі до оцінки кінцевої відповіді. Сторонній хост можна підтвердити існуючим контрольним вмістом. Для розпізнаної SPA перевірка підтверджує отримання HTML-оболонки. Браузерний рендеринг, JavaScript і ресурси сторінки поза контрактом. Сигнатури покривають відомі шаблони. Контрольний вміст можна налаштувати для конкретного сайту.
+- 3D-оболонка розпізнається за поєднанням контейнера #js-s3d__wrapper у body і script type="module" з іменем index-app.js у шляху src. Домен і query не впливають на розпізнавання. Сигнатури Cloudflare, серверних помилок і заглушок перевіряються першими. Відкритий хибний інцидент закриває звичайна планова перевірка після досягнення чинного порога відновлення.
+- Поточний monitor state зберігає http_context. Та сама компактна структура входить у вибрану діагностику та evidence інциденту. Є HTTP-код, тривалість, кількість редіректів і ланцюжок origin/HTTP-код. Зберігаються тільки scheme, host і port, без path, query, fragment, userinfo, headers чи HTML. Підтвердження істотної зміни причини використовує той самий failure threshold, оновлює latest evidence у відкритому інциденті та створює один monitor_reason_changed. Повтор тієї ж підтвердженої причини нового сповіщення не створює.
+
+| Категорія | Reason codes |
+| --- | --- |
+| HTTP і транспорт | http, dns, connection, connection_timeout, response_timeout, timeout, tls, incomplete_response |
+| Редіректи | redirect_loop, too_many_redirects, invalid_redirect, unexpected_redirect |
+| Cloudflare | cloudflare_error, cloudflare_challenge |
+| Тіло відповіді | empty_response, empty_content, content, content_unverified, body_limit |
+| Застосунок і хостинг | application_error, database_error, hosting_suspended, hosting_default, parked_domain, domain_expired, maintenance_page, website_unavailable |
+| Політика | policy, site_ineligible |
+
+Безпечний порядок викладки та команди наведені в [deployment runbook](MONITORING-V2-DEPLOY.md#update-sites--monitoring-2026-12-08).
+
+### Файли оновлення
+
+**Змінені файли для викладки**
+
+- app/Modules/Monitoring/Console/RunMonitoring.php та app/Modules/Monitoring/Http/Controllers/MonitoringController.php.
+- У app/Modules/Monitoring/Services/ файли HttpProbe.php, MonitorEvents.php, MonitorHeartbeat.php, MonitorManager.php, MonitorRunner.php і MonitoringSettings.php.
+- app/Modules/Shared/Http/SafeHttp.php, app/Modules/Shared/Models/Status.php і app/Modules/Site/Http/Controllers/SiteController.php.
+- У resources/views/portal/monitoring/ файли detail.blade.php, fields.blade.php, help.blade.php, index.blade.php, options.blade.php, presentation-message.blade.php, settings.blade.php, show.blade.php і site.blade.php. Також resources/views/components/monitoring/evidence.blade.php.
+- lang/en/portal.php та lang/uk/portal.php.
+
+**Нові файли для викладки**
+
+- app/Modules/Monitoring/Services/HttpResponseInspector.php і app/Modules/Monitoring/Services/MonitoringEligibility.php.
+- app/Modules/Shared/Http/HttpRedirectException.php.
+- database/migrations/2026_12_08_000001_update_sites_monitoring_eligibility.php.
+
+Видалений runtime-файл — app/Modules/Monitoring/Services/TcpProbe.php.
+
+Також оновлено docs/MONITORING-V2-ARCHITECTURE.md, docs/MONITORING-V2-DEPLOY.md, docs/MONITORING-V2-IMPLEMENTATION.md, tests/Concerns/CreatesPortalRecords.php, tests/Feature/MonitoringV2Test.php, tests/Feature/MonitoringV2MigrationTest.php, tests/Feature/MonitoringUiPresentationTest.php, tests/Feature/PortalUiContractsTest.php і tests/monitoring-v2-mysql.php.
+
+## Початкова реалізація V2, 2026-10-05
 
 Monitor-centric HTTP, TCP, completion-only Heartbeat; один Site → багато monitors. Primary HTTP має `slot=primary_http`, unique `(site_id,slot)`; додаткові slots NULL. Site checkbox — input/projection relation, не persisted config. Нові Sites включають primary за замовчуванням незалежно від Prod/Dev. Explicit URL не переписується після зміни Site URL; усі follow-Site HTTP отримують нове спостереження. Site pause/soft delete закриває період/інцидент без fake recovery; restore починає UNKNOWN. Remote-control write/protocol не змінені.
 
@@ -34,12 +78,12 @@ Manual probe не змінює automatic schedule/state/incident/event/rollup. �
 | monitoring_runs | Operational command summary |
 | monitoring_certificates | Latest reliable configured-origin certificate, generation, expiry, verified/error, persistent alert markers |
 | monitoring_heartbeat_credentials | Public id, SHA-256 secret hash, expiry/revocation/rotation |
-| monitoring_site_preferences | Display timezone override |
-| monitoring_company_preferences | Display timezone fallback sidecar; no Company business changes |
+| monitoring_site_preferences | Historical display sidecar; поточна Kyiv policy не використовує override |
+| monitoring_company_preferences | Historical display fallback sidecar; Kyiv policy його не використовує, Company business data незмінні |
 | monitoring_v2_install | Durable cutover stage/activation marker |
 | monitoring_v2_manifest | Bounded per-Site initialization snapshot; emptied after successful cutover |
 
-Усі V2 instant columns — DATETIME(6), explicit UTC strings. Monitoring MySQL session UTC. Application timezone не змінено. Durations — integer microseconds; UI converts to seconds. Calendar keys/boundaries Europe/Kyiv, DST-aware; display resolver Site→Company→Kyiv. Other display zones не створюють інші денні статистики. Formatters parse UTC→convert once; CLI/web використовують той самий contract.
+Усі V2 instant columns — DATETIME(6), explicit UTC strings. Monitoring MySQL session UTC. Application timezone не змінено. Durations — integer microseconds; UI converts to seconds. Calendar keys/boundaries Europe/Kyiv, DST-aware; З 2026-10-06 display portal/Telegram завжди Europe/Kyiv; історичні Site/Company preferences не перевизначають його. Calendar keys залишаються Kyiv. Formatters parse UTC→convert once; CLI/web використовують той самий contract.
 
 ## Storage і retention
 

@@ -1,8 +1,13 @@
-// Fonts
-@import url('https://fonts.bunny.net/css?family=Nunito');
-
-// Variables
+// Existing Bootstrap is retained; module redesign selectors are isolated.
 @import 'variables';
-
-// Bootstrap
 @import 'bootstrap/scss/bootstrap';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+@import 'portal/tokens';
+@import 'portal/shell';
+@import 'portal/ui';
+@import 'portal/components';
+@import 'portal/responsive';
+
+@import 'portal/support';
+@import 'portal/sites';
+@import 'portal/access';

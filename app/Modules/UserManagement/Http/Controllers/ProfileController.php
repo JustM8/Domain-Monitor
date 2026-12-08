@@ -3,16 +3,25 @@
 namespace App\Modules\UserManagement\Http\Controllers;
 
 use App\Http\Controllers\Controller;
+use App\Modules\Shared\Models\Company;
+use App\Modules\TelegramSupport\Models\SupportTopic;
 use App\Modules\Shared\Models\ActivityLog;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Hash;
 
 class ProfileController extends Controller
 {
-    public function edit()
+    public function edit(Request $request)
     {
         return view('portal.profile.edit', [
             'telegramBotUsername' => config('telegram_access.bot_username'),
+            'myCompanies' => $request->user()->portalIsActive() && in_array($request->user()->role?->name, ['manager', 'pm'], true)
+                ? Company::query()
+                    ->whereHas('supportUsers', fn ($query) => $query->where('users.id', $request->user()->id))
+                    ->with(['supportUsers' => fn ($query) => $query->where('users.id', $request->user()->id)->select('users.id')])
+                    ->orderBy('name')->get(['companies.id', 'companies.name']) : null,
+            'assignmentTopics' => $request->user()->portalIsActive() && in_array($request->user()->role?->name, ['manager', 'pm'], true)
+                ? SupportTopic::orderBy('sort_order')->orderBy('id')->get(['id', 'code', 'label', 'is_active'])->keyBy('id') : collect(),
         ]);
     }
 

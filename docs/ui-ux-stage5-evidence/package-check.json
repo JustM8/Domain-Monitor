@@ -1,0 +1,57 @@
+{
+  "applicationFiles": 22,
+  "totalFiles": 23,
+  "unchangedProtectedAreas": true,
+  "stage5": [
+    "resources/views/portal/sites/index.blade.php",
+    "resources/views/portal/sites/show.blade.php",
+    "resources/views/portal/sites/add.blade.php",
+    "resources/views/portal/sites/operation-mode.blade.php",
+    "resources/views/portal/sites/presentation-fields.blade.php",
+    "resources/views/portal/sites/form-fields.blade.php",
+    "resources/js/portal/sites.js",
+    "resources/sass/portal/_sites.scss",
+    "resources/js/app.js",
+    "resources/sass/app.scss"
+  ],
+  "stage3Prerequisites": [
+    "resources/views/components/ui/table.blade.php",
+    "resources/js/portal/tables.js",
+    "public/js/portal-ui.js",
+    "resources/sass/portal/_ui.scss",
+    "resources/views/layouts/partials/assets.blade.php",
+    "lang/en/ui.php",
+    "lang/uk/ui.php"
+  ],
+  "assets": [
+    "public/build/manifest.json",
+    "public/build/assets/app-CAZWuAzZ.css",
+    "public/build/assets/app-DP4UeJKz.js",
+    "public/build/assets/bootstrap-icons-BOrJxbIo.woff",
+    "public/build/assets/bootstrap-icons-BtvjY1KL.woff2"
+  ],
+  "sha256": {
+    "resources/views/portal/sites/index.blade.php": "7e632cd46c57608382806c90caa43876d3560033eb948385d1d22907e5850e7e",
+    "resources/views/portal/sites/show.blade.php": "8eb392f460e83dcd814d663d94f75105bbdbb7225c94bf0c2f465868923dcb9f",
+    "resources/views/portal/sites/add.blade.php": "6a300146be228304c890bb3b63741f7d9d613b055a09d0ee521d2989da28372c",
+    "resources/views/portal/sites/operation-mode.blade.php": "51de0380f2dd3f20022e13cfb0b8a59c250d4a160deeeede0549e145b6d0afde",
+    "resources/views/portal/sites/presentation-fields.blade.php": "28df7c3eb036a099404ef758c69fd1bbfcf1a94a6f175dd89dc54cf61eb5ab9e",
+    "resources/views/portal/sites/form-fields.blade.php": "0b87358300a25ed831f48938985f35b14a411286ff6eb2e3d36a951bd40a4622",
+    "resources/js/portal/sites.js": "41b72dd5bb0363f65e303f8926984c2689bd3c963c68f5dc15f164234888d8ad",
+    "resources/sass/portal/_sites.scss": "a36724f7c8daf5f7194193321c1e89b5b84dc405ae886290dd0effb8dc3fce13",
+    "resources/js/app.js": "7d780f32e6a7908c69341f2f4628820a36ed8f916ea7230a9bc6d4d137b5577c",
+    "resources/sass/app.scss": "b153fb3bf39badaac26e25eaa06ecacf37e7bb9e9b6e2ff035c719999334d844",
+    "resources/views/components/ui/table.blade.php": "3b219db3859b1e1edde5c97e3f870935803fef674fc6228b7885de0dc69b7eb6",
+    "resources/js/portal/tables.js": "58b5582a598b422bcb3e35b7a47a3f2ee47baae393bce9cc105d28e4de17a4f0",
+    "public/js/portal-ui.js": "c0b3e68fa6d7218963e9df483668ceb388eda58f45690563e9d05ebf9e59bd3e",
+    "resources/sass/portal/_ui.scss": "dd997f57c1cd25ad410e76346ac444df7931ee0bfb7bf064819623a13c923528",
+    "resources/views/layouts/partials/assets.blade.php": "d05c152f81a4541004d3b373f42dccbbf1bd0982cdbfc03381b70c1c7c0d6d81",
+    "lang/en/ui.php": "c7e41efddae165169dd7542f52705764660b1929548f5074217fb6c1073c608b",
+    "lang/uk/ui.php": "5d408977e756563f8d92aa1093dac3dfdfbb878dcae3ba8f759d79eef87ae97a",
+    "public/build/manifest.json": "48ee7c7f786833e9d86164f5300a282daa399f8371513d6f7060e6b659b29866",
+    "public/build/assets/app-CAZWuAzZ.css": "29990e59d1f933fb61e328cc929a339aab7027100e446eb6e32510cb8e172a7d",
+    "public/build/assets/app-DP4UeJKz.js": "ba595ff17eceef8cabc069753a99e361fb6c69d0d2b9fc595cd3e74f8ac79608",
+    "public/build/assets/bootstrap-icons-BOrJxbIo.woff": "bb1de989b83970f6f4e54de1cd974c5cba55b73582da5e1b225a6d0edf029483",
+    "public/build/assets/bootstrap-icons-BtvjY1KL.woff2": "476adf42b40325098fcfa8b36ab3e769186bb4f6ce6a249753e2e1a9c22bf99e"
+  }
+}

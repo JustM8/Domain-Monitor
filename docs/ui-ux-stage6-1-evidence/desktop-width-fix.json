@@ -1,0 +1,68 @@
+[
+  {
+    "colgroup": 0,
+    "columns": [
+      90,
+      307,
+      196,
+      348,
+      147,
+      98,
+      94,
+      65,
+      106,
+      123
+    ],
+    "minWidth": "1540px",
+    "pageOverflow": false,
+    "tableLayout": "fixed",
+    "tableWidth": 1575,
+    "width": 1920,
+    "wrapperOverflow": "auto",
+    "wrapperWidth": 1575
+  },
+  {
+    "colgroup": 0,
+    "columns": [
+      100,
+      342,
+      219,
+      388,
+      164,
+      110,
+      105,
+      73,
+      119,
+      137
+    ],
+    "minWidth": "1540px",
+    "pageOverflow": false,
+    "tableLayout": "fixed",
+    "tableWidth": 1758,
+    "width": 2560,
+    "wrapperOverflow": "auto",
+    "wrapperWidth": 1758
+  },
+  {
+    "colgroup": 0,
+    "columns": [
+      88,
+      300,
+      192,
+      340,
+      144,
+      96,
+      92,
+      64,
+      104,
+      120
+    ],
+    "minWidth": "1540px",
+    "pageOverflow": false,
+    "tableLayout": "fixed",
+    "tableWidth": 1540,
+    "width": 1366,
+    "wrapperOverflow": "auto",
+    "wrapperWidth": 1021
+  }
+]

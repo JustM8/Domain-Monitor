@@ -56,12 +56,13 @@ function verify(bool $ok, string $message): void
 }
 verify(! Schema::hasTable('sites'), 'Refusing nonempty test database. Create a fresh isolated database first.');
 foreach (glob(database_path('migrations/*.php')) as $file) {
-    if (! str_contains($file, '2026_10_05')) {
+    if (basename($file) < '2026_10_05') {
         (require $file)->up();
     }
 }
 $company = DB::table('companies')->insertGetId(['name' => 'Isolated test']);
-$site = DB::table('sites')->insertGetId(['name' => 'Existing site', 'url' => 'https://example.com', 'company_id' => $company, 'admin_password' => Crypt::encryptString('dummy'), 'api_token' => Crypt::encryptString('dummy-token'),
+$prod = DB::table('statuses')->insertGetId(['code' => 'prod', 'name' => 'Production']);
+$site = DB::table('sites')->insertGetId(['name' => 'Existing site', 'url' => 'https://example.com', 'company_id' => $company, 'status_id' => $prod, 'admin_password' => Crypt::encryptString('dummy'), 'api_token' => Crypt::encryptString('dummy-token'),
     'monitoring_enabled' => true, 'monitoring_interval' => 17, 'monitoring_url' => 'https://example.com/health', 'is_active' => false, 'control_version' => 3, 'confirmed_control_version' => 3, 'confirmed_state' => 'disabled']);
 $before = (array) DB::table('sites')->where('id', $site)->first();
 $before = array_diff_key($before, array_flip(MonitoringInstaller::LEGACY_COLUMNS));
@@ -93,6 +94,7 @@ verify(Crypt::decryptString(DB::table('sites')->where('id', $site)->value('admin
 $m = DB::table('monitoring_monitors')->first();
 verify($m->custom_interval_seconds === null, 'Legacy interval imported');
 verify(DB::table('monitoring_states')->value('availability') === 'unknown', 'Wrong initial state');
+(require database_path('migrations/2026_12_08_000001_update_sites_monitoring_eligibility.php'))->up();
 if (($argv[1] ?? '') === '--upgrade-only') {
     verify(DB::selectOne('SELECT @@session.time_zone AS zone')->zone === '+00:00', 'Non-UTC session');
     echo 'MySQL '.DB::selectOne('SELECT VERSION() AS version')->version.': final cutover + mapping verification + partial DDL retry + business/credentials preservation: PASS'.PHP_EOL;

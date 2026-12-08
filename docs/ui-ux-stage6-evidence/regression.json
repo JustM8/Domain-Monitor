@@ -1,0 +1,282 @@
+[
+  {
+    "overflow": 0,
+    "path": "/portal/sites",
+    "rendered": true,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/sites/1",
+    "rendered": true,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/sites/add",
+    "rendered": true,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support",
+    "rendered": true,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/tickets/1",
+    "rendered": true,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/companies",
+    "rendered": true,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/clients",
+    "rendered": true,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/analytics",
+    "rendered": true,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/settings",
+    "rendered": true,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/sites/1#edit",
+    "rendered": true,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/sites",
+    "rendered": true,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/sites/1",
+    "rendered": true,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/sites/add",
+    "rendered": true,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support",
+    "rendered": true,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/tickets/1",
+    "rendered": true,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/companies",
+    "rendered": true,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/clients",
+    "rendered": true,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/analytics",
+    "rendered": true,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/settings",
+    "rendered": true,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/sites/1#edit",
+    "rendered": true,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/sites",
+    "rendered": true,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/sites/1",
+    "rendered": true,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/sites/add",
+    "rendered": true,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support",
+    "rendered": true,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/tickets/1",
+    "rendered": true,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/companies",
+    "rendered": true,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/clients",
+    "rendered": true,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/analytics",
+    "rendered": true,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/settings",
+    "rendered": true,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/sites/1#edit",
+    "rendered": true,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/sites",
+    "rendered": true,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/sites/1",
+    "rendered": true,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/sites/add",
+    "rendered": true,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support",
+    "rendered": true,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/tickets/1",
+    "rendered": true,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/companies",
+    "rendered": true,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/clients",
+    "rendered": true,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/analytics",
+    "rendered": true,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/support/settings",
+    "rendered": true,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "overflow": 0,
+    "path": "/portal/sites/1#edit",
+    "rendered": true,
+    "theme": "dark",
+    "width": 320
+  }
+]

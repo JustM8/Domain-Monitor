@@ -22,7 +22,7 @@ class MonitoringV2MigrationTest extends TestCase
         DB::setDefaultConnection('v2_upgrade');
         try {
             foreach (glob(database_path('migrations/*.php')) as $path) {
-                if (! str_contains($path, '2026_10_05')) {
+                if (basename($path) < '2026_10_05') {
                     (require $path)->up();
                 }
             }

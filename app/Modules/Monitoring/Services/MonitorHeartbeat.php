@@ -50,7 +50,7 @@ final class MonitorHeartbeat
             $key = DB::table('monitoring_heartbeat_credentials')->where('id', $lookup->id)->first();
             $at = MonitoringTime::now();
             if (! $key || $key->revoked_at || ($key->expires_at && MonitoringTime::parse($key->expires_at)->lte($at)) || ! hash_equals($key->secret_hash, hash('sha256', $match[2]))
-                || ! $m || ! $m->enabled || $m->type !== 'heartbeat' || ! $s->period_id || ! DB::table('sites')->where('id', $m->site_id)->whereNull('deleted_at')->exists()) {
+                || ! $m || $m->type !== 'heartbeat' || ! $s->period_id || ! MonitoringEligibility::allows($m)) {
                 return false;
             }
             if ($job !== null && $job === $s->last_job_run_id) {
@@ -70,14 +70,15 @@ final class MonitorHeartbeat
 
     public function evaluate(int $limit = 100): int
     {
-        $ids = DB::table('monitoring_states as s')->join('monitoring_monitors as m', 'm.id', '=', 's.monitor_id')->where('m.type', 'heartbeat')->where('m.enabled', true)
+        $query = DB::table('monitoring_states as s')->join('monitoring_monitors as m', 'm.id', '=', 's.monitor_id');
+        $ids = MonitoringEligibility::monitors($query, 'm')->where('m.type', 'heartbeat')
             ->where('s.next_due_at', '<=', MonitoringTime::store(MonitoringTime::now()))->orderBy('s.next_due_at')->limit($limit)->pluck('m.id');
         foreach ($ids as $id) {
             DB::transaction(function () use ($id) {
                 $m = DB::table('monitoring_monitors')->where('id', $id)->lockForUpdate()->first();
                 $s = DB::table('monitoring_states')->where('monitor_id', $id)->lockForUpdate()->first();
                 $at = MonitoringTime::now();
-                if (! $m->enabled || ! $s->period_id || ! $s->deadline_at || MonitoringTime::parse($s->deadline_at)->gt($at)) {
+                if (! $m || ! $s->period_id || ! $s->deadline_at || MonitoringTime::parse($s->deadline_at)->gt($at) || ! MonitoringEligibility::allows($m)) {
                     return;
                 }
                 app(MonitorHistory::class)->flush($m, $s, $at);

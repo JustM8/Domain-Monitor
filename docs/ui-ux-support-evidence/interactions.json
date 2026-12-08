@@ -1,0 +1,184 @@
+[
+  {
+    "scenario": "select",
+    "chips": "Андрій Бондаренко ×\nМарія Шевченко ×\nОлена Коваль ×",
+    "selected": [
+      {
+        "name": "topics[0][responsible_user_ids][]",
+        "value": "6"
+      },
+      {
+        "name": "topics[0][responsible_user_ids][]",
+        "value": "7"
+      },
+      {
+        "name": "topics[0][responsible_user_ids][]",
+        "value": "5"
+      },
+      {
+        "name": "topics[1][responsible_user_ids][]",
+        "value": "6"
+      },
+      {
+        "name": "topics[1][responsible_user_ids][]",
+        "value": "7"
+      },
+      {
+        "name": "topics[2][responsible_user_ids][]",
+        "value": "6"
+      },
+      {
+        "name": "topics[2][responsible_user_ids][]",
+        "value": "7"
+      },
+      {
+        "name": "topics[3][responsible_user_ids][]",
+        "value": "6"
+      },
+      {
+        "name": "topics[3][responsible_user_ids][]",
+        "value": "7"
+      }
+    ]
+  },
+  {
+    "scenario": "search-no-results",
+    "visible": true
+  },
+  {
+    "scenario": "escape",
+    "focus": "SUMMARY",
+    "open": false
+  },
+  {
+    "scenario": "clear-all",
+    "text": "Відповідальних ще не обрано"
+  },
+  {
+    "scenario": "new-row-keyboard",
+    "checked": true,
+    "submitCount": 1,
+    "uniqueIds": true
+  },
+  {
+    "scenario": "modal-open",
+    "focus": "supportClientDescription",
+    "overflow": 0,
+    "role": "dialog",
+    "shown": true
+  },
+  {
+    "scenario": "modal-escape",
+    "focus": "Опис клієнта\n        Клієнт 28 · Катерина ОлександрівнаСинтетичні дані. Довга примітка про робочі домовленості та особливості комунікації.",
+    "shown": false
+  },
+  {
+    "scenario": "GET-search-status",
+    "rows": 10,
+    "statuses": [
+      "Нове",
+      "Нове",
+      "Нове",
+      "Нове",
+      "Нове",
+      "Нове",
+      "Нове",
+      "Нове",
+      "Нове",
+      "Нове"
+    ],
+    "url": "http://127.0.0.1:8793/portal/support?search=DEMO&status=new&type="
+  },
+  {
+    "scenario": "pagination-keeps-search",
+    "rows": 8,
+    "url": "http://127.0.0.1:8793/portal/support?search=DEMO&page=2"
+  },
+  {
+    "scenario": "empty-tickets",
+    "visible": true
+  },
+  {
+    "scenario": "open-ticket-from-mobile",
+    "messages": 3,
+    "subject": true,
+    "url": "http://127.0.0.1:8793/portal/support/tickets/1"
+  },
+  {
+    "scenario": "modal-tab-boundary",
+    "inside": true
+  },
+  {
+    "scenario": "modal-close-focus-return-settled",
+    "backdrops": 0,
+    "focusTag": "BUTTON",
+    "focusText": "Повний опис"
+  },
+  {
+    "scenario": "theme-chart-data-and-tokens",
+    "sameData": true,
+    "darkToken": "#a7b0bf",
+    "lightToken": "#667085",
+    "ready": "true"
+  },
+  {
+    "scenario": "script-free-picker-fallback",
+    "checked": 8,
+    "choices": 32,
+    "open": true,
+    "overflow": 0,
+    "save": 1,
+    "scripts": 0
+  },
+  {
+    "scenario": "empty-analytics",
+    "empty": 4,
+    "overflow": 0,
+    "visibleCanvas": 0
+  },
+  {
+    "scenario": "reply-draft-only",
+    "action": "http://127.0.0.1:8793/portal/support/tickets/1/reply",
+    "body": "Локальна чернетка для перевірки поля відповіді.",
+    "method": "post"
+  },
+  {
+    "scenario": "client-search",
+    "rows": 11,
+    "url": "http://127.0.0.1:8793/portal/support/clients?search=client.1"
+  },
+  {
+    "scenario": "company-open-preserves-filters",
+    "assignments": "Консультація — Марія Шевченко\nНалаштування — Олена Коваль",
+    "back": "http://127.0.0.1:8793/portal/support/companies?scope=all&search=%D0%94%D0%B5%D0%BC%D0%BE%2001",
+    "clients": "Бренд клієнта 1 · Клієнт 1 · Катерина Олександрівна",
+    "url": "http://127.0.0.1:8793/portal/support/companies/2?scope=all&search=%D0%94%D0%B5%D0%BC%D0%BE%2001"
+  },
+  {
+    "scenario": "manager-client-readonly",
+    "editable": 0,
+    "heading": "Клієнт підтримки: Клієнт 1 · Катерина Олександрівна",
+    "save": 0
+  },
+  {
+    "scenario": "manager-all-denied",
+    "title": "Forbidden"
+  },
+  {
+    "scenario": "pm-all-allowed",
+    "rows": 20,
+    "title": "Мої компанії · Портал керування"
+  },
+  {
+    "scenario": "combined-search-status-topic",
+    "rows": 3,
+    "url": "http://127.0.0.1:8793/portal/support?search=DEMO&status=new&type=consultation"
+  },
+  {
+    "scenario": "table-end-settled",
+    "left": 419,
+    "max": 419,
+    "openRight": 1308.53125,
+    "viewport": 1366
+  }
+]

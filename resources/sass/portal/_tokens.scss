@@ -1,0 +1,74 @@
+// Neutral shared UI and shell tokens. Legacy modules opt in explicitly.
+:root {
+    --adm-text-size: 14px;
+    --adm-line-height: 1.6;
+    --adm-space-2: 8px;
+    --adm-touch-target: 44px;
+    --adm-focus-width: 2px;
+    --adm-font: "Segoe UI", -apple-system, BlinkMacSystemFont, "Noto Sans", Arial, sans-serif;
+    --adm-bg: #f9fafb;
+    --adm-surface: #fff;
+    --adm-surface-alt: #f2f4f7;
+    --adm-text: #101828;
+    --adm-secondary: #344054;
+    --adm-muted: #667085;
+    --adm-border: #e4e7ec;
+    --adm-primary: #465fff;
+    --adm-primary-hover: #3641f5;
+    --adm-primary-soft: #eef4ff;
+    --adm-primary-border: #c7d7fe;
+    --adm-success: #067647;
+    --adm-success-soft: #ecfdf3;
+    --adm-success-border: #abefc6;
+    --adm-danger: #b42318;
+    --adm-danger-soft: #fef3f2;
+    --adm-danger-border: #fecdca;
+    --adm-warning: #93370d;
+    --adm-warning-soft: #fffaeb;
+    --adm-warning-border: #fedf89;
+    --adm-info: #175cd3;
+    --adm-info-soft: #eff8ff;
+    --adm-info-border: #b2ddff;
+    --adm-focus: 0 0 0 4px rgba(70, 95, 255, .18);
+    --adm-shadow: 0 1px 3px rgba(16, 24, 40, .04), 0 1px 2px rgba(16, 24, 40, .03);
+    --adm-shadow-menu: 0 12px 24px rgba(16, 24, 40, .1), 0 4px 8px rgba(16, 24, 40, .05);
+    --adm-radius: 12px;
+    --adm-sidebar-width: 280px;
+    --adm-content-padding: 24px;
+}
+
+html[data-theme="dark"],
+html[data-bs-theme="dark"],
+body[data-theme="dark"] {
+    color-scheme: dark;
+    --adm-bg: #101828;
+    --adm-surface: #1a2231;
+    --adm-surface-alt: #202b3c;
+    --adm-text: #f9fafb;
+    --adm-secondary: #d0d5dd;
+    --adm-muted: #a7b0bf;
+    --adm-border: #344054;
+    --adm-primary: #7592ff;
+    --adm-primary-hover: #94aaff;
+    --adm-primary-soft: #253358;
+    --adm-primary-border: #3d528b;
+    --adm-success: #75e0a7;
+    --adm-success-soft: #143a2c;
+    --adm-success-border: #23533f;
+    --adm-danger: #fda29b;
+    --adm-danger-soft: #482825;
+    --adm-danger-border: #733d38;
+    --adm-warning: #fec84b;
+    --adm-warning-soft: #45351f;
+    --adm-warning-border: #6a512b;
+    --adm-info: #84caff;
+    --adm-info-soft: #1b3752;
+    --adm-info-border: #305675;
+    --adm-focus: 0 0 0 4px rgba(117, 146, 255, .22);
+    --adm-shadow: 0 1px 3px rgba(0, 0, 0, .12);
+    --adm-shadow-menu: 0 12px 32px rgba(0, 0, 0, .3);
+}
+
+html[data-sidebar-collapsed="true"] {
+    --adm-sidebar-width: 80px;
+}

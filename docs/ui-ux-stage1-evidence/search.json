@@ -1,0 +1,668 @@
+[
+  {
+    "path": "/portal/ftp",
+    "query": "stage1",
+    "url": "http://127.0.0.1:8788/portal/ftp?search=stage1",
+    "input": "stage1",
+    "rows": 1,
+    "text": "Демонстраційна агенція\t\nПроєкт 01 — Інтернет-магазин\n\tftp.stage1.example.test:21\tstage1-test\t\nРедагувати\nЕкспорт FileZilla\nВидалити",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 254,
+        "scroll": 999
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/ftp",
+    "query": "record-that-does-not-exist-stage1",
+    "url": "http://127.0.0.1:8788/portal/ftp?search=record-that-does-not-exist-stage1",
+    "input": "record-that-does-not-exist-stage1",
+    "rows": 1,
+    "text": "Порожньо",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 254,
+        "scroll": 580
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/ftp",
+    "query": "",
+    "url": "http://127.0.0.1:8788/portal/ftp?search=",
+    "input": "",
+    "rows": 1,
+    "text": "Демонстраційна агенція\t\nПроєкт 01 — Інтернет-магазин\n\tftp.stage1.example.test:21\tstage1-test\t\nРедагувати\nЕкспорт FileZilla\nВидалити",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 254,
+        "scroll": 999
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/hosting",
+    "query": "Stage1",
+    "url": "http://127.0.0.1:8788/portal/hosting?search=Stage1",
+    "input": "Stage1",
+    "rows": 1,
+    "text": "Stage1 Hosting\tSynthetic provider\thttps://panel.example.test\t1\t\nРедагувати\nВидалити",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 254,
+        "scroll": 734
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/hosting",
+    "query": "record-that-does-not-exist-stage1",
+    "url": "http://127.0.0.1:8788/portal/hosting?search=record-that-does-not-exist-stage1",
+    "input": "record-that-does-not-exist-stage1",
+    "rows": 1,
+    "text": "Порожньо",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 254,
+        "scroll": 580
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/hosting",
+    "query": "",
+    "url": "http://127.0.0.1:8788/portal/hosting?search=",
+    "input": "",
+    "rows": 1,
+    "text": "Stage1 Hosting\tSynthetic provider\thttps://panel.example.test\t1\t\nРедагувати\nВидалити",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 254,
+        "scroll": 734
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/hosting-accounts",
+    "query": "Stage1",
+    "url": "http://127.0.0.1:8788/portal/hosting-accounts?search=Stage1",
+    "input": "Stage1",
+    "rows": 1,
+    "text": "Демонстраційна агенція\tStage1 Account\tStage1 Hosting\t\nПроєкт 01 — Інтернет-магазин\n\tstage1-test\t\nРедагувати\nВидалити",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 254,
+        "scroll": 932
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/hosting-accounts",
+    "query": "record-that-does-not-exist-stage1",
+    "url": "http://127.0.0.1:8788/portal/hosting-accounts?search=record-that-does-not-exist-stage1",
+    "input": "record-that-does-not-exist-stage1",
+    "rows": 1,
+    "text": "Порожньо",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 254,
+        "scroll": 580
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/hosting-accounts",
+    "query": "",
+    "url": "http://127.0.0.1:8788/portal/hosting-accounts?search=",
+    "input": "",
+    "rows": 1,
+    "text": "Демонстраційна агенція\tStage1 Account\tStage1 Hosting\t\nПроєкт 01 — Інтернет-магазин\n\tstage1-test\t\nРедагувати\nВидалити",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 254,
+        "scroll": 932
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/companies",
+    "query": "Демонстраційна",
+    "url": "http://127.0.0.1:8788/portal/companies?search=%D0%94%D0%B5%D0%BC%D0%BE%D0%BD%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D0%B9%D0%BD%D0%B0",
+    "input": "Демонстраційна",
+    "rows": 1,
+    "text": "Демонстраційна агенція\t\nНе призначено\n\t35\t1\t1\tПорожньо\t\nРедагувати\nВидалити",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 254,
+        "scroll": 971
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/companies",
+    "query": "record-that-does-not-exist-stage1",
+    "url": "http://127.0.0.1:8788/portal/companies?search=record-that-does-not-exist-stage1",
+    "input": "record-that-does-not-exist-stage1",
+    "rows": 1,
+    "text": "Порожньо",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 254,
+        "scroll": 662
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/companies",
+    "query": "",
+    "url": "http://127.0.0.1:8788/portal/companies?search=",
+    "input": "",
+    "rows": 1,
+    "text": "Демонстраційна агенція\t\nНе призначено\n\t35\t1\t1\tПорожньо\t\nРедагувати\nВидалити",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 254,
+        "scroll": 971
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/users",
+    "query": "admin@ui.test",
+    "url": "http://127.0.0.1:8788/portal/users?search=admin%40ui.test",
+    "input": "admin@ui.test",
+    "rows": 1,
+    "text": "Адміністратор preview\tАдміністратор preview\tПорожньо\tadmin@ui.test\tАдміністратор preview\t\nПошту підтверджено\nАктивний\n\t\nАктивний\nТак\nЗаморозити\n\t\nПерегляд\nРедагувати",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 254,
+        "scroll": 1309
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/users",
+    "query": "record-that-does-not-exist-stage1",
+    "url": "http://127.0.0.1:8788/portal/users?search=record-that-does-not-exist-stage1",
+    "input": "record-that-does-not-exist-stage1",
+    "rows": 1,
+    "text": "Порожньо",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 254,
+        "scroll": 584
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/users",
+    "query": "",
+    "url": "http://127.0.0.1:8788/portal/users?search=",
+    "input": "",
+    "rows": 4,
+    "text": "Адміністратор preview\tАдміністратор preview\tПорожньо\tadmin@ui.test\tАдміністратор preview\t\nПошту підтверджено\nАктивний\n\t\nАктивний\nТак\nЗаморозити\n\t\nПерегляд\nРедагувати\n\nПроєктний менеджер preview\tПроєкт",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 254,
+        "scroll": 1472
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/support/clients",
+    "query": "Stage1",
+    "url": "http://127.0.0.1:8788/portal/support/clients?search=Stage1",
+    "input": "Stage1",
+    "rows": 1,
+    "text": "Stage1 Client\nclient@example.test\n\t\nДемонстраційна агенція\n\t\nПорожньо\n900001\n\tОчікує компанію\t\nПорожньо\n\tПорожньо\tРедагувати",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 286,
+        "scroll": 852
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/support/clients",
+    "query": "record-that-does-not-exist-stage1",
+    "url": "http://127.0.0.1:8788/portal/support/clients?search=record-that-does-not-exist-stage1",
+    "input": "record-that-does-not-exist-stage1",
+    "rows": 1,
+    "text": "Порожньо",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 286,
+        "scroll": 580
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/support/clients",
+    "query": "",
+    "url": "http://127.0.0.1:8788/portal/support/clients?search=",
+    "input": "",
+    "rows": 1,
+    "text": "Stage1 Client\nclient@example.test\n\t\nДемонстраційна агенція\n\t\nПорожньо\n900001\n\tОчікує компанію\t\nПорожньо\n\tПорожньо\tРедагувати",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "page": 320,
+    "portal": true,
+    "search": [
+      {
+        "left": 33,
+        "right": 203,
+        "tag": "INPUT",
+        "visible": true,
+        "width": 170
+      },
+      {
+        "left": 211,
+        "right": 287,
+        "tag": "BUTTON",
+        "visible": true,
+        "width": 76
+      }
+    ],
+    "tables": [
+      {
+        "client": 286,
+        "scroll": 852
+      }
+    ],
+    "theme": "dark",
+    "width": 320
+  }
+]

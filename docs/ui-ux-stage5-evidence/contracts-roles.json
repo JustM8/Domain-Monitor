@@ -1,0 +1,65 @@
+{
+  "contractResults": [
+    {
+      "page": "index",
+      "equal": true,
+      "before": 22,
+      "after": 22
+    },
+    {
+      "page": "detail",
+      "equal": true,
+      "before": 7,
+      "after": 7
+    },
+    {
+      "page": "add",
+      "equal": true,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "page": "edit",
+      "equal": true,
+      "before": 7,
+      "after": 7
+    }
+  ],
+  "roleResults": [
+    {
+      "api": false,
+      "controlForms": 4,
+      "edit": true,
+      "heading": "Демо-магазин — каталог та інтеграція з довгою назвою проєкту",
+      "overflow": 0,
+      "remoteSelect": true,
+      "role": "admin"
+    },
+    {
+      "api": false,
+      "controlForms": 3,
+      "edit": false,
+      "heading": "Демо-магазин — каталог та інтеграція з довгою назвою проєкту",
+      "overflow": 0,
+      "remoteSelect": true,
+      "role": "pm"
+    },
+    {
+      "api": false,
+      "controlForms": 0,
+      "edit": true,
+      "heading": "Демо-магазин — каталог та інтеграція з довгою назвою проєкту",
+      "overflow": 0,
+      "remoteSelect": false,
+      "role": "developer"
+    },
+    {
+      "api": false,
+      "controlForms": 0,
+      "edit": false,
+      "overflow": 0,
+      "remoteSelect": false,
+      "role": "manager"
+    }
+  ]
+}

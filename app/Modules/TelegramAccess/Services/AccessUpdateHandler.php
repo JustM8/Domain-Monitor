@@ -75,6 +75,9 @@ final class AccessUpdateHandler
         }
 
         if (preg_match('/^ta:page:(sites|hostings|ftp):(\d+)$/', $data, $page)) {
+            if (! $this->allowTechnicalAction($telegram, $user, $chatId, $page[1], $callbackId)) {
+                return;
+            }
             $telegram->answerCallbackQuery($callbackId);
             $method = ['sites' => 'sendSitesList', 'hostings' => 'sendHostingsList', 'ftp' => 'sendFtpList'][$page[1]];
             $this->$method($telegram, $user, $chatId, min(10000, (int) $page[2]));
@@ -89,6 +92,9 @@ final class AccessUpdateHandler
         }
 
         if ($data === 'ta:sites') {
+            if (! $this->allowTechnicalAction($telegram, $user, $chatId, 'sites', $callbackId)) {
+                return;
+            }
             $telegram->answerCallbackQuery($callbackId, __('portal.telegram_access_sites_short'));
             $this->sendSitesList($telegram, $user->fresh(), $chatId);
 
@@ -96,6 +102,9 @@ final class AccessUpdateHandler
         }
 
         if ($data === 'ta:hostings') {
+            if (! $this->allowTechnicalAction($telegram, $user, $chatId, 'hostings', $callbackId)) {
+                return;
+            }
             $telegram->answerCallbackQuery($callbackId, __('portal.telegram_access_hosting_short'));
             $this->sendHostingsList($telegram, $user->fresh(), $chatId);
 
@@ -103,6 +112,9 @@ final class AccessUpdateHandler
         }
 
         if ($data === 'ta:ftp') {
+            if (! $this->allowTechnicalAction($telegram, $user, $chatId, 'ftp', $callbackId)) {
+                return;
+            }
             $telegram->answerCallbackQuery($callbackId, __('portal.telegram_access_ftp_short'));
             $this->sendFtpList($telegram, $user->fresh(), $chatId);
 
@@ -110,8 +122,11 @@ final class AccessUpdateHandler
         }
 
         if (Str::startsWith($data, 'ta:site:')) {
+            if (! $this->allowTechnicalAction($telegram, $user, $chatId, 'sites', $callbackId)) {
+                return;
+            }
             $siteId = (int) Str::afterLast($data, ':');
-            $site = $this->resolveSiteById($siteId);
+            $site = $this->resolveSiteById($user, $siteId);
 
             if (! $site) {
                 $telegram->answerCallbackQuery($callbackId, __('portal.telegram_access_site_not_found'));
@@ -126,6 +141,9 @@ final class AccessUpdateHandler
         }
 
         if (Str::startsWith($data, 'ta:hosting:')) {
+            if (! $this->allowTechnicalAction($telegram, $user, $chatId, 'hostings', $callbackId)) {
+                return;
+            }
             $hostingId = (int) Str::afterLast($data, ':');
             $hosting = $this->resolveHostingById($hostingId);
 
@@ -142,6 +160,9 @@ final class AccessUpdateHandler
         }
 
         if (Str::startsWith($data, 'ta:ftpfile:')) {
+            if (! $this->allowTechnicalAction($telegram, $user, $chatId, 'ftp', $callbackId)) {
+                return;
+            }
             $ftpId = (int) Str::afterLast($data, ':');
             $ftp = $this->resolveFtpById($ftpId);
 
@@ -152,12 +173,15 @@ final class AccessUpdateHandler
             }
 
             $telegram->answerCallbackQuery($callbackId, __('portal.telegram_access_file_sent'));
-            $this->sendFtpFile($telegram, $ftp, $chatId);
+            $this->sendFtpFile($telegram, $user, $ftp, $chatId);
 
             return;
         }
 
         if (Str::startsWith($data, 'ta:ftp:')) {
+            if (! $this->allowTechnicalAction($telegram, $user, $chatId, 'ftp', $callbackId)) {
+                return;
+            }
             $ftpId = (int) Str::afterLast($data, ':');
             $ftp = $this->resolveFtpById($ftpId);
 
@@ -188,6 +212,16 @@ final class AccessUpdateHandler
             $telegram->sendMessage($chatId, __('portal.telegram_access_confirm_first'));
             $this->sendStatusCard($telegram, $user, $chatId);
 
+            return true;
+        }
+
+        $action = match ($command) {
+            'sites', 'site' => 'sites',
+            'hostings', 'hosting' => 'hostings',
+            'ftp', 'filezilla' => 'ftp',
+            default => null,
+        };
+        if ($action && ! $this->allowTechnicalAction($telegram, $user, $chatId, $action)) {
             return true;
         }
 
@@ -238,7 +272,7 @@ final class AccessUpdateHandler
             '👤 <b>'.e(__('portal.telegram_access_user')).':</b> '.e($user->displayName()),
             '📌 <b>'.e(__('portal.telegram_access_status')).':</b> '.e($statusLabel),
             '💬 <b>'.e(__('portal.telegram_username')).':</b> '.e($user->telegram_username ? '@'.ltrim($user->telegram_username, '@') : __('portal.empty')),
-            '🕒 <b>'.e(__('portal.telegram_verified_at')).':</b> '.e($user->telegram_verified_at?->format('d.m.Y H:i') ?? __('portal.empty')),
+            '🕒 <b>'.e(__('portal.telegram_verified_at')).':</b> '.e(\App\Modules\Shared\Support\PortalTime::display($user->telegram_verified_at, 'd.m.Y H:i', __('portal.empty'))),
         ];
 
         if (! $isLinked) {
@@ -267,14 +301,14 @@ final class AccessUpdateHandler
         $lines[] = '📋 <b>'.e(__('portal.telegram_access_menu_hint')).'</b>';
 
         $telegram->sendMessage($chatId, implode("\n", $lines), [
-            'reply_markup' => $this->buildMainMenuKeyboard(),
+            'reply_markup' => $this->buildMainMenuKeyboard($user),
         ]);
     }
 
     protected function sendSitesList(TelegramBotService $telegram, User $user, string $chatId, int $page = 1): void
     {
         $sites = Site::query()
-            ->with(['company', 'hostingAccounts.hosting', 'ftpAccounts'])
+            ->with('company')
             ->orderBy('name')
             ->paginate(20, ['*'], 'page', max(1, $page));
 
@@ -424,7 +458,7 @@ final class AccessUpdateHandler
 
     protected function sendSiteByArgument(TelegramBotService $telegram, User $user, string $argument, string $chatId): void
     {
-        $site = $this->resolveSite($argument);
+        $site = $this->resolveSite($user, $argument);
 
         if (! $site) {
             $telegram->sendMessage($chatId, __('portal.telegram_access_site_not_found'));
@@ -445,20 +479,20 @@ final class AccessUpdateHandler
             return;
         }
 
-        $this->sendFtpFile($telegram, $ftp, $chatId);
+        $this->sendFtpFile($telegram, $user, $ftp, $chatId);
     }
 
     protected function sendSiteCard(TelegramBotService $telegram, User $user, Site $site, string $chatId): void
     {
-        $site->loadMissing(['company', 'hostingAccounts.hosting', 'ftpAccounts.company']);
+        $site->loadMissing($this->siteRelations($user));
 
-        $hostingLines = $site->hostingAccounts->map(function (HostingAccount $account) {
+        $hostingLines = $this->canTechnicalAction($user, 'hostings') ? $site->hostingAccounts->map(function (HostingAccount $account) {
             return '• '.e($account->title ?: $account->hosting?->name ?: __('portal.empty')).' · '.e($account->login).' / '.e($account->decryptedPassword())."\nSSH: ".e($account->ssh_host).' · '.e($account->ssh_login).' / '.e($account->decryptedSshPassword());
-        })->all();
+        })->all() : [];
 
-        $ftpLines = $site->ftpAccounts->map(function (FtpAccount $ftp) {
+        $ftpLines = $user->canPortal('ftp.read') ? $site->ftpAccounts->map(function (FtpAccount $ftp) {
             return '• '.e($ftp->host.':'.($ftp->port ?: 21)).' · '.e($ftp->login ?: __('portal.empty')).' / '.e($ftp->decryptedPassword());
-        })->all();
+        })->all() : [];
 
         $lines = [
             '🌐 <b>'.e($site->name).'</b>',
@@ -556,8 +590,11 @@ final class AccessUpdateHandler
         ]);
     }
 
-    protected function sendFtpFile(TelegramBotService $telegram, FtpAccount $ftp, string $chatId): void
+    protected function sendFtpFile(TelegramBotService $telegram, User $user, FtpAccount $ftp, string $chatId): void
     {
+        if (! $this->allowTechnicalAction($telegram, $user, $chatId, 'ftp')) {
+            return;
+        }
         $xml = $this->buildFileZillaXml($ftp);
         $site = $ftp->sites->first() ?? $ftp->site;
         $baseName = Str::slug($site?->name ?: $ftp->host) ?: 'ftp-account';
@@ -618,19 +655,55 @@ final class AccessUpdateHandler
 XML;
     }
 
-    protected function buildMainMenuKeyboard(): array
+    protected function canTechnicalAction(User $user, string $action): bool
     {
+        return $user->canUseAccessBot() && $user->telegramIsLinked() && match ($action) {
+            'sites' => $user->canPortal('sites.read'),
+            'hostings' => $user->canPortal('hosting.read') && $user->canPortal('hosting-accounts.read'),
+            'ftp' => $user->canPortal('ftp.read'),
+            default => false,
+        };
+    }
+
+    protected function allowTechnicalAction(TelegramBotService $telegram, User $user, string $chatId, string $action, ?string $callbackId = null): bool
+    {
+        if ($this->canTechnicalAction($user, $action)) {
+            return true;
+        }
+        $message = 'У вас немає дозволу на перегляд цих даних.';
+        if ($callbackId !== null) {
+            $telegram->answerCallbackQuery($callbackId, $message, true);
+        } else {
+            $telegram->sendMessage($chatId, $message, ['reply_markup' => $this->buildMainMenuKeyboard($user)]);
+        }
+
+        return false;
+    }
+
+    protected function siteRelations(User $user): array
+    {
+        $relations = ['company'];
+        if ($this->canTechnicalAction($user, 'hostings')) {
+            $relations[] = 'hostingAccounts.hosting';
+        }
+        if ($user->canPortal('ftp.read')) {
+            $relations[] = 'ftpAccounts.company';
+        }
+
+        return $relations;
+    }
+
+    protected function buildMainMenuKeyboard(User $user): array
+    {
+        $buttons = [['text' => __('portal.telegram_status_button')]];
+        foreach (['sites' => 'portal.telegram_sites_button', 'hostings' => 'portal.telegram_hostings_button', 'ftp' => 'portal.telegram_ftp_button'] as $action => $label) {
+            if ($this->canTechnicalAction($user, $action)) {
+                $buttons[] = ['text' => __($label)];
+            }
+        }
+
         return [
-            'keyboard' => [
-                [
-                    ['text' => __('portal.telegram_status_button')],
-                    ['text' => __('portal.telegram_sites_button')],
-                ],
-                [
-                    ['text' => __('portal.telegram_hostings_button')],
-                    ['text' => __('portal.telegram_ftp_button')],
-                ],
-            ],
+            'keyboard' => array_chunk($buttons, 2),
             'resize_keyboard' => true,
             'is_persistent' => true,
         ];
@@ -672,13 +745,13 @@ XML;
         return $user && $user->canUseAccessBot() && $user->telegramIsLinked() ? $user : null;
     }
 
-    protected function resolveSiteById(int $siteId): ?Site
+    protected function resolveSiteById(User $user, int $siteId): ?Site
     {
         if ($siteId <= 0) {
             return null;
         }
 
-        return Site::query()->with(['company', 'hostingAccounts.hosting', 'ftpAccounts.company', 'ftpAccounts.sites'])->find($siteId);
+        return Site::query()->with($this->siteRelations($user))->find($siteId);
     }
 
     protected function resolveHostingById(int $hostingId): ?Hosting
@@ -699,7 +772,7 @@ XML;
         return FtpAccount::query()->with(['company', 'site', 'sites'])->find($ftpId);
     }
 
-    protected function resolveSite(string $argument): ?Site
+    protected function resolveSite(User $user, string $argument): ?Site
     {
         $argument = trim($argument);
 
@@ -708,11 +781,11 @@ XML;
         }
 
         if (ctype_digit($argument)) {
-            return $this->resolveSiteById((int) $argument);
+            return $this->resolveSiteById($user, (int) $argument);
         }
 
         return Site::query()
-            ->with(['company', 'hostingAccounts.hosting', 'ftpAccounts.company', 'ftpAccounts.sites'])
+            ->with($this->siteRelations($user))
             ->where(function ($query) use ($argument) {
                 $query->where('name', 'like', '%'.$argument.'%')
                     ->orWhere('url', 'like', '%'.$argument.'%')

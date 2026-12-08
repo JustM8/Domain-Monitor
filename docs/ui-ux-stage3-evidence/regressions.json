@@ -1,0 +1,642 @@
+[
+  {
+    "path": "/portal/monitoring",
+    "client": 1905,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1905,
+    "regions": [],
+    "theme": "dark",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/monitoring",
+    "client": 305,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 305,
+    "regions": [],
+    "theme": "dark",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "client": 1905,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1905,
+    "regions": [],
+    "theme": "dark",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "client": 305,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 305,
+    "regions": [],
+    "theme": "dark",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "client": 1905,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1905,
+    "regions": [],
+    "theme": "dark",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "client": 305,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 305,
+    "regions": [],
+    "theme": "dark",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/ftp",
+    "client": 1920,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1920,
+    "regions": [
+      {
+        "client": 1742,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1742,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/ftp",
+    "client": 320,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 320,
+    "regions": [
+      {
+        "client": 254,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 580,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/hosting",
+    "client": 1920,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1920,
+    "regions": [
+      {
+        "client": 1742,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1742,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/hosting",
+    "client": 320,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 320,
+    "regions": [
+      {
+        "client": 254,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 580,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/companies",
+    "client": 1920,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1920,
+    "regions": [
+      {
+        "client": 1742,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1742,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/companies",
+    "client": 320,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 320,
+    "regions": [
+      {
+        "client": 254,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1677,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/users",
+    "client": 1920,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1920,
+    "regions": [
+      {
+        "client": 1742,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1742,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/users",
+    "client": 320,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 320,
+    "regions": [
+      {
+        "client": 254,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1472,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/statuses/add",
+    "client": 1920,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1920,
+    "regions": [],
+    "theme": "dark",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/statuses/add",
+    "client": 320,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 320,
+    "regions": [],
+    "theme": "dark",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/monitoring",
+    "client": 1905,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1905,
+    "regions": [],
+    "theme": "light",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/monitoring",
+    "client": 305,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 305,
+    "regions": [],
+    "theme": "light",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "client": 1905,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1905,
+    "regions": [],
+    "theme": "light",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "client": 305,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 305,
+    "regions": [],
+    "theme": "light",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "client": 1905,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1905,
+    "regions": [],
+    "theme": "light",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "client": 305,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 305,
+    "regions": [],
+    "theme": "light",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/ftp",
+    "client": 1920,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1920,
+    "regions": [
+      {
+        "client": 1742,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1742,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "light",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/ftp",
+    "client": 320,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 320,
+    "regions": [
+      {
+        "client": 254,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 580,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "light",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/hosting",
+    "client": 1920,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1920,
+    "regions": [
+      {
+        "client": 1742,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1742,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "light",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/hosting",
+    "client": 320,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 320,
+    "regions": [
+      {
+        "client": 254,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 580,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "light",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/companies",
+    "client": 1920,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1920,
+    "regions": [
+      {
+        "client": 1742,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1742,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "light",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/companies",
+    "client": 320,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 320,
+    "regions": [
+      {
+        "client": 254,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1677,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "light",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/users",
+    "client": 1920,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1920,
+    "regions": [
+      {
+        "client": 1742,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1742,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "light",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/users",
+    "client": 320,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 320,
+    "regions": [
+      {
+        "client": 254,
+        "left": 0,
+        "name": "Таблиця з горизонтальним прокручуванням",
+        "scroll": 1472,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "light",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 1,
+    "legacyWrappers": 1,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/statuses/add",
+    "client": 1920,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 1920,
+    "regions": [],
+    "theme": "light",
+    "width": 1920,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  },
+  {
+    "path": "/portal/statuses/add",
+    "client": 320,
+    "collapsed": "true",
+    "controls": [],
+    "delta": 0,
+    "page": 320,
+    "regions": [],
+    "theme": "light",
+    "width": 320,
+    "wrappers": 0,
+    "legacyHints": 0,
+    "legacyWrappers": 0,
+    "nestedLegacy": 0,
+    "newNavigation": 0
+  }
+]

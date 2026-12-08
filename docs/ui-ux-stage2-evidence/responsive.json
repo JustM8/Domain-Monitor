@@ -1,0 +1,6562 @@
+[
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 2545,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 1905,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 1425,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 1351,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 1009,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 753,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 753,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 375,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 375,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 305,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 305,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 2545,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1905,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1425,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1351,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1009,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 753,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 753,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 375,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 375,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 305,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 305,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 2545,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 1905,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 1425,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 1351,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 1009,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 753,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 753,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 375,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 375,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 305,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 305,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 2545,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 1905,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 1425,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 1351,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 1009,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 753,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 753,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 375,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 375,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 305,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 305,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 2560,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2560,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 1920,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1920,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 1440,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1440,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 1366,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1366,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 1024,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1024,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 768,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 390,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 320,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 2545,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 2545,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1905,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1905,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1425,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1425,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1351,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1351,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1009,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1009,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 753,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 753,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 375,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 375,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 305,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 305,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 2560,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 2560,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 1920,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1920,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 1440,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1440,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 1366,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1366,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 1024,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1024,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 768,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 768,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 390,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 390,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 320,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 320,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 2560,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2560,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 1920,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1920,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 1440,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1440,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 1366,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1366,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 1024,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1024,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 768,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 390,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 320,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 2545,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 1905,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 1425,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 1351,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 1009,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 753,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 753,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 375,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 375,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "expanded-or-mobile-closed",
+    "client": 305,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 305,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 2545,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1905,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1425,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1351,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1009,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 753,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 753,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 375,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 375,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 305,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 305,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 2545,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 1905,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 1425,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 1351,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 1009,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 753,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 753,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 375,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 375,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "expanded-or-mobile-closed",
+    "client": 305,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 305,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 2545,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 1905,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 1425,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 1351,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 1009,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 753,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 753,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 375,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 375,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "expanded-or-mobile-closed",
+    "client": 305,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 305,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 2560,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2560,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 1920,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1920,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 1440,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1440,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 1366,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1366,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 1024,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1024,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 768,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 390,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "expanded-or-mobile-closed",
+    "client": 320,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 2545,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 2545,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1905,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1905,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1425,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1425,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1351,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1351,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 1009,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1009,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 753,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 753,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 375,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 375,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "expanded-or-mobile-closed",
+    "client": 305,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 305,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 2560,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 2560,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 1920,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1920,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 1440,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1440,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 1366,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1366,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 1024,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1024,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 768,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 768,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 390,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 390,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "expanded-or-mobile-closed",
+    "client": 320,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 320,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 2560,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2560,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 1920,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1920,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 1440,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1440,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 1366,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1366,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 1024,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1024,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 768,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 390,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "expanded-or-mobile-closed",
+    "client": 320,
+    "collapsed": "false",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "collapsed",
+    "client": 2545,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "collapsed",
+    "client": 1905,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "collapsed",
+    "client": 1425,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "collapsed",
+    "client": 1351,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "collapsed",
+    "client": 1009,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "collapsed",
+    "client": 2545,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "collapsed",
+    "client": 1905,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "collapsed",
+    "client": 1425,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "collapsed",
+    "client": 1351,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "collapsed",
+    "client": 1009,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "collapsed",
+    "client": 2545,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "collapsed",
+    "client": 1905,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "collapsed",
+    "client": 1425,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "collapsed",
+    "client": 1351,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "collapsed",
+    "client": 1009,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "collapsed",
+    "client": 2545,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "collapsed",
+    "client": 1905,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "collapsed",
+    "client": 1425,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "collapsed",
+    "client": 1351,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "collapsed",
+    "client": 1009,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "collapsed",
+    "client": 2560,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2560,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "collapsed",
+    "client": 1920,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1920,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "collapsed",
+    "client": 1440,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1440,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "collapsed",
+    "client": 1366,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1366,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "collapsed",
+    "client": 1024,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1024,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "collapsed",
+    "client": 2545,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 2545,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "collapsed",
+    "client": 1905,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1905,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "collapsed",
+    "client": 1425,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1425,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "collapsed",
+    "client": 1351,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1351,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "collapsed",
+    "client": 1009,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1009,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "collapsed",
+    "client": 2560,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 2560,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "collapsed",
+    "client": 1920,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1920,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "collapsed",
+    "client": 1440,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1440,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "collapsed",
+    "client": 1366,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1366,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "collapsed",
+    "client": 1024,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1024,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "collapsed",
+    "client": 2560,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2560,
+    "theme": "dark",
+    "width": 2560
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "collapsed",
+    "client": 1920,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1920,
+    "theme": "dark",
+    "width": 1920
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "collapsed",
+    "client": 1440,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1440,
+    "theme": "dark",
+    "width": 1440
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "collapsed",
+    "client": 1366,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1366,
+    "theme": "dark",
+    "width": 1366
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "collapsed",
+    "client": 1024,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1024,
+    "theme": "dark",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "collapsed",
+    "client": 2545,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "collapsed",
+    "client": 1905,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "collapsed",
+    "client": 1425,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "collapsed",
+    "client": 1351,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "collapsed",
+    "client": 1009,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "collapsed",
+    "client": 2545,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "collapsed",
+    "client": 1905,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "collapsed",
+    "client": 1425,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "collapsed",
+    "client": 1351,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "collapsed",
+    "client": 1009,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "collapsed",
+    "client": 2545,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "collapsed",
+    "client": 1905,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "collapsed",
+    "client": 1425,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "collapsed",
+    "client": 1351,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "collapsed",
+    "client": 1009,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "collapsed",
+    "client": 2545,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2545,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "collapsed",
+    "client": 1905,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1905,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "collapsed",
+    "client": 1425,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1425,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "collapsed",
+    "client": 1351,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1351,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "collapsed",
+    "client": 1009,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1009,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "collapsed",
+    "client": 2560,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2560,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "collapsed",
+    "client": 1920,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1920,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "collapsed",
+    "client": 1440,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1440,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "collapsed",
+    "client": 1366,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1366,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "collapsed",
+    "client": 1024,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1024,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "collapsed",
+    "client": 2545,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 2545,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "collapsed",
+    "client": 1905,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1905,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "collapsed",
+    "client": 1425,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1425,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "collapsed",
+    "client": 1351,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1351,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "collapsed",
+    "client": 1009,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1009,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "collapsed",
+    "client": 2560,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 2560,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "collapsed",
+    "client": 1920,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1920,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "collapsed",
+    "client": 1440,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1440,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "collapsed",
+    "client": 1366,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1366,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "collapsed",
+    "client": 1024,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 1024,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "collapsed",
+    "client": 2560,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 2560,
+    "theme": "light",
+    "width": 2560
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "collapsed",
+    "client": 1920,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1920,
+    "theme": "light",
+    "width": 1920
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "collapsed",
+    "client": 1440,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1440,
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "collapsed",
+    "client": 1366,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1366,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "collapsed",
+    "client": 1024,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 1024,
+    "theme": "light",
+    "width": 1024
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 768,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 390,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 320,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 768,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 390,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 320,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring",
+        "bound": "true",
+        "method": "get"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring/monitors/1",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1/check",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/1",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring/monitors/3",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3",
+        "bound": "true",
+        "method": "post"
+      },
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/monitors/3/credential",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/monitoring/settings",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/portal/statuses/add",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8789/portal/statuses",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 768,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 390,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/portal/sites/1",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 320,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 768,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 390,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/portal/statuses",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [],
+    "page": 320,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "drawer-open",
+    "client": 768,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 768,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "drawer-open",
+    "client": 390,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 390,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "path": "/__stage2-ui-fixture",
+    "state": "drawer-open",
+    "client": 320,
+    "collapsed": "true",
+    "delta": 0,
+    "dialogs": [
+      {
+        "id": "fixtureModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "admConfirmModal",
+        "named": true,
+        "open": null
+      },
+      {
+        "id": "deleteConfirmModal",
+        "named": true,
+        "open": null
+      }
+    ],
+    "forms": [
+      {
+        "action": "/__stage2-submit",
+        "bound": "true",
+        "method": "post"
+      }
+    ],
+    "page": 320,
+    "theme": "dark",
+    "width": 320
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "case": "long-site-search",
+    "url": "http://127.0.0.1:8791/portal/sites?search=Stage3&status_id=&company_id=&site_type=&environment=&display_mode=",
+    "text": "Stage3 — довга назва сайту для перевірки таблиці та доступності дозволених дій\nhttps://long-domain-long-domain-long-domain-long-domain-long-domain-long-domain-long-domain-long-domain-long-domain-long-domain-long-domain-long-domain-example.test/segment/segment/segment/segment/segment/segment/segment/segment/segment/segment/\n\tСайт\tРозробка\t\nМожна видаляти\nВимкнений\n\tStage3-WorldwideWorldwideWorldwideWorldwideWorldwideWorldwideWorldwideWorldwideWorldwideWorldwideWorldwideWorldwide\t\nВідкрити\n200\nДеталі",
+    "client": 390,
+    "collapsed": "true",
+    "controls": [
+      {
+        "disabled": true,
+        "label": "Прокрутити вліво: Список сайтів",
+        "visible": true
+      },
+      {
+        "disabled": false,
+        "label": "Прокрутити вправо: Список сайтів",
+        "visible": true
+      }
+    ],
+    "delta": 0,
+    "page": 390,
+    "regions": [
+      {
+        "client": 324,
+        "left": 0,
+        "name": "Список сайтів",
+        "scroll": 2031,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 390,
+    "wrappers": 0
+  },
+  {
+    "case": "all-six-GET-fields",
+    "url": "http://127.0.0.1:8791/portal/sites?search=Stage3&status_id=1&company_id=1&site_type=site&environment=dev&display_mode=standalone",
+    "rows": 1,
+    "client": 390,
+    "collapsed": "true",
+    "controls": [
+      {
+        "disabled": true,
+        "label": "Прокрутити вліво: Список сайтів",
+        "visible": true
+      },
+      {
+        "disabled": false,
+        "label": "Прокрутити вправо: Список сайтів",
+        "visible": true
+      }
+    ],
+    "delta": 0,
+    "page": 390,
+    "regions": [
+      {
+        "client": 324,
+        "left": 0,
+        "name": "Список сайтів",
+        "scroll": 2031,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 390,
+    "wrappers": 0
+  },
+  {
+    "case": "filtered-page-1",
+    "url": "http://127.0.0.1:8791/portal/sites?search=%D0%9F%D1%80%D0%BE%D1%94%D0%BA%D1%82&status_id=&company_id=1&site_type=site&environment=prod&display_mode=standalone",
+    "rows": 20,
+    "next": "http://127.0.0.1:8791/portal/sites?search=%D0%9F%D1%80%D0%BE%D1%94%D0%BA%D1%82&company_id=1&site_type=site&environment=prod&display_mode=standalone&page=2"
+  },
+  {
+    "case": "filtered-page-2",
+    "url": "http://127.0.0.1:8791/portal/sites?search=%D0%9F%D1%80%D0%BE%D1%94%D0%BA%D1%82&company_id=1&site_type=site&environment=prod&display_mode=standalone&page=2",
+    "rows": 8,
+    "client": 375,
+    "collapsed": "true",
+    "controls": [
+      {
+        "disabled": true,
+        "label": "Прокрутити вліво: Список сайтів",
+        "visible": true
+      },
+      {
+        "disabled": false,
+        "label": "Прокрутити вправо: Список сайтів",
+        "visible": true
+      }
+    ],
+    "delta": 0,
+    "page": 375,
+    "regions": [
+      {
+        "client": 309,
+        "left": 0,
+        "name": "Список сайтів",
+        "scroll": 1709,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 390,
+    "wrappers": 0
+  },
+  {
+    "case": "empty-search",
+    "url": "http://127.0.0.1:8791/portal/sites?search=no-such-stage3-record&status_id=&company_id=1&site_type=site&environment=prod&display_mode=standalone",
+    "text": "Порожньо",
+    "client": 390,
+    "collapsed": "true",
+    "controls": [
+      {
+        "disabled": true,
+        "label": "Прокрутити вліво: Список сайтів",
+        "visible": true
+      },
+      {
+        "disabled": false,
+        "label": "Прокрутити вправо: Список сайтів",
+        "visible": true
+      }
+    ],
+    "delta": 0,
+    "page": 390,
+    "regions": [
+      {
+        "client": 324,
+        "left": 0,
+        "name": "Список сайтів",
+        "scroll": 580,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 390,
+    "wrappers": 0
+  },
+  {
+    "case": "reset-all-fields",
+    "url": "http://127.0.0.1:8791/portal/sites?search=&status_id=&company_id=&site_type=&environment=&display_mode=",
+    "rows": 20,
+    "client": 375,
+    "collapsed": "true",
+    "controls": [
+      {
+        "disabled": true,
+        "label": "Прокрутити вліво: Список сайтів",
+        "visible": true
+      },
+      {
+        "disabled": false,
+        "label": "Прокрутити вправо: Список сайтів",
+        "visible": true
+      }
+    ],
+    "delta": 0,
+    "page": 375,
+    "regions": [
+      {
+        "client": 309,
+        "left": 0,
+        "name": "Список сайтів",
+        "scroll": 1755,
+        "tabindex": "0"
+      }
+    ],
+    "theme": "dark",
+    "width": 390,
+    "wrappers": 0
+  }
+]

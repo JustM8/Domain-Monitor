@@ -1,0 +1,10 @@
+PHPUnit 10.5.63 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.3.30
+Configuration: D:\OSPanel6\home\adm.chk\phpunit.xml
+
+..........                                                        10 / 10 (100%)
+
+Time: 00:02.238, Memory: 46.00 MB
+
+OK (10 tests, 138 assertions)

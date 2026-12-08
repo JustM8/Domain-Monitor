@@ -1,0 +1,93 @@
+[
+  {
+    "check": "index arrow right",
+    "max": 207,
+    "right": "true",
+    "scroll": 207
+  },
+  {
+    "check": "index Home",
+    "scroll": 3
+  },
+  {
+    "check": "index End",
+    "scroll": 203
+  },
+  {
+    "check": "all filters",
+    "first": "Демо-магазин — каталог та інтеграція з довгою назвою проєкту\n                   ",
+    "rows": 1,
+    "url": "?search=%D0%94%D0%B5%D0%BC%D0%BE-%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD&status_id=7&company_id=2&site_type=3d&environment=prod&display_mode=iframe"
+  },
+  {
+    "check": "empty search",
+    "empty": "\n        Сайтів за цим вибором немаєЗмініть пошук або скиньте фільтри.    \n"
+  },
+  {
+    "check": "End settled",
+    "scroll": 207
+  },
+  {
+    "check": "Home settled",
+    "scroll": 1
+  },
+  {
+    "check": "mobile history arrow 3 steps",
+    "max": 441,
+    "scroll": 441
+  },
+  {
+    "check": "edit opens",
+    "focus": "name",
+    "panelHidden": false,
+    "readHidden": true
+  },
+  {
+    "check": "edit cancel",
+    "focus": true,
+    "panelHidden": true
+  },
+  {
+    "check": "validation add",
+    "errors": [
+      "Помилка\n            Тестова помилка URL.",
+      "Перевірте введені дані\n        \n                            Тестова помилка URL.\n                            Тестова помилка адреси вбудовування.",
+      "Тестова помилка URL.",
+      "Тестова помилка адреси вбудовування."
+    ],
+    "name": "Незбережена назва",
+    "overflow": -15,
+    "url": "invalid-url"
+  },
+  {
+    "check": "validation edit",
+    "errors": [
+      "Помилка\n            Тестова помилка URL.",
+      "Перевірте введені дані\n        \n                            Тестова помилка URL.\n                            Тестова помилка адреси вбудовування.",
+      "Тестова помилка URL.",
+      "Тестова помилка адреси вбудовування."
+    ],
+    "name": "Незбережена назва",
+    "overflow": -15,
+    "panelHidden": false,
+    "url": "invalid-url"
+  },
+  {
+    "check": "validation control",
+    "errors": [
+      "Помилка\n            Тестова помилка причини.",
+      "Перевірте введені дані\n        \n                            Тестова помилка причини.",
+      "Тестова помилка причини."
+    ],
+    "name": "Демо-магазин — каталог та інтеграція з довгою назвою проєкту",
+    "overflow": -15,
+    "panelHidden": true,
+    "url": "https://demo-shop.example.test/catalogue"
+  },
+  {
+    "check": "pagination",
+    "overflow": 0,
+    "rows": 15,
+    "search": "?page=2"
+  }
+]

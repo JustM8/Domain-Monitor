@@ -1,0 +1,20 @@
+PHPUnit 10.5.63 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.3.30
+Configuration: D:\OSPanel6\home\adm.chk\phpunit.xml
+
+F                                                                   1 / 1 (100%)
+
+Time: 00:01.094, Memory: 22.00 MB
+
+There was 1 failure:
+
+1) Tests\Feature\PortalDetailsTest::test_populated_details_render_for_admin_pm_and_developer
+Expected response status code [201, 301, 302, 303, 307, 308] but received 200.
+Failed asserting that false is true.
+
+D:\OSPanel6\home\adm.chk\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:173
+D:\OSPanel6\home\adm.chk\tests\Feature\PortalDetailsTest.php:36
+
+FAILURES!
+Tests: 1, Assertions: 7, Failures: 1.

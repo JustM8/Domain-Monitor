@@ -1,0 +1,28 @@
+{
+  "stage": 2,
+  "date": "2026-10-16",
+  "application_files": 36,
+  "package_files": 37,
+  "source_files": 31,
+  "build_files": 5,
+  "all_package_hashes_match": true,
+  "reproducible_build_files": 5,
+  "build_inputs_verified": 18,
+  "monitoring_style_states": 16,
+  "monitoring_controls": 852,
+  "style_differences": 0,
+  "responsive_checks": 256,
+  "modal_checks": 32,
+  "overflow_failures": 0,
+  "contrast_samples": 34,
+  "minimum_contrast": 4.68949989000882,
+  "relevant_tests": 28,
+  "relevant_assertions": 598,
+  "full_suite_tests": 125,
+  "full_suite_assertions": 3985,
+  "known_failures": [
+    "PortalDetailsTest:36 Monitoring redirect"
+  ],
+  "production_changed": false,
+  "stage3_started": false
+}

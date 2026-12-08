@@ -6,9 +6,9 @@
         @php($primaryMonitor = $site->primaryMonitor()->first())
         @if($primaryMonitor)
             @php($monitorState = \Illuminate\Support\Facades\DB::table('monitoring_states')->where('monitor_id', $primaryMonitor->id)->first())
-            <div>Primary: {{ strtoupper(\App\Modules\Monitoring\Services\MonitorHistory::availability($monitorState)) }}</div>
-            @can('monitoring.read')<a href="{{ route('portal.monitoring.show', $primaryMonitor->id) }}">Параметри, інциденти, звіт</a>@endcan
+            <div>Primary: {{ strtoupper(\App\Modules\Monitoring\Services\MonitoringEligibility::allows($primaryMonitor) ? \App\Modules\Monitoring\Services\MonitorHistory::availability($monitorState) : 'paused') }}</div>
+            @can('monitoring.read')<a href="{{ route('portal.monitoring.site', $site) }}">Параметри, інциденти, звіт</a>@endcan
         @endif
     @endif
-    <div class="small portal-soft">Prod і Dev незалежно від керування. Primary HTTP успадковує глобальний інтервал; параметри та додаткові monitors — у розділі Monitoring.</div>
+    <div class="small portal-soft">{{ __('portal.monitoring.help.site_eligibility') }}</div>
 </fieldset>

@@ -1,5 +1,103 @@
 # Monitoring V2 deployment
 
+## Update Sites / Monitoring, 2026-12-08
+
+Ця послідовність призначена для інсталяції з уже завершеним V2 cutover. Секції нижче описують первинний перехід з V1.
+
+1. Звірте php artisan migrate:status. Міграція 2026_10_05_000001_install_monitoring_v2 має бути застосована, а monitoring_v2_install.stage має значення complete. PHP Web і CLI потребують DOM/libxml, cURL, OpenSSL і чинного DNS worker V2.
+2. Зупиніть наявні Monitoring cron і дочекайтеся їх завершення. На час викладки призупиніть зміни Sites і Monitoring, включно з прийманням Heartbeat. Збережіть узгоджені копії коду та БД і чинний .env/APP_KEY. Нові cron не потрібні.
+3. Викладіть файли з переліку оновлення в implementation doc. Видаліть тільки TcpProbe.php із пакета застосунку. Якщо інсталяція використовує Composer authoritative classmap, виконайте composer dump-autoload --optimize.
+4. Виконайте команди з кореня порталу.
+
+~~~sh
+php artisan config:clear
+php artisan route:clear
+php artisan view:clear
+php artisan migrate --path=database/migrations/2026_12_08_000001_update_sites_monitoring_eligibility.php --force
+php artisan migrate:status
+php artisan monitoring:verify
+~~~
+
+5. На резервній копії звірте кількість і ID Sites та зв’язки. У перенесених записів єдина зміна поля Site — status_id. Перевірте, що partner відсутній, а збережені TCP monitors мають enabled=0. До baseline попереднього cutover зміна status_id навмисно дасть відмінність. Якщо MySQL додав http_context, але завершення DML перервалося, повторіть ту саму targeted migration після усунення причини.
+6. Поверніть HTTP/Heartbeat traffic. На контрольованому Production-сайті з увімкненим Primary HTTP перевірте послідовно коректний HTTP 200, достовірну сторінку збою з HTTP 200, підміну на Cloudflare challenge і відновлення. На due слотах запускайте php artisan monitoring:run. Для доставки за потреби виконайте php artisan monitoring:maintenance --deliver. Одночасно перевірте відсутність non-production та вимкнених сайтів у KPI, архів TCP, чинний SSL certinfo та приймання Heartbeat. Потім відновіть наявні Monitoring cron.
+
+Міграція додає nullable JSON http_context одним ALTER і транзакційно переносить Partner, закриває виключені періоди та деактивує TCP. Для повного відкату потрібні сумісна версія коду й перевірена копія БД з узгодженням пізніших записів. Команда php artisan migrate:rollback для цієї зміни зупиниться з повідомленням.
+
+### Діагностика відсутнього Telegram DOWN
+
+Підтвердження HTTP-інциденту створює monitor_down у тій самій транзакції. Рядки deliveries створюються тільки для одержувачів, визначених на момент події. Inherit бере глобальних відповідальних, explicit бере відповідальних монітора, mute не створює доставок. Призначення, додані пізніше, не створюють рядки для минулої події. Перед надсиланням знову перевіряються поточні відповідальні, права, прив’язка Access-бота й допуск монітора. Причина empty_content використовується для тексту повідомлення.
+
+Виконайте з кореня Production-порталу в SSH командою того самого PHP CLI, який використовує Monitoring cron. Вона читає дані в read-only транзакції та виводить лише службові поля, внутрішні ID і перевірки доступу. Імена сайтів у фільтрі можна замінити на точні назви з реєстру.
+
+~~~sh
+php <<'PHP'
+<?php
+require 'vendor/autoload.php';
+$app = require 'bootstrap/app.php';
+$app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
+
+use App\Models\User;
+use App\Modules\Monitoring\Services\MonitoringEligibility;
+use App\Modules\Monitoring\Services\MonitorEvents;
+use App\Modules\TelegramAccess\Services\TelegramBotService;
+use Illuminate\Support\Facades\DB;
+
+$connection = DB::connection();
+$connection->statement('SET TRANSACTION READ ONLY');
+$connection->beginTransaction();
+try {
+    $emit = fn ($data) => print(json_encode($data, JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR).PHP_EOL);
+    $utc = DB::selectOne('SELECT UTC_TIMESTAMP(6) AS utc')->utc;
+    $ready = DB::table('monitoring_deliveries')->whereIn('status', ['pending', 'retry_wait', 'claimed'])
+        ->where(fn ($q) => $q->whereNull('lease_until')->orWhere('lease_until', '<=', $utc))
+        ->where(fn ($q) => $q->whereNull('next_attempt_at')->orWhere('next_attempt_at', '<=', $utc))->count();
+    $emit(['utc' => $utc, 'ready_deliveries' => $ready, 'access_bot_configured' => app(TelegramBotService::class)->enabled()]);
+    $sites = DB::table('sites')->whereIn('name', ['bc-nexpo', 'collection674', 'mountainstreamquechee'])->get(['id', 'name']);
+    $emit(['matching_sites' => $sites]);
+    foreach ($sites as $site) {
+        foreach (DB::table('monitoring_monitors')->where('site_id', $site->id)->where('type', 'http')
+            ->get(['id', 'site_id', 'type', 'enabled', 'recipient_mode']) as $monitor) {
+            $assigned = app(MonitorEvents::class)->recipients($monitor);
+            $eligible = MonitoringEligibility::allows($monitor);
+            $emit(['site' => $site->name, 'monitor' => $monitor, 'eligible_now' => $eligible, 'assigned_now' => $assigned]);
+            $incidents = DB::table('monitoring_incidents')->where('monitor_id', $monitor->id)->latest('id')->limit(5)
+                ->get(['id', 'cause', 'detected_at', 'closed_at', 'close_reason']);
+            foreach ($incidents as $incident) {
+                $events = DB::table('monitoring_events')->where('incident_id', $incident->id)->where('type', 'monitor_down')
+                    ->get(['id', 'type', 'occurred_at']);
+                $deliveries = DB::table('monitoring_deliveries')->whereIn('event_id', $events->pluck('id'))
+                    ->get(['id', 'event_id', 'user_id', 'status', 'attempts', 'next_attempt_at', 'lease_until', 'sent_at', 'terminal_at']);
+                $checks = User::with('role')->findMany(array_unique(array_merge($assigned, $deliveries->pluck('user_id')->all())))
+                    ->map(fn (User $u) => ['id' => $u->id, 'assigned' => in_array((int) $u->id, $assigned, true),
+                        'monitoring_read' => $u->canPortal('monitoring.read'), 'access_bot' => $u->canUseAccessBot(),
+                        'linked' => $u->telegramIsLinked()])->values();
+                $emit(['incident' => $incident, 'down_events' => $events, 'deliveries' => $deliveries, 'recipients_now' => $checks]);
+            }
+        }
+    }
+} finally {
+    $connection->rollBack();
+}
+PHP
+~~~
+
+Перевірте наявність виклику --deliver у crontab користувача, від якого працює портал. Якщо розклад керується панеллю хостингу, перегляньте відповідне завдання та час його останнього запуску в панелі.
+
+~~~sh
+crontab -l | awk '!/^[[:space:]]*#/ && /monitoring:maintenance.*--deliver/ {n++} END {print "delivery cron entries:", n+0}'
+grep -hE 'telegram_access\.api\.(disabled|failed|exception)' storage/logs/laravel*.log \
+  | grep -F '"method":"sendMessage"' | tail -n 30 \
+  | sed -nE 's/^(\[[^]]+\]).*telegram_access\.api\.([a-z]+).*"status":([0-9]+).*"error_code":([0-9]+).*/\1 \2 http=\3 telegram=\4/p; t; s/^(\[[^]]+\]).*telegram_access\.api\.([a-z]+).*/\1 \2/p'
+~~~
+
+- Відкритий HTTP-інцидент без DOWN event вказує на невідповідність між даними й очікуваною транзакцією. DOWN event без доставки вказує, що не було рядків для одержувачів або вони вже відсутні. Поточний список не доводить, кого було призначено на момент події.
+- Pending із нульовими спробами та минулим next_attempt_at вказує на чергу, до якої виконавець ще не дійшов. Окремий monitoring:maintenance --deliver обробляє до 20 записів у межах свого бюджету, а monitoring:run використовує спільний бюджет перевірок і обробляє до 2. Код виходу --deliver сам по собі не підтверджує доставку. Для збору даних команду --deliver не запускайте, бо вона змінює чергу й може надіслати Telegram.
+- Cancelled перевіряйте за eligible_now та прапорцями одержувача. Retry_wait означає, що поточна спроба не завершилася доставкою. Зіставте час і доступність конфігурації Access-бота з логом. Failed_terminal може означати відповідь Telegram 400/403, ліміт спроб або давність події. Сам рядок не містить причини відмови. Sent означає підтвердження від Telegram API.
+
+### Початковий cutover, 2026-10-05
+
+Актуальний пакет для FTP, відділений від lang і вже перенесеного core time patch: [MONITORING-V2-TRANSFER.md](MONITORING-V2-TRANSFER.md), 2026-10-06. 36 upload / 7 delete / одна міграція. До архіву входять актуальні Kyiv display corrections.
+
 Локальний patch від 2026-10-05. Це інструкція для оператора; production deployment/cron не виконані. Міграція свідомо видаляє V1 Monitoring history, але не бізнес-дані. Не запускайте старий код із V2 schema.
 
 ## Before
@@ -44,7 +142,7 @@ Business verify порівнює counts+hashes sites (без видалених 
 
 - HTTP expected 200: запустити `php artisan monitoring:run` вручну після phased due; UP і правильний next due. Manual check — лише diagnostic, не incident.
 - Змінити test endpoint на 503. Перший auto probe UNKNOWN/confirming, retry 60s, без down Telegram; наступний due probe DOWN/один incident/одна down event. `php artisan monitoring:maintenance --deliver` → власний Telegram down.
-- Повернути 200, наступний auto due → UP/closed recovered/одна recovery event. Звірити actual UTC DB event time → Kyiv UI/Telegram один conversion; New York display не змінює calendar.
+- Повернути 200, наступний auto due → UP/closed recovered/одна recovery event. Звірити actual UTC DB event time → Kyiv UI/Telegram один conversion; У поточному порталі display завжди Europe/Kyiv; історичні timezone preferences не перевизначають його.
 - Healthy routine successes не збільшують monitoring_diagnostics/check rows. monitoring_checks не існує; State один, spans compressed, rollup samples ростуть. Перевірити UNKNOWN після зупинки runner довше 2 intervals.
 - HTTPS: fingerprint/not_before/not_after/verified_at з configured target; certinfo unavailable/error показаний, без invented renewal. Перевірити SSL 14/3/renewal на контрольованому short-lived certificate; не вимикати TLS verification для цього.
 - Heartbeat: створити Backup monitor, issue secret один раз, HTTPS POST з bearer у header і optional JSON job_run_id. Не вставляти secret у URL/logs. Повтор того самого latest job_run_id не продовжує deadline; missed → down; valid ping → recovery. Rotation/revoke і pause eligibility.

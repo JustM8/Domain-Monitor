@@ -1,0 +1,191 @@
+[
+  {
+    "availableWidth": 1577,
+    "cardWidth": 1577,
+    "columns": [
+      {
+        "computedWidth": "88px",
+        "label": "#",
+        "width": 88
+      },
+      {
+        "computedWidth": "314px",
+        "label": "Клієнт",
+        "width": 314
+      },
+      {
+        "computedWidth": "202.5px",
+        "label": "Відповідали",
+        "width": 203
+      },
+      {
+        "computedWidth": "340px",
+        "label": "Звернення",
+        "width": 340
+      },
+      {
+        "computedWidth": "154.5px",
+        "label": "Відповідальний",
+        "width": 155
+      },
+      {
+        "computedWidth": "96px",
+        "label": "Перша відповідь",
+        "width": 96
+      },
+      {
+        "computedWidth": "92px",
+        "label": "До закриття",
+        "width": 92
+      },
+      {
+        "computedWidth": "64px",
+        "label": "Оцінка",
+        "width": 64
+      },
+      {
+        "computedWidth": "104px",
+        "label": "Створено",
+        "width": 104
+      },
+      {
+        "computedWidth": "120px",
+        "label": "Дії",
+        "width": 120
+      }
+    ],
+    "containerType": "inline-size",
+    "layout": "fixed",
+    "pageOverflow": false,
+    "tableFillsWrapper": true,
+    "tableWidth": 1575,
+    "width": 1920,
+    "wrapperWidth": 1575
+  },
+  {
+    "availableWidth": 2217,
+    "cardWidth": 2217,
+    "columns": [
+      {
+        "computedWidth": "88px",
+        "label": "#",
+        "width": 88
+      },
+      {
+        "computedWidth": "570px",
+        "label": "Клієнт",
+        "width": 570
+      },
+      {
+        "computedWidth": "394.5px",
+        "label": "Відповідали",
+        "width": 395
+      },
+      {
+        "computedWidth": "340px",
+        "label": "Звернення",
+        "width": 340
+      },
+      {
+        "computedWidth": "346.5px",
+        "label": "Відповідальний",
+        "width": 347
+      },
+      {
+        "computedWidth": "96px",
+        "label": "Перша відповідь",
+        "width": 96
+      },
+      {
+        "computedWidth": "92px",
+        "label": "До закриття",
+        "width": 92
+      },
+      {
+        "computedWidth": "64px",
+        "label": "Оцінка",
+        "width": 64
+      },
+      {
+        "computedWidth": "104px",
+        "label": "Створено",
+        "width": 104
+      },
+      {
+        "computedWidth": "120px",
+        "label": "Дії",
+        "width": 120
+      }
+    ],
+    "containerType": "inline-size",
+    "layout": "fixed",
+    "pageOverflow": false,
+    "tableFillsWrapper": true,
+    "tableWidth": 2215,
+    "width": 2560,
+    "wrapperWidth": 2215
+  },
+  {
+    "availableWidth": 1023,
+    "cardWidth": 1023,
+    "columns": [
+      {
+        "computedWidth": "88px",
+        "label": "#",
+        "width": 88
+      },
+      {
+        "computedWidth": "300px",
+        "label": "Клієнт",
+        "width": 300
+      },
+      {
+        "computedWidth": "192px",
+        "label": "Відповідали",
+        "width": 192
+      },
+      {
+        "computedWidth": "340px",
+        "label": "Звернення",
+        "width": 340
+      },
+      {
+        "computedWidth": "144px",
+        "label": "Відповідальний",
+        "width": 144
+      },
+      {
+        "computedWidth": "96px",
+        "label": "Перша відповідь",
+        "width": 96
+      },
+      {
+        "computedWidth": "92px",
+        "label": "До закриття",
+        "width": 92
+      },
+      {
+        "computedWidth": "64px",
+        "label": "Оцінка",
+        "width": 64
+      },
+      {
+        "computedWidth": "104px",
+        "label": "Створено",
+        "width": 104
+      },
+      {
+        "computedWidth": "120px",
+        "label": "Дії",
+        "width": 120
+      }
+    ],
+    "containerType": "inline-size",
+    "layout": "fixed",
+    "pageOverflow": false,
+    "tableFillsWrapper": true,
+    "tableWidth": 1540,
+    "width": 1366,
+    "wrapperWidth": 1021
+  }
+]

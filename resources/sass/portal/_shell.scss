@@ -1,0 +1,416 @@
+// The shell is shared. Every selector is gated to the new layout class.
+body.portal-shell-v2 {
+    background: var(--adm-bg);
+
+    .portal-shell {
+        display: flex !important;
+        flex-direction: row;
+        min-height: 100vh;
+        min-height: 100dvh;
+    }
+
+    .portal-sidebar {
+        position: sticky;
+        inset: 0 auto auto 0;
+        top: 0;
+        z-index: 60;
+        width: var(--adm-sidebar-width);
+        flex: 0 0 var(--adm-sidebar-width);
+        height: 100vh;
+        height: 100dvh;
+        padding: 24px 16px !important;
+        background: var(--adm-surface);
+        border-right: 1px solid var(--adm-border);
+        color: var(--adm-secondary);
+        font-family: var(--adm-font);
+        overflow-x: hidden;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        scrollbar-width: thin;
+        scrollbar-color: var(--adm-border) transparent;
+        transition: width .2s ease, flex-basis .2s ease, transform .2s ease;
+
+        .nav-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-height: 44px;
+            margin-bottom: 4px;
+            padding: 10px 12px;
+            color: var(--adm-secondary);
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 1.45;
+            text-decoration: none;
+            transition: color .15s ease, background-color .15s ease;
+
+            &:hover {
+                color: var(--adm-text);
+                background: var(--adm-surface-alt);
+            }
+
+            &.active {
+                color: var(--adm-primary);
+                background: var(--adm-primary-soft);
+            }
+
+            &:focus-visible {
+                outline: 2px solid var(--adm-primary);
+                outline-offset: 2px;
+            }
+        }
+
+        .portal-section-label {
+            margin: 20px 12px 9px;
+            padding: 0 !important;
+            border: 0;
+            color: var(--adm-muted);
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: .065em;
+            line-height: 1.4;
+        }
+    }
+
+    .adm-brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-height: 40px;
+        min-width: 0;
+        color: var(--adm-text);
+        text-decoration: none;
+        white-space: nowrap;
+    }
+
+    .adm-brand-mark {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex: 0 0 38px;
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+        background: #465fff;
+        color: #fff;
+        font-size: 19px;
+        font-weight: 700;
+        letter-spacing: -.04em;
+    }
+
+    .adm-brand-text {
+        min-width: 0;
+        font-size: 20px;
+        font-weight: 700;
+        letter-spacing: -.035em;
+        line-height: 1.25;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .adm-nav-icon {
+        flex: 0 0 20px;
+        width: 20px;
+        margin: 0 !important;
+        font-size: 19px;
+        line-height: 1;
+        text-align: center;
+    }
+
+    .adm-nav-label {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .portal-main {
+        flex: 1 1 0;
+        min-width: 0;
+        max-width: 100%;
+        background: var(--adm-bg);
+    }
+
+    .portal-content {
+        min-width: 0;
+        padding: var(--adm-content-padding);
+    }
+
+    .portal-topbar,
+    .adm-shell-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        min-height: 80px;
+        margin: calc(-1 * var(--adm-content-padding)) calc(-1 * var(--adm-content-padding)) var(--adm-content-padding) !important;
+        padding: 16px var(--adm-content-padding) !important;
+        border: 0;
+        border-bottom: 1px solid var(--adm-border);
+        border-radius: 0;
+        background: var(--adm-surface);
+        color: var(--adm-text);
+        box-shadow: none;
+        font-family: var(--adm-font);
+
+        > .d-flex {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .portal-page-title,
+        .adm-header-title {
+            min-width: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            color: var(--adm-text);
+            font-family: var(--adm-font);
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 1.4;
+            letter-spacing: -.01em;
+            overflow-wrap: anywhere;
+        }
+
+        .portal-soft {
+            color: var(--adm-muted);
+        }
+    }
+
+    .adm-header-actions {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        flex: 0 0 auto;
+        gap: 10px;
+    }
+
+    .portal-topbar > .adm-header-actions {
+        flex: 0 0 auto;
+    }
+
+    .adm-header-context {
+        min-width: 0;
+
+        > div {
+            min-width: 0;
+        }
+    }
+
+    .adm-header-clock {
+        color: var(--adm-muted);
+        font-size: 12px;
+        white-space: nowrap;
+        font-variant-numeric: tabular-nums;
+    }
+
+    .adm-event-item {
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--adm-border);
+        color: var(--adm-secondary);
+        font-size: 13px;
+        line-height: 1.55;
+        overflow-wrap: anywhere;
+
+        &:last-child {
+            border-bottom: 0;
+        }
+
+        small {
+            display: block;
+            margin-top: 4px;
+            color: var(--adm-muted);
+            font-size: 11px;
+        }
+    }
+
+    .adm-sidebar-toggle,
+    .portal-sidebar-toggle,
+    .adm-nav-open,
+    .adm-nav-close,
+    .portal-nav-open,
+    .portal-nav-close,
+    .adm-theme-switch,
+    .adm-header-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex: 0 0 44px;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        border: 1px solid var(--adm-border);
+        border-radius: 10px;
+        background: var(--adm-surface);
+        color: var(--adm-secondary);
+        font-size: 20px;
+        line-height: 1;
+        cursor: pointer;
+
+        &:hover {
+            background: var(--adm-surface-alt);
+            color: var(--adm-text);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--adm-primary);
+            outline-offset: 2px;
+        }
+    }
+
+    .adm-nav-open,
+    .adm-nav-close,
+    .portal-nav-open,
+    .portal-nav-close {
+        display: none;
+    }
+
+    .adm-user-trigger {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        min-height: 44px;
+        padding: 4px 8px;
+        border: 0;
+        border-radius: 10px;
+        background: transparent;
+        color: var(--adm-secondary);
+        font-size: 14px;
+        font-weight: 500;
+        text-decoration: none;
+
+        &:hover {
+            background: var(--adm-surface-alt);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--adm-primary);
+            outline-offset: 2px;
+        }
+    }
+
+    .adm-user-avatar {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex: 0 0 38px;
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        background: var(--adm-primary-soft);
+        color: var(--adm-primary);
+        font-size: 13px;
+        font-weight: 700;
+    }
+
+    .adm-user-name {
+        display: inline-block;
+        max-width: 160px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .adm-menu {
+        min-width: 230px;
+        max-width: min(360px, calc(100vw - 32px));
+        padding: 8px;
+        border: 1px solid var(--adm-border);
+        border-radius: 12px;
+        background: var(--adm-surface);
+        color: var(--adm-text);
+        box-shadow: var(--adm-shadow-menu);
+        font-family: var(--adm-font);
+
+        .dropdown-item {
+            padding: 10px 12px;
+            border-radius: 7px;
+            color: var(--adm-secondary);
+            font-size: 14px;
+            white-space: normal;
+            overflow-wrap: anywhere;
+
+            &:hover,
+            &:focus {
+                color: var(--adm-text);
+                background: var(--adm-surface-alt);
+            }
+        }
+
+        .dropdown-divider {
+            border-color: var(--adm-border);
+        }
+    }
+
+    .adm-breadcrumbs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px 10px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        color: var(--adm-muted);
+        font-size: 13px;
+        line-height: 1.5;
+
+        li {
+            min-width: 0;
+            overflow-wrap: anywhere;
+        }
+
+        a {
+            color: var(--adm-muted);
+            text-decoration: none;
+
+            &:hover {
+                color: var(--adm-primary);
+            }
+        }
+
+        [aria-current="page"] {
+            color: var(--adm-secondary);
+        }
+    }
+
+    .adm-nav-backdrop,
+    .portal-nav-backdrop {
+        display: none;
+    }
+}
+
+@media (min-width: 1024px) {
+    html[data-sidebar-collapsed="true"] body.portal-shell-v2 {
+        .portal-sidebar {
+            padding: 24px 14px !important;
+        }
+
+        .adm-brand {
+            justify-content: center;
+            gap: 0;
+        }
+
+        .adm-brand-text,
+        .adm-nav-label,
+        .portal-section-label {
+            display: none;
+        }
+
+        .portal-sidebar .nav-link {
+            justify-content: center;
+            gap: 0;
+            padding: 12px 0;
+        }
+
+        .portal-sidebar .nav {
+            gap: 3px;
+        }
+    }
+}
+
+// Keyboard entry to the shared shell, without restyling legacy content.
+.adm-skip-link { position: fixed; top: 8px; left: 16px; z-index: 1100; transform: translateY(-160%); padding: 12px 16px; border-radius: 8px; background: var(--adm-surface); color: var(--adm-text); }
+.adm-skip-link:focus { transform: none; outline: 2px solid var(--adm-primary); }

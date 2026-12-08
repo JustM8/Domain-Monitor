@@ -4,6 +4,7 @@ namespace Tests\Concerns;
 
 use App\Models\User;
 use App\Modules\Shared\Models\Role;
+use App\Modules\Shared\Models\Status;
 use App\Modules\Site\Models\Site;
 use Illuminate\Support\Facades\Crypt;
 
@@ -19,5 +20,12 @@ trait CreatesPortalRecords
     protected function site(array $attributes = []): Site
     {
         return Site::create($attributes + ['name' => 'Test site', 'url' => 'https://example.com', 'site_type' => 'site', 'environment' => 'prod', 'is_active' => true, 'api_token' => Crypt::encryptString('site-test-token')]);
+    }
+
+    protected function productionSite(array $attributes = []): Site
+    {
+        $status = Status::firstOrCreate(['code' => 'prod'], ['name' => 'Production']);
+
+        return $this->site($attributes + ['status_id' => $status->id]);
     }
 }

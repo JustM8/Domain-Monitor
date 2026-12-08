@@ -1,0 +1,914 @@
+[
+  {
+    "idsDuplicate": [],
+    "name": "ftp-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "ftp-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-accounts-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "ftp-table",
+        "max": 207
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-accounts-table",
+        "max": 207
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "ftp-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-accounts-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "ftp-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-accounts-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "light",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "ftp-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-accounts-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1920
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "ftp-table",
+        "max": 207
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-accounts-table",
+        "max": 207
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 1366
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "ftp-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-accounts-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 390
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "ftp-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "ftp-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "hosting-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-index",
+    "overflow": 0,
+    "regions": [
+      {
+        "id": "hosting-accounts-table",
+        "max": 0
+      }
+    ],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-add",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 320
+  },
+  {
+    "idsDuplicate": [],
+    "name": "accounts-edit",
+    "overflow": 0,
+    "regions": [],
+    "rendered": true,
+    "secretsShown": 0,
+    "theme": "dark",
+    "unlabelled": [],
+    "width": 320
+  }
+]

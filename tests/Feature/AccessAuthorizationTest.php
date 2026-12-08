@@ -55,7 +55,7 @@ class AccessAuthorizationTest extends TestCase
         $this->assertFalse($user->fresh()->telegramIsLinked());
         $this->postJson('/api/telegram/webhook', ['callback_query' => ['id' => 'cb', 'data' => 'ta:confirm', 'from' => ['id' => 1001], 'message' => ['chat' => ['id' => 1001, 'type' => 'private']]]])->assertOk();
         $this->assertFalse($user->fresh()->telegramIsLinked());
-        $this->actingAs($this->portalUser('manager'))->post('/portal/profile/telegram/request')->assertForbidden();
+        $this->actingAs($this->portalUser('manager'))->post('/portal/profile/telegram/request')->assertRedirect();
     }
 
     public function test_site_list_is_paginated_and_revoked_callback_does_not_expose_credentials(): void

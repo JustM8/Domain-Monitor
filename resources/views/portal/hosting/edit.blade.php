@@ -1,16 +1,19 @@
 @extends('layouts.portal')
-
+@section('page_title', __('portal.hosting_list'))
 @section('content')
-<div class="card p-4 col-lg-6">
-    <h2 class="h5">{{ __('portal.edit') }}: {{ $hosting->name }}</h2>
-    <form method="POST" action="{{ route('portal.hosting.update', $hosting) }}" class="vstack gap-2">
-        @csrf
-        @method('PUT')
-        <input @readonly(! auth()->user()->canPortal('hosting.write')) name="name" class="form-control" value="{{ $hosting->name }}" required>
-        <input @readonly(! auth()->user()->canPortal('hosting.write')) name="provider" class="form-control" value="{{ $hosting->provider }}" placeholder="{{ __('portal.provider') }}">
-        <input @readonly(! auth()->user()->canPortal('hosting.write')) name="panel_url" class="form-control" value="{{ $hosting->panel_url }}" placeholder="{{ __('portal.panel_url') }}">
-        <textarea @readonly(! auth()->user()->canPortal('hosting.write')) name="note" class="form-control" rows="4" placeholder="{{ __('portal.note') }}">{{ $hosting->note }}</textarea>
-        @can('hosting.write')<button class="btn btn-dark">{{ __('portal.save') }}</button>@endcan
-    </form>
+<div class="adm-ui access-ui">
+<x-ui.page-header :title="(auth()->user()->canPortal('hosting.write') ? __('portal.edit') : 'Перегляд').': '.$hosting->name" subtitle="Дані провайдера та панелі керування.">
+<x-slot:actions>@can('hosting.read')<x-ui.button variant="outline" :href="route('portal.hosting.index')" icon="arrow-left">До списку</x-ui.button>@endcan
+</x-slot:actions></x-ui.page-header>
+<x-ui.validation-summary />
+<div class="access-form-layout access-form-layout--short">
+@cannot('hosting.write')<p class="alert alert-info">Перегляд без редагування. Ваші права не дозволяють зберігати зміни.</p>@endcannot
+<form id="access-edit-form" data-ui-form method="POST" action="{{ route('portal.hosting.update', $hosting) }}">
+@csrf
+@method('PUT')
+@include('portal.hosting.fields')
+@can('hosting.write')<div class="access-form-actions"><button class="btn btn-primary">{{ __('portal.save') }}</button><a class="btn btn-outline-secondary" href="{{ route('portal.hosting.index') }}">До списку</a></div>@endcan
+</form>
+</div>
 </div>
 @endsection

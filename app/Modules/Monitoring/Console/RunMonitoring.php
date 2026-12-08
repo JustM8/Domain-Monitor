@@ -4,6 +4,7 @@ namespace App\Modules\Monitoring\Console;
 
 use App\Modules\Monitoring\Services\MonitorEvents;
 use App\Modules\Monitoring\Services\MonitorHeartbeat;
+use App\Modules\Monitoring\Services\MonitorManager;
 use App\Modules\Monitoring\Services\MonitoringTime;
 use App\Modules\Monitoring\Services\MonitorRunner;
 use Illuminate\Console\Command;
@@ -17,7 +18,7 @@ class RunMonitoring extends Command
 
     protected $description = 'Bounded V2 probes and heartbeat evaluation; preserves ancillary portal recovery';
 
-    public function handle(MonitorRunner $runner, MonitorHeartbeat $heartbeat, MonitorEvents $events): int
+    public function handle(MonitorRunner $runner, MonitorHeartbeat $heartbeat, MonitorEvents $events, MonitorManager $manager): int
     {
         if (! Schema::hasTable('monitoring_v2_install') || DB::table('monitoring_v2_install')->value('stage') !== 'complete') {
             $this->error('Monitoring V2 cutover is not complete.');
@@ -38,8 +39,10 @@ class RunMonitoring extends Command
             DB::table('site_control_attempts')->where('status', 'pending')->where('started_at', '<', now()->subMinutes(15))->update(['status' => 'interrupted', 'finished_at' => now(), 'message' => 'Процес перервано. Повторіть синхронізацію.']);
             $run = DB::table('monitoring_runs')->insertGetId(['started_at' => MonitoringTime::store($at)]);
             $deadline = microtime(true) + $seconds;
-            $heartbeat->evaluate(max(1, min(500, (int) config('monitoring.batch_size'))));
-            $n = $runner->run(max(1, min(500, (int) config('monitoring.batch_size'))), $deadline);
+            $limit = max(1, min(500, (int) config('monitoring.batch_size')));
+            $manager->reconcileEligibility($limit);
+            $heartbeat->evaluate($limit);
+            $n = $runner->run($limit, $deadline);
             $events->deliver(2, $deadline);
             DB::table('monitoring_runs')->where('id', $run)->update(['checked' => $n, 'status' => 'completed', 'finished_at' => MonitoringTime::store(MonitoringTime::now())]);
             $this->info('Monitoring V2: '.$n);

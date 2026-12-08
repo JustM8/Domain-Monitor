@@ -1,0 +1,22 @@
+{
+  "environment": "Isolated local SQLite fixture, synthetic Telegram API only; no business POST or production access.",
+  "viewport": "final-qa.json records actualWidth. Superseded mislabeled viewport captures excluded from evidence.",
+  "keyboard": "Enter/Space tested on a visible trigger; direct programmatic focus of an off-screen trigger is not used as viewport evidence.",
+  "hover": {
+    "mouse_enter_opens": true,
+    "moving_into_popup_keeps_open": true,
+    "internal_scroll_keeps_open": true
+  },
+  "image": {
+    "content_type": "image/png",
+    "native_image_naturalWidth": 1
+  },
+  "pdf": {
+    "browser_download_verified": true,
+    "bytes": 602,
+    "pages": 1,
+    "valid_pdf_header_and_eof": true,
+    "inline_in_Codex_IAB": "blank native viewer; test-environment limitation; implementation not rewritten"
+  },
+  "physical_touch_hardware": "Not tested; mobile viewport and standard click path verified."
+}

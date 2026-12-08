@@ -43,9 +43,9 @@
 
             <div class="d-flex flex-wrap gap-2">
                 @foreach($defaultStatuses as $defaultStatus)
-                    <span class="badge rounded-pill px-3 py-2" style="background-color: {{ $defaultStatus['color'] }}; color: #fff;">
+                    <x-ui.business-status :color="$defaultStatus['color']" class="px-3 py-2">
                         {{ $defaultStatus['name'] }}
-                    </span>
+                    </x-ui.business-status>
                 @endforeach
             </div>
         </div>

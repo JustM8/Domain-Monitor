@@ -15,7 +15,6 @@ class Status extends Model
         ['code' => 'in_progress', 'sort_order' => 3, 'name' => 'portal.status_default_in_progress', 'color' => '#f3c742'],
         ['code' => 'blocked', 'sort_order' => 4, 'name' => 'portal.status_default_blocked', 'color' => '#c1121f'],
         ['code' => 'backup', 'sort_order' => 5, 'name' => 'portal.status_default_backup', 'color' => '#6f42c1'],
-        ['code' => 'partner', 'sort_order' => 6, 'name' => 'portal.status_default_partner', 'color' => '#d7dde5'],
     ];
 
     protected $fillable = [

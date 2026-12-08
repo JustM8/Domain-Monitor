@@ -1,0 +1,143 @@
+[
+  {
+    "active": "access-sites-results-9",
+    "check": "picker tenth result",
+    "highlighted": [
+      "Проєкт 11 — Інтернет-магазин"
+    ],
+    "results": 33
+  },
+  {
+    "check": "Enter selects without submit",
+    "closed": true,
+    "path": "/portal/ftp/add",
+    "selected": 1
+  },
+  {
+    "active": null,
+    "check": "click selection and Escape",
+    "closed": true,
+    "selected": 2
+  },
+  {
+    "check": "remove and zero matches",
+    "path": "/portal/ftp/add",
+    "results": 0,
+    "selected": 1
+  },
+  {
+    "check": "validation ftp-add",
+    "inline": 2,
+    "noteRetained": true,
+    "overflow": 0,
+    "selected": 2,
+    "summary": true
+  },
+  {
+    "check": "validation ftp-edit",
+    "inline": 2,
+    "noteRetained": true,
+    "overflow": 0,
+    "selected": 2,
+    "summary": true
+  },
+  {
+    "check": "validation hosting-add",
+    "inline": 1,
+    "noteRetained": true,
+    "overflow": 0,
+    "selected": 0,
+    "summary": true
+  },
+  {
+    "check": "validation hosting-edit",
+    "inline": 1,
+    "noteRetained": true,
+    "overflow": 0,
+    "selected": 0,
+    "summary": true
+  },
+  {
+    "check": "validation accounts-add",
+    "inline": 2,
+    "noteRetained": true,
+    "overflow": 0,
+    "selected": 2,
+    "summary": true
+  },
+  {
+    "check": "validation accounts-edit",
+    "inline": 2,
+    "noteRetained": true,
+    "overflow": 0,
+    "selected": 2,
+    "summary": true
+  },
+  {
+    "check": "secret reveal",
+    "pressed": "true",
+    "type": "text"
+  },
+  {
+    "check": "secret mask and copy",
+    "editPasswordBlank": true,
+    "feedback": "Скопійовано.",
+    "type": "password"
+  },
+  {
+    "check": "table arrow ftp",
+    "max": 207,
+    "scroll": 207
+  },
+  {
+    "check": "search ftp",
+    "query": "?search=demo-catalogue-deployment-user-24",
+    "rows": 1
+  },
+  {
+    "check": "pagination ftp",
+    "query": "?page=2",
+    "rows": 4
+  },
+  {
+    "check": "search hosting",
+    "query": "?search=%D0%94%D0%B5%D0%BC%D0%BE-%D1%85%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B3+24",
+    "rows": 1
+  },
+  {
+    "check": "pagination hosting",
+    "query": "?page=2",
+    "rows": 4
+  },
+  {
+    "check": "table arrow hosting-accounts",
+    "max": 207,
+    "scroll": 207
+  },
+  {
+    "check": "search hosting-accounts",
+    "query": "?search=catalogue-production-24",
+    "rows": 1
+  },
+  {
+    "check": "pagination hosting-accounts",
+    "query": "?page=2",
+    "rows": 4
+  },
+  {
+    "check": "empty search",
+    "visible": true
+  },
+  {
+    "check": "no JS fallback",
+    "nativeVisible": true,
+    "scripts": 0,
+    "selected": 5
+  },
+  {
+    "broken": [],
+    "check": "validation descriptions",
+    "inline": true,
+    "sshError": "access-ssh_password-help field-error-ssh-password"
+  }
+]

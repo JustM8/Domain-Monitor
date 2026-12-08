@@ -1,0 +1,418 @@
+[
+  {
+    "theme": "light",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 2560
+  },
+  {
+    "theme": "light",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 1920
+  },
+  {
+    "theme": "light",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 1440
+  },
+  {
+    "theme": "light",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 1366
+  },
+  {
+    "theme": "light",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 1024
+  },
+  {
+    "theme": "light",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 768
+  },
+  {
+    "theme": "light",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 390
+  },
+  {
+    "theme": "light",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 320
+  },
+  {
+    "theme": "light",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 2560
+  },
+  {
+    "theme": "light",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 1920
+  },
+  {
+    "theme": "light",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 1440
+  },
+  {
+    "theme": "light",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 1366
+  },
+  {
+    "theme": "light",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 1024
+  },
+  {
+    "theme": "light",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 768
+  },
+  {
+    "theme": "light",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 390
+  },
+  {
+    "theme": "light",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 320
+  },
+  {
+    "theme": "dark",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 2560
+  },
+  {
+    "theme": "dark",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 1920
+  },
+  {
+    "theme": "dark",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 1440
+  },
+  {
+    "theme": "dark",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 1366
+  },
+  {
+    "theme": "dark",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 1024
+  },
+  {
+    "theme": "dark",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 768
+  },
+  {
+    "theme": "dark",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 390
+  },
+  {
+    "theme": "dark",
+    "kind": "neutral-modal",
+    "activeId": "fixtureModal",
+    "activeTag": "DIV",
+    "activeText": "Neutral modal\n        Keyboard modal exampleClose neutral modal",
+    "delta": 0,
+    "dialog": "fixtureModal",
+    "open": [
+      "fixtureModal"
+    ],
+    "width": 320
+  },
+  {
+    "theme": "dark",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 2560
+  },
+  {
+    "theme": "dark",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 1920
+  },
+  {
+    "theme": "dark",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 1440
+  },
+  {
+    "theme": "dark",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 1366
+  },
+  {
+    "theme": "dark",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 1024
+  },
+  {
+    "theme": "dark",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 768
+  },
+  {
+    "theme": "dark",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 390
+  },
+  {
+    "theme": "dark",
+    "kind": "confirm-modal",
+    "activeId": "admConfirmModal",
+    "activeTag": "DIV",
+    "activeText": "Fixture confirmation\n        Synthetic submit only\n        Скасувати\nSave fixtur",
+    "delta": 0,
+    "dialog": "admConfirmModal",
+    "open": [
+      "admConfirmModal"
+    ],
+    "width": 320
+  }
+]

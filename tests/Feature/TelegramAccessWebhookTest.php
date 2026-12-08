@@ -10,12 +10,48 @@ use App\Modules\Site\Models\Site;
 use App\Modules\TelegramAccess\Services\TelegramBotService;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Crypt;
+use Illuminate\Support\Facades\Http;
 use Mockery;
 use Tests\TestCase;
 
 class TelegramAccessWebhookTest extends TestCase
 {
     use RefreshDatabase, \Tests\Concerns\CreatesPortalRecords;
+
+    public function test_send_message_json_applies_private_admin_policy_and_preserves_parse_mode(): void
+    {
+        config(['telegram_access.bot_token' => 'test-access-token']);
+        $url = 'https://api.telegram.org/bottest-access-token/sendMessage';
+        Http::fake([$url => Http::response(['ok' => true])]);
+        $bot = app(TelegramBotService::class);
+        $plain = "DOWN\nHTTP 200 <3D> & reason";
+        $keyboard = ['keyboard' => [[['text' => 'Access']]]];
+        $admin = $this->portalUser('admin', 'active', ['telegram_chat_id' => '1001', 'telegram_verified_at' => now()]);
+        $pm = $this->portalUser('pm', 'active', ['telegram_chat_id' => '1002', 'telegram_verified_at' => now()]);
+        $bot->sendMessage($admin->telegram_chat_id, $plain, ['parse_mode' => null]);
+        $bot->sendMessage($admin->telegram_chat_id, '<b>Access</b>', ['reply_markup' => $keyboard]);
+        $bot->sendMessage($pm->telegram_chat_id, '<b>'.str_repeat('x', 3801).'</b>');
+        $bot->sendMessage('-1001', 'Private chat only');
+        $bot->sendMessage('1003', 'Access denied');
+
+        Http::assertSentCount(6);
+        $payloads = Http::recorded()->map(function (array $exchange) use ($url) {
+            $request = $exchange[0];
+            $this->assertSame($url, $request->url());
+            $this->assertSame('POST', $request->method());
+
+            return json_decode($request->body(), true, 512, JSON_THROW_ON_ERROR);
+        })->all();
+        $this->assertArrayNotHasKey('parse_mode', $payloads[0]);
+        $this->assertSame($plain, $payloads[0]['text']);
+        $this->assertSame('HTML', $payloads[1]['parse_mode']);
+        $this->assertSame('<b>Access</b>', $payloads[1]['text']);
+        $this->assertSame($keyboard, $payloads[1]['reply_markup']);
+        $this->assertArrayNotHasKey('parse_mode', $payloads[2]);
+        $this->assertArrayNotHasKey('parse_mode', $payloads[3]);
+        $this->assertSame(str_repeat('x', 3801), $payloads[2]['text'].$payloads[3]['text']);
+        $this->assertSame([false, false, true, true, true, true], array_column($payloads, 'protect_content'));
+    }
 
     public function test_verified_user_can_open_access_menu(): void
     {

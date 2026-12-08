@@ -1,0 +1,2 @@
+@props(['messageView' => null])
+{{ $slot }}

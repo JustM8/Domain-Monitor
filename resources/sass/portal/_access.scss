@@ -1,0 +1,89 @@
+// FTP, Hosting and Hosting Accounts only. Shared Stage 2/3 primitives stay unchanged.
+.access-ui {
+    --portal-text: var(--adm-text);
+    --portal-muted: var(--adm-muted);
+    --portal-border: var(--adm-border);
+    --portal-surface: var(--adm-surface);
+    --portal-surface-strong: var(--adm-surface-alt);
+    min-width: 0; overflow-wrap: anywhere;
+    .adm-page-title { font-size: clamp(1.25rem, 1.6vw, 1.65rem); }
+    .adm-page-header { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+    .adm-page-header > div:first-child { min-width: 0; flex: 1 1 400px; }
+    .adm-page-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .portal-card { background: var(--adm-surface); border: 1px solid var(--adm-border); border-radius: 14px; box-shadow: var(--adm-shadow); }
+    .portal-soft { color: var(--adm-muted); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 9px 13px; border-radius: 8px; font-size: .8125rem; font-weight: 600; white-space: normal; line-height: 1.4; }
+    .btn-primary { color: #fff; background: #465fff; border-color: #465fff; }
+    .btn-outline-primary { color: var(--adm-primary); border-color: var(--adm-primary-border); }
+    .btn-outline-secondary { color: var(--adm-secondary); border-color: var(--adm-border); }
+    .btn-outline-secondary:hover, .btn-outline-primary:hover { color: var(--adm-text); background: var(--adm-surface-alt); border-color: var(--adm-muted); }
+    .form-control, .form-select { min-height: 44px; min-width: 0; color: var(--adm-text); background-color: var(--adm-surface); border-color: var(--adm-border); font-size: 14px; }
+    .form-control::placeholder { color: var(--adm-muted); opacity: 1; }
+    .form-control[readonly], .form-select:disabled, input:disabled { background-color: var(--adm-surface-alt); color: var(--adm-secondary); }
+    label, .access-field-label { display: block; font-size: .8125rem; font-weight: 600; margin-bottom: 6px; }
+    .badge { white-space: normal; text-align: left; line-height: 1.5; max-width: 100%; }
+    .badge.text-bg-light { color: var(--adm-secondary) !important; background: var(--adm-surface-alt) !important; border-color: var(--adm-border) !important; }
+    h2.h5 { font-size: 1rem; font-weight: 650; color: var(--adm-text); }
+    .access-search-card { padding: 20px 24px; margin-bottom: 16px; }
+    .access-search { display: grid; grid-template-columns: minmax(0,1fr) auto auto; gap: 10px; align-items: end; }
+    .access-search > div { min-width: 0; }
+    .access-list-card { padding: 24px; }
+    .access-list { width: 100%; min-width: 1180px; table-layout: fixed; font-size: .8125rem !important; }
+    .access-list--hosting { min-width: 900px; }
+    .access-list td, .access-list th { white-space: normal !important; overflow-wrap: anywhere; vertical-align: top; padding: 14px 12px !important; }
+    .access-list th { text-transform: none; font-size: .75rem !important; }
+    .access-list th:last-child { width: 250px; }
+    .access-list--hosting th:last-child, .access-list--hosting-accounts th:last-child { width: 180px; }
+    .access-list th:last-child, .access-list td:last-child { position: sticky; right: 0; z-index: 1; background: var(--adm-surface); box-shadow: -1px 0 var(--adm-border); }
+    .access-list th:last-child { background: var(--adm-surface-alt); z-index: 2; }
+    .access-row-actions { display: flex; gap: 6px; flex-wrap: wrap; text-align: left; }
+    .access-row-actions form { margin: 0; }
+    .access-row-actions .btn { font-size: .75rem; padding-inline: 10px; }
+    .access-form-layout { max-width: 1080px; margin-inline: auto; }
+    .access-form-layout--short { max-width: 760px; }
+    .access-form-section { padding: 24px; margin-bottom: 16px; border: 1px solid var(--adm-border); background: var(--adm-surface); border-radius: 14px; min-width: 0; }
+    .access-form-section > legend { float: none; width: auto; font-size: 1rem; font-weight: 650; line-height: 1.5; padding: 0; margin-bottom: 12px; }
+    .access-form-actions { display: flex; gap: 10px; flex-wrap: wrap; padding: 20px 24px; background: var(--adm-surface); border: 1px solid var(--adm-border); border-radius: 12px; }
+    .access-detail-grid { display: grid; grid-template-columns: minmax(300px,.85fr) minmax(0,1.25fr); gap: 24px; max-width: 1500px; margin-inline: auto; align-items: start; }
+    .access-read-card { padding: 24px; min-width: 0; }
+    .access-editor { min-width: 0; }
+    #access-edit-form { scroll-margin-top: 96px; }
+    .access-note > div:last-child { white-space: pre-wrap; }
+    .access-secret-controls { display: flex; flex-wrap: wrap; gap: 6px; }
+    .access-secret-controls > input { flex: 1 1 120px; width: 120px; }
+    .access-secret-controls > button { flex: 0 0 auto; }
+    .access-secret [role=status]:empty { display: none; }
+    .access-site-selected { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .access-site-chip { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 12px; max-width: 100%; text-align: left; white-space: normal; overflow-wrap: anywhere; border: 1px solid var(--adm-primary-border); background: var(--adm-primary-soft); color: var(--adm-primary); border-radius: 9px; font-size: .8125rem; }
+    .access-site-chip:disabled { opacity: 1; color: var(--adm-secondary); border-color: var(--adm-border); background: var(--adm-surface-alt); }
+    .access-site-results { max-height: 300px; overflow-y: auto; overscroll-behavior: contain; border: 1px solid var(--adm-border); border-radius: 10px; background: var(--adm-surface); margin-top: 6px; padding: 4px; }
+    .access-site-results > button { display: flex; flex-direction: column; gap: 4px; width: 100%; min-height: 52px; padding: 10px; text-align: left; white-space: normal; overflow-wrap: anywhere; border: 0; border-radius: 6px; background: transparent; color: var(--adm-text); font-size: .8125rem; }
+    .access-site-results > button > span { color: var(--adm-muted); font-size: .75rem; }
+    .access-site-results > button:hover, .access-site-results > button.active { background: var(--adm-primary-soft); outline: 2px solid var(--adm-primary-border); outline-offset: -2px; }
+    .access-site-picker[data-readonly=true] [data-site-picker-search] { display: none; }
+    @media (max-width: 1199.98px) {
+        .access-detail-grid { grid-template-columns: 1fr; max-width: 1000px; }
+    }
+    @media (max-width: 1023.98px) {
+        .access-list { display: block; min-width: 0 !important; table-layout: auto; }
+        .adm-table-wrap:has(.access-list) { overflow: visible; border: 0; }
+        .adm-table-navigation:has(.access-list) .adm-table-native-hint { display: none; }
+        .access-list thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+        .access-list tbody { display: grid; gap: 12px; }
+        .access-list tr { display: flex; flex-direction: column; gap: 12px; padding: 16px; border: 1px solid var(--adm-border); border-radius: 12px; }
+        .access-list td { display: block; min-width: 0; padding: 0 !important; border: 0; background: transparent !important; box-shadow: none !important; position: static !important; text-align: left !important; }
+        .access-list td::before { content: attr(data-label); display: block; margin-bottom: 4px; color: var(--adm-muted); font-size: .6875rem; font-weight: 500; }
+        .access-list--ftp td:nth-child(3), .access-list--hosting td:first-child, .access-list--hosting-accounts td:nth-child(2) { order: -3; font-size: .9375rem; font-weight: 650; }
+        .access-list td:last-child { order: -2; }
+        .access-list td:last-child::before, .access-list td[colspan]::before { display: none; }
+    }
+    @media (max-width: 767.98px) {
+        .access-search-card, .access-list-card, .access-read-card { padding: 16px; }
+        .access-search { grid-template-columns: repeat(2,minmax(0,1fr)); }
+        .access-search > div { grid-column: 1 / -1; }
+        .access-form-section { padding: 16px; }
+        .access-form-actions { padding: 16px; }
+        .access-secret-controls > input { flex-basis: 100%; width: 100%; }
+        .access-site-results { max-height: 240px; }
+    }
+}

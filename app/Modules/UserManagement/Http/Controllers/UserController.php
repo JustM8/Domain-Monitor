@@ -4,6 +4,8 @@ namespace App\Modules\UserManagement\Http\Controllers;
 
 use App\Http\Controllers\Controller;
 use App\Models\User;
+use App\Modules\Shared\Models\Company;
+use App\Modules\TelegramSupport\Models\SupportTopic;
 use App\Modules\Shared\Models\ActivityLog;
 use App\Modules\Shared\Models\Role;
 use Illuminate\Http\Request;
@@ -46,6 +48,28 @@ class UserController extends Controller
     {
         return view('portal.users.add', [
             'roles' => Role::orderBy('sort_order')->get(),
+        ]);
+    }
+
+    public function show(Request $request, User $user)
+    {
+        abort_unless($request->user()->portalIsActive()
+            && ($request->user()->isAdmin() || $request->user()->isPm()), 403);
+        $user->load('role');
+        $hasAssignmentsRole = in_array($user->role?->name, ['manager', 'pm'], true);
+        $companies = Company::query()->select(['companies.id', 'companies.name'])
+            ->when(! $hasAssignmentsRole, fn ($query) => $query->whereRaw('1 = 0'))
+            ->whereHas('supportUsers', fn ($query) => $query->where('users.id', $user->id))
+            ->with(['supportUsers' => fn ($query) => $query->where('users.id', $user->id)->select('users.id')])
+            ->orderBy('name')->paginate(20)->withQueryString();
+        $topicIds = $companies->getCollection()
+            ->flatMap(fn ($company) => $company->supportUsers->pluck('pivot.support_topic_id'))->unique();
+
+        return view('portal.users.show', [
+            'user' => $user,
+            'companies' => $companies,
+            'assignmentTopics' => SupportTopic::whereIn('id', $topicIds)->orderBy('sort_order')->orderBy('id')
+                ->get(['id', 'code', 'label', 'is_active'])->keyBy('id'),
         ]);
     }
 

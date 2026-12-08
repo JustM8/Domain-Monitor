@@ -1,6 +1,6 @@
 # Пам’ятка для задач adm.chk
 
-Актуалізовано 2026-10-05 після локального Monitoring V2 patch.
+Актуалізовано 2026-10-06 після локального Kyiv time patch; Monitoring V2 — 2026-10-05.
 
 - Фактичний код: `D:\OSPanel6\home\adm.chk`; `C:\Users\Mate\Documents\ChatGPT\adm.ck` — лише папка задачі.
 - Laravel 10 / PHP 8.2+, Blade/Bootstrap/Vite, модулі app/Modules. Почни з docs/PROJECT-CONTEXT.md і docs/MODULE-MAP.md, далі лише потрібна область.
@@ -11,7 +11,7 @@
 - Monitoring: DB-authoritative claim/revision/sequence/lease; probe поза transaction, fenced single commit. next_due_at UTC — scheduler authority; failure retry60s, phasing/catch-up skip. Manual діагностика не змінює automatic state/history/incidents/events.
 - Failure default2: перша UNKNOWN/confirming, друга DOWN; incident start first failure, detected confirmation. UP/DOWN freshness2×interval, gaps UNKNOWN. PLANNED тільки read-only confirmed Site disabled із explicit follow-Site policy; remote commands Monitoring не надсилає.
 - Storage: routine successes без raw rows; compressed spans, Kyiv day/month rollups і histogram. Uptime=UP/(UP+DOWN), coverage окремо. Diagnostics atomic caps32/day і448 live/Monitor; failed≤8/day, manual dispatch≤20/day. Quota не губить incidents/accounting.
-- UTC DATETIME(6)/explicit MonitoringTime contract; canonical calendar Europe/Kyiv; Site→Company→Kyiv display-only timezone. Global app.timezone не змінювати. parse UTC→convert once; DST day не завжди86400s.
+- UTC DATETIME(6)/explicit MonitoringTime contract; canonical calendar Europe/Kyiv; З 2026-10-06 усі portal/Telegram display dates — Europe/Kyiv; старі Site/Company preferences не перевизначають зону. Shared/Support/PortalTime для інших модулів; docs/KYIV-TIME-PATCH.md — точковий deployment. Global app.timezone не змінювати. parse UTC→convert once; DST day не завжди86400s.
 - SSL — verified configured-origin HTTP certificate projection/generation/14d/3d/renewal markers; renewal ON. Missing certinfo не стирає reliable data. Hosting verified PEM certinfo — runtime gate.
 - Heartbeat HTTPS POST /api/monitoring/heartbeat із bearer header, random256bit secret shown once/hash at rest, rotation/revoke; job interval+grace незалежні від pull settings. Initial UNKNOWN; received server UTC freshness; latest job_run_id duplicate не продовжує deadline.
 - TCP лише public targets/admin allowed ports/all A+AAAA checked/numeric pinned connect. HTTP SafeHttp/TLS/outbound policy збережені. Monitoring-only bounded DNS worker потребує proc_open і PHP CLI; MONITORING_PHP_CLI за потреби. Control/інший HTTP worker не використовують.

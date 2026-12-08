@@ -115,11 +115,10 @@ class SupportTicketController extends Controller
             'note' => ['nullable', 'string', 'max:1000'],
         ]);
 
-        $ticket->update(['status' => $data['status']]);
-
         if ($data['status'] === SupportTicket::STATUS_CLOSED) {
             $this->closeTicketAndNotify($ticket, $bot, auth()->id(), $data['note'] ?? null);
         } else {
+            $ticket->update(['status' => $data['status']]);
             $this->syncSessionStatus($ticket);
         }
 
@@ -175,15 +174,22 @@ class SupportTicketController extends Controller
 
     protected function closeTicketAndNotify(SupportTicket $ticket, TelegramSupportBotService $bot, ?int $userId, ?string $note = null): void
     {
-        $ticket->loadMissing('client', 'session.topic');
-        $topicLabel = $ticket->session?->topic?->displayLabel() ?? __('portal.empty');
+        // Only the request that transitions an open ticket may notify or replace closure details.
+        $closed = SupportTicket::query()->whereKey($ticket->id)
+            ->where('status', '!=', SupportTicket::STATUS_CLOSED)
+            ->update([
+                'status' => SupportTicket::STATUS_CLOSED,
+                'closed_at' => now(),
+                'closed_by_user_id' => $userId,
+                'closed_note' => $note,
+            ]);
 
-        $ticket->forceFill([
-            'status' => SupportTicket::STATUS_CLOSED,
-            'closed_at' => now(),
-            'closed_by_user_id' => $userId,
-            'closed_note' => $note,
-        ])->save();
+        if (! $closed) {
+            return;
+        }
+
+        $ticket->refresh()->loadMissing('client', 'session.topic');
+        $topicLabel = $ticket->session?->topic?->displayLabel() ?? __('portal.empty');
 
         if ($ticket->client?->telegram_chat_id) {
             $bot->sendMessage($ticket->client->telegram_chat_id, __('portal.support.closed_message', [

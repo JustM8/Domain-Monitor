@@ -47,7 +47,7 @@ final class MonitorManager
 
     public function validate(array $data): array
     {
-        $data = Validator::make($data, ['name' => 'required|string|max:255', 'type' => 'required|in:http,tcp,heartbeat', 'enabled' => 'required|boolean',
+        $data = Validator::make($data, ['name' => 'required|string|max:255', 'type' => 'required|in:'.implode(',', MonitoringEligibility::TYPES), 'enabled' => 'required|boolean',
             'custom_interval_seconds' => 'nullable|integer|between:60,86400', 'timeout_seconds' => 'nullable|integer|between:2,10', 'failure_threshold' => 'nullable|integer|between:1,5', 'recovery_threshold' => 'nullable|integer|between:1,5',
             'recipient_mode' => 'sometimes|in:inherit,explicit,mute', 'recipient_ids' => 'sometimes|array|max:100', 'config' => 'present|array', 'slot' => 'nullable|in:primary_http'])->validate();
         if (($data['slot'] ?? null) && $data['type'] !== 'http') {
@@ -55,13 +55,9 @@ final class MonitorManager
         }
         $rules = match ($data['type']) {
             'http' => ['url' => 'nullable|url:http,https|max:255', 'status_codes' => 'nullable|array|max:50', 'status_codes.*' => 'integer|between:100,599', 'content' => 'nullable|string|max:255', 'respect_site_control' => 'sometimes|boolean'],
-            'tcp' => ['hostname' => 'required|string|max:253|regex:/^[a-zA-Z0-9.:\-]+$/', 'port' => 'required|integer|between:1,65535'],
             'heartbeat' => ['expected_interval_seconds' => 'required|integer|between:60,31536000', 'grace_seconds' => 'required|integer|between:0,604800'],
         };
         $data['config'] = Validator::make($data['config'], $rules)->validate();
-        if ($data['type'] === 'tcp' && ! in_array((int) $data['config']['port'], app(MonitoringSettings::class)->ports(), true)) {
-            throw ValidationException::withMessages(['config.port' => 'Порт не дозволений адміністратором.']);
-        }
         if ($data['type'] === 'heartbeat') {
             $data['custom_interval_seconds'] = null;
         }
@@ -83,9 +79,10 @@ final class MonitorManager
             foreach ($ids as $uid) {
                 DB::table('monitoring_monitor_recipients')->insert(['monitor_id' => $id, 'user_id' => $uid]);
             }
-            $this->initializeState($id, (bool) $data['enabled'], MonitoringTime::now());
+            $monitor = DB::table('monitoring_monitors')->where('id', $id)->first();
+            $this->initializeState($id, MonitoringEligibility::allows($monitor), MonitoringTime::now());
 
-            return DB::table('monitoring_monitors')->where('id', $id)->first();
+            return $monitor;
         });
     }
 
@@ -101,16 +98,15 @@ final class MonitorManager
             }
             $ids = $data['recipient_ids'];
             unset($data['recipient_ids'], $data['slot']);
-            $this->reset($id, $data['enabled'] ? 'configuration_changed' : 'paused', false);
+            $reason = $m->slot === 'primary_http' && ! $data['enabled'] ? 'site_ineligible' : ($data['enabled'] ? 'configuration_changed' : 'paused');
+            $this->reset($id, $reason, false);
             $data['config'] = json_encode($data['config']);
             DB::table('monitoring_monitors')->where('id', $id)->update($data + ['revision' => $m->revision + 1]);
             DB::table('monitoring_monitor_recipients')->where('monitor_id', $id)->delete();
             foreach ($ids as $uid) {
                 DB::table('monitoring_monitor_recipients')->insert(['monitor_id' => $id, 'user_id' => $uid]);
             }
-            if ($data['enabled']) {
-                $this->resume($id);
-            }
+            $this->syncEligibility($siteId);
         });
     }
 
@@ -131,14 +127,14 @@ final class MonitorManager
             DB::table('monitoring_monitors')->where('id', $id)->increment('revision');
             DB::table('monitoring_states')->where('monitor_id', $id)->update(['availability' => 'unknown', 'phase' => $reason, 'claim_token' => null, 'lease_until' => null, 'next_due_at' => null,
                 'period_id' => null, 'active_incident_id' => null, 'valid_until' => null, 'first_failed_at' => null, 'failures' => 0, 'successes' => 0, 'candidate_evidence' => null,
-                'last_ping_at' => null, 'last_job_run_id' => null, 'last_observed_at' => null, 'deadline_at' => null, 'next_expected_at' => null, 'last_evaluated_at' => null, 'response_ms' => null, 'http_status' => null, 'error_kind' => null, 'error_signature' => null]);
-            if ($resume && $m->enabled && ($s->period_id || $reason === 'resumed') && DB::table('sites')->where('id', $m->site_id)->whereNull('deleted_at')->exists()) {
+                'last_ping_at' => null, 'last_job_run_id' => null, 'last_observed_at' => null, 'deadline_at' => null, 'next_expected_at' => null, 'last_evaluated_at' => null, 'response_ms' => null, 'http_status' => null, 'error_kind' => null, 'error_signature' => null, 'http_context' => null]);
+            if ($resume && $s->period_id && MonitoringEligibility::allows($m)) {
                 $this->resume($id);
             }
         });
     }
 
-    public function resume(int $id): void
+    private function resume(int $id): void
     {
         $m = DB::table('monitoring_monitors')->where('id', $id)->first();
         $s = DB::table('monitoring_states')->where('monitor_id', $id)->first();
@@ -148,7 +144,8 @@ final class MonitorManager
         $period = DB::table('monitoring_periods')->insertGetId(['monitor_id' => $id, 'generation' => $gen, 'started_at' => MonitoringTime::store($at)]);
         $deadline = $m->type === 'heartbeat' ? MonitoringTime::store($at->addSeconds($c['expected_interval_seconds'] + $c['grace_seconds'])) : null;
         DB::table('monitoring_states')->where('monitor_id', $id)->update(['generation' => $gen, 'period_id' => $period, 'cursor_at' => MonitoringTime::store($at), 'availability' => 'unknown', 'phase' => null,
-            'deadline_at' => $deadline, 'next_due_at' => $deadline ?? self::phase($id, app(MonitoringSettings::class)->effective($m)['interval'])]);
+            'deadline_at' => $deadline, 'next_expected_at' => $deadline ? MonitoringTime::store($at->addSeconds($c['expected_interval_seconds'])) : null,
+            'next_due_at' => $deadline ?? self::phase($id, app(MonitoringSettings::class)->effective($m)['interval'])]);
     }
 
     public function siteChanged(Site $site, ?bool $enabled = null, bool $urlChanged = false): void
@@ -159,21 +156,51 @@ final class MonitorManager
         }
         $intentChanged = $enabled !== null && (bool) $m->enabled !== $enabled;
         if ($intentChanged) {
-            $this->reset($m->id, $enabled ? 'resumed' : 'paused', false);
+            $this->reset($m->id, $enabled ? 'resumed' : 'site_ineligible', false);
             DB::table('monitoring_monitors')->where('id', $m->id)->update(['enabled' => $enabled]);
-            if ($enabled) {
-                $this->resume($m->id);
-            }
-        } elseif ($urlChanged && empty(json_decode($m->config, true)['url'])) {
+        } elseif ($urlChanged && MonitoringEligibility::allows($m) && empty(json_decode($m->config, true)['url'])) {
             $this->reset($m->id, 'target_changed');
         }
         if ($urlChanged) {
             foreach (DB::table('monitoring_monitors')->where('site_id', $site->id)->where('type', 'http')->whereNull('slot')->get() as $additional) {
-                if (empty(json_decode($additional->config, true)['url'])) {
+                if (MonitoringEligibility::allows($additional) && empty(json_decode($additional->config, true)['url'])) {
                     $this->reset($additional->id, 'target_changed');
                 }
             }
         }
+        $this->syncEligibility($site->id);
+    }
+
+    public function reconcileEligibility(int $limit): void
+    {
+        $sites = DB::table('monitoring_monitors as m')->join('monitoring_states as s', 's.monitor_id', '=', 'm.id')
+            ->whereIn('m.type', MonitoringEligibility::TYPES)
+            ->where(fn ($query) => $query
+                ->where(fn ($q) => $q->whereNotNull('s.period_id')->whereNotIn('m.site_id', MonitoringEligibility::sites()))
+                ->orWhere(fn ($q) => $q->whereNull('s.period_id')->where('m.enabled', true)->whereIn('m.site_id', MonitoringEligibility::sites())))
+            ->distinct()->orderBy('m.site_id')->limit($limit)->pluck('m.site_id');
+        foreach ($sites as $siteId) {
+            $this->syncEligibility($siteId);
+        }
+    }
+
+    public function syncEligibility(int $siteId): void
+    {
+        DB::transaction(function () use ($siteId) {
+            DB::table('sites')->where('id', $siteId)->lockForUpdate()->first();
+            $eligible = MonitoringEligibility::siteAllows($siteId);
+            $rows = DB::table('monitoring_monitors as m')->join('monitoring_states as s', 's.monitor_id', '=', 'm.id')
+                ->where('m.site_id', $siteId)->whereIn('m.type', MonitoringEligibility::TYPES)->orderBy('m.id')
+                ->get(['m.id', 'm.enabled', 's.period_id']);
+            foreach ($rows as $row) {
+                if ($row->period_id && ! $eligible) {
+                    $this->reset($row->id, 'site_ineligible', false);
+                } elseif (! $row->period_id && $row->enabled && $eligible) {
+                    DB::table('monitoring_monitors')->where('id', $row->id)->lockForUpdate()->first();
+                    $this->resume($row->id);
+                }
+            }
+        });
     }
 
     public function siteDeleted(Site $site): void
@@ -189,8 +216,6 @@ final class MonitorManager
     public function siteRestored(Site $site): void
     {
         $this->primary($site, false);
-        foreach (DB::table('monitoring_monitors')->where('site_id', $site->id)->where('enabled', true)->pluck('id') as $id) {
-            $this->reset($id, 'resumed');
-        }
+        $this->syncEligibility($site->id);
     }
 }

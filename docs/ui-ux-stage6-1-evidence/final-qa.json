@@ -1,0 +1,138 @@
+[
+  {
+    "actualWidth": 390,
+    "focusBody": true,
+    "fullText": true,
+    "inViewport": true,
+    "label": "Перше повідомлення",
+    "pageOverflow": false,
+    "scrollable": true,
+    "textLength": 3726,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "actualWidth": 320,
+    "focusBody": true,
+    "fullText": true,
+    "inViewport": true,
+    "label": "Перше повідомлення",
+    "pageOverflow": false,
+    "scrollable": true,
+    "textLength": 3726,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "actualWidth": 1366,
+    "focusBody": true,
+    "fullText": true,
+    "inViewport": true,
+    "label": "Перше повідомлення",
+    "pageOverflow": false,
+    "scrollable": true,
+    "textLength": 3726,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "actualWidth": 1366,
+    "focusBody": true,
+    "fullText": true,
+    "inViewport": true,
+    "label": "Коментар до оцінки",
+    "pageOverflow": false,
+    "scrollable": true,
+    "textLength": 2478,
+    "theme": "light",
+    "width": 1366
+  },
+  {
+    "actualWidth": 390,
+    "fullText": true,
+    "inViewport": true,
+    "input": "click/touch",
+    "label": "Перше повідомлення",
+    "pageOverflow": false,
+    "scrollable": true,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "actualWidth": 390,
+    "fullText": true,
+    "inViewport": true,
+    "input": "click/touch",
+    "label": "Коментар до оцінки",
+    "pageOverflow": false,
+    "scrollable": true,
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "actualWidth": 320,
+    "fullText": true,
+    "inViewport": true,
+    "input": "click/touch",
+    "label": "Перше повідомлення",
+    "pageOverflow": false,
+    "scrollable": true,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "actualWidth": 320,
+    "fullText": true,
+    "inViewport": true,
+    "input": "click/touch",
+    "label": "Коментар до оцінки",
+    "pageOverflow": false,
+    "scrollable": true,
+    "theme": "light",
+    "width": 320
+  },
+  {
+    "actualWidth": 390,
+    "fullText": true,
+    "inViewport": true,
+    "input": "click/touch",
+    "label": "Перше повідомлення",
+    "pageOverflow": false,
+    "scrollable": true,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "actualWidth": 390,
+    "fullText": true,
+    "inViewport": true,
+    "input": "click/touch",
+    "label": "Коментар до оцінки",
+    "pageOverflow": false,
+    "scrollable": true,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "actualWidth": 320,
+    "fullText": true,
+    "inViewport": true,
+    "input": "click/touch",
+    "label": "Перше повідомлення",
+    "pageOverflow": false,
+    "scrollable": true,
+    "theme": "dark",
+    "width": 320
+  },
+  {
+    "actualWidth": 320,
+    "fullText": true,
+    "inViewport": true,
+    "input": "click/touch",
+    "label": "Коментар до оцінки",
+    "pageOverflow": false,
+    "scrollable": true,
+    "theme": "dark",
+    "width": 320
+  }
+]

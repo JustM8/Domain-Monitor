@@ -1,0 +1,24 @@
+{
+  "stage": 3,
+  "date": "2026-10-16",
+  "application_files": 14,
+  "total_files": 15,
+  "source_files": 9,
+  "build_files": 5,
+  "all_hashes_match": true,
+  "reproducible_build": true,
+  "responsive_checks": 32,
+  "regression_checks": 32,
+  "page_overflow_failures": 0,
+  "php_relevant_tests": 32,
+  "php_relevant_assertions": 627,
+  "node_assertions": 16,
+  "php_full_tests": 129,
+  "php_full_assertions": 4014,
+  "known_failures": [
+    "PortalDetailsTest:36 Monitoring redirect"
+  ],
+  "source_contracts_preserved": true,
+  "production_changed": false,
+  "stage4_started": false
+}

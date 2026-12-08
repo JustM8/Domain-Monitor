@@ -31,9 +31,8 @@ final class MonitoringTime
 
     public static function zone(int $siteId): string
     {
-        return DB::table('monitoring_site_preferences')->where('site_id', $siteId)->value('display_timezone')
-            ?? DB::table('monitoring_company_preferences')->where('company_id', DB::table('sites')->where('id', $siteId)->value('company_id'))->value('display_timezone')
-            ?? self::CALENDAR;
+        // Portal-wide Kyiv policy; historical preferences no longer override it.
+        return self::CALENDAR;
     }
 
     public static function session(): void

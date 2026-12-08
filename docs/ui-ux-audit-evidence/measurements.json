@@ -1,0 +1,2038 @@
+{
+  "date": "2026-10-16",
+  "fixture": "existing 2026-10-12 read-only SQLite",
+  "matrix": [
+    {
+      "path": "/portal",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/sites",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/sites/add",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/sites/1",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 2,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 2,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/ftp",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 84,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "overflow": 154,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/ftp/add",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/hosting",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 103,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "overflow": 173,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/hosting/add",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/hosting-accounts",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 97,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "overflow": 167,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/hosting-accounts/add",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/companies/add",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/statuses",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/statuses/add",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/users",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "overflow": 129,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "overflow": 199,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/users/add",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/profile",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support/analytics",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support/settings",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support/clients",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "overflow": 72,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/support/clients/add",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/activity",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/trash",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 5,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 5,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/monitoring/settings",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/monitoring/sites/1",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 3,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 3,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 3,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 3,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/monitoring/monitors/1",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 3,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 3,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 3,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/monitoring/monitors/2",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 3,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 3,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 3,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "path": "/portal/monitoring/monitors/3",
+      "results": [
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 2560
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1920
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1440
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 0,
+          "w": 1366
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 3,
+          "w": 1024
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 1,
+          "w": 768
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 3,
+          "w": 390
+        },
+        {
+          "overflow": 0,
+          "tableScroll": 3,
+          "w": 320
+        }
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "page": 2545,
+      "content": 2265,
+      "overflow": [
+        {
+          "class": "adm-site-list",
+          "client": 2215,
+          "scroll": 2215
+        }
+      ],
+      "rowCols": "665.406px 393.203px 272.219px 393.203px 362.969px",
+      "rows": 30,
+      "sidebar": "visible",
+      "width": 2560
+    },
+    {
+      "page": 1905,
+      "content": 1625,
+      "overflow": [
+        {
+          "class": "adm-site-list",
+          "client": 1575,
+          "scroll": 1575
+        }
+      ],
+      "rowCols": "461.359px 272.625px 188.734px 272.625px 251.656px",
+      "rows": 30,
+      "sidebar": "visible",
+      "width": 1920
+    },
+    {
+      "page": 1425,
+      "content": 1145,
+      "overflow": [
+        {
+          "class": "adm-site-list",
+          "client": 1095,
+          "scroll": 1095
+        }
+      ],
+      "rowCols": "308.312px 182.188px 126.125px 182.188px 168.188px",
+      "rows": 30,
+      "sidebar": "visible",
+      "width": 1440
+    },
+    {
+      "page": 1351,
+      "content": 1071,
+      "overflow": [
+        {
+          "class": "adm-site-list",
+          "client": 1021,
+          "scroll": 1021
+        }
+      ],
+      "rowCols": "284.719px 168.25px 116.469px 168.25px 155.312px",
+      "rows": 30,
+      "sidebar": "visible",
+      "width": 1366
+    },
+    {
+      "page": 1009,
+      "content": 729,
+      "overflow": [
+        {
+          "class": "adm-site-list",
+          "client": 679,
+          "scroll": 679
+        }
+      ],
+      "rowCols": "175.672px 103.812px 71.875px 103.812px 95.8281px",
+      "rows": 30,
+      "sidebar": "visible",
+      "width": 1024
+    },
+    {
+      "page": 753,
+      "content": 753,
+      "overflow": [
+        {
+          "class": "adm-site-list",
+          "client": 711,
+          "scroll": 711
+        }
+      ],
+      "rowCols": "321.5px 321.5px",
+      "rows": 30,
+      "sidebar": "visible",
+      "width": 768
+    },
+    {
+      "page": 375,
+      "content": 375,
+      "overflow": [
+        {
+          "class": "adm-site-list",
+          "client": 341,
+          "scroll": 341
+        }
+      ],
+      "rowCols": "144.5px 144.5px",
+      "rows": 30,
+      "sidebar": "visible",
+      "width": 390
+    },
+    {
+      "page": 305,
+      "content": 305,
+      "overflow": [
+        {
+          "class": "adm-site-list",
+          "client": 271,
+          "scroll": 271
+        }
+      ],
+      "rowCols": "109.5px 109.5px",
+      "rows": 30,
+      "sidebar": "visible",
+      "width": 320
+    }
+  ],
+  "pages": [
+    {
+      "path": "/portal",
+      "client": 375,
+      "error": false,
+      "heading": "Дашборд",
+      "links": [
+        "http://127.0.0.1:8787/portal/sites/1",
+        "http://127.0.0.1:8787/portal/sites/2",
+        "http://127.0.0.1:8787/portal/sites/3",
+        "http://127.0.0.1:8787/portal/sites/4"
+      ],
+      "scroll": 375,
+      "table": [],
+      "width": 390
+    },
+    {
+      "path": "/portal/sites",
+      "client": 375,
+      "error": false,
+      "links": [
+        "http://127.0.0.1:8787/portal/sites/1",
+        "http://127.0.0.1:8787/portal/sites/2",
+        "http://127.0.0.1:8787/portal/sites/3",
+        "http://127.0.0.1:8787/portal/sites/4"
+      ],
+      "scroll": 375,
+      "table": [
+        {
+          "rows": 21,
+          "w": 1003,
+          "wrap": 309
+        }
+      ],
+      "width": 390
+    },
+    {
+      "path": "/portal/sites/add",
+      "client": 375,
+      "error": false,
+      "links": [],
+      "scroll": 375,
+      "table": [],
+      "width": 390
+    },
+    {
+      "path": "/portal/sites/1",
+      "client": 375,
+      "error": false,
+      "heading": "Проєкт 01 — Інтернет-магазин",
+      "links": [
+        "http://127.0.0.1:8787/portal/monitoring/monitors/1"
+      ],
+      "scroll": 375,
+      "table": [
+        {
+          "rows": 2,
+          "w": 580,
+          "wrap": 309
+        },
+        {
+          "rows": 2,
+          "w": 580,
+          "wrap": 309
+        }
+      ],
+      "width": 390
+    },
+    {
+      "path": "/portal/ftp",
+      "client": 375,
+      "error": false,
+      "links": [],
+      "scroll": 459,
+      "table": [
+        {
+          "rows": 2,
+          "w": 580,
+          "wrap": 309
+        }
+      ],
+      "width": 390
+    },
+    {
+      "path": "/portal/ftp/add",
+      "client": 375,
+      "error": false,
+      "links": [],
+      "scroll": 375,
+      "table": [],
+      "width": 390
+    },
+    {
+      "path": "/portal/hosting",
+      "client": 375,
+      "error": false,
+      "links": [],
+      "scroll": 478,
+      "table": [
+        {
+          "rows": 2,
+          "w": 580,
+          "wrap": 309
+        }
+      ],
+      "width": 390
+    },
+    {
+      "path": "/portal/hosting/add",
+      "client": 390,
+      "error": false,
+      "links": [],
+      "scroll": 390,
+      "table": [],
+      "width": 390
+    },
+    {
+      "path": "/portal/hosting-accounts",
+      "client": 375,
+      "error": false,
+      "links": [],
+      "scroll": 472,
+      "table": [
+        {
+          "rows": 2,
+          "w": 580,
+          "wrap": 309
+        }
+      ],
+      "width": 390
+    },
+    {
+      "path": "/portal/hosting-accounts/add",
+      "client": 375,
+      "error": false,
+      "links": [],
+      "scroll": 375,
+      "table": [],
+      "width": 390
+    },
+    {
+      "path": "/portal/companies",
+      "client": 386,
+      "error": true,
+      "heading": "Routing",
+      "links": [],
+      "scroll": 386,
+      "table": [],
+      "width": 390
+    },
+    {
+      "path": "/portal/companies/add",
+      "client": 375,
+      "error": false,
+      "links": [],
+      "scroll": 375,
+      "table": [],
+      "width": 390
+    },
+    {
+      "path": "/portal/statuses",
+      "client": 390,
+      "error": false,
+      "links": [],
+      "scroll": 390,
+      "table": [
+        {
+          "rows": 2,
+          "w": 580,
+          "wrap": 324
+        }
+      ],
+      "width": 390
+    },
+    {
+      "path": "/portal/statuses/add",
+      "client": 390,
+      "error": false,
+      "links": [],
+      "scroll": 390,
+      "table": [],
+      "width": 390
+    },
+    {
+      "path": "/portal/users",
+      "client": 375,
+      "error": false,
+      "links": [
+        "http://127.0.0.1:8787/portal/users/1",
+        "http://127.0.0.1:8787/portal/users/1/edit",
+        "http://127.0.0.1:8787/portal/users/2",
+        "http://127.0.0.1:8787/portal/users/2/edit"
+      ],
+      "scroll": 504,
+      "table": [
+        {
+          "rows": 5,
+          "w": 1472,
+          "wrap": 309
+        }
+      ],
+      "width": 390
+    },
+    {
+      "path": "/portal/users/add",
+      "client": 375,
+      "error": false,
+      "links": [],
+      "scroll": 375,
+      "table": [],
+      "width": 390
+    },
+    {
+      "path": "/portal/profile",
+      "client": 375,
+      "error": false,
+      "links": [],
+      "scroll": 375,
+      "table": [],
+      "width": 390
+    },
+    {
+      "path": "/portal/support",
+      "client": 375,
+      "error": false,
+      "links": [],
+      "scroll": 375,
+      "table": [
+        {
+          "rows": 2,
+          "w": 976,
+          "wrap": 341
+        }
+      ],
+      "width": 390
+    },
+    {
+      "path": "/portal/support/analytics",
+      "client": 375,
+      "error": false,
+      "heading": "Support аналітика",
+      "links": [],
+      "scroll": 375,
+      "table": [
+        {
+          "rows": 2,
+          "w": 1036,
+          "wrap": 341
+        }
+      ],
+      "width": 390
+    },
+    {
+      "path": "/portal/support/settings",
+      "client": 375,
+      "error": false,
+      "links": [],
+      "scroll": 375,
+      "table": [],
+      "width": 390
+    },
+    {
+      "path": "/portal/support/clients",
+      "client": 390,
+      "error": false,
+      "links": [],
+      "scroll": 390,
+      "table": [
+        {
+          "rows": 2,
+          "w": 580,
+          "wrap": 356
+        }
+      ],
+      "width": 390
+    },
+    {
+      "path": "/portal/support/clients/add",
+      "client": 375,
+      "error": false,
+      "links": [],
+      "scroll": 375,
+      "table": [],
+      "width": 390
+    },
+    {
+      "path": "/portal/support/companies",
+      "client": 386,
+      "error": true,
+      "heading": "Routing",
+      "links": [],
+      "scroll": 386,
+      "table": [],
+      "width": 390
+    },
+    {
+      "path": "/portal/activity",
+      "client": 390,
+      "error": false,
+      "links": [],
+      "scroll": 390,
+      "table": [
+        {
+          "rows": 7,
+          "w": 1070,
+          "wrap": 356
+        }
+      ],
+      "width": 390
+    },
+    {
+      "path": "/portal/trash",
+      "client": 375,
+      "error": false,
+      "links": [],
+      "scroll": 375,
+      "table": [
+        {
+          "rows": 2,
+          "w": 580,
+          "wrap": 309
+        },
+        {
+          "rows": 2,
+          "w": 580,
+          "wrap": 309
+        },
+        {
+          "rows": 2,
+          "w": 580,
+          "wrap": 309
+        },
+        {
+          "rows": 2,
+          "w": 580,
+          "wrap": 309
+        },
+        {
+          "rows": 2,
+          "w": 580,
+          "wrap": 309
+        }
+      ],
+      "width": 390
+    },
+    {
+      "path": "/portal/monitoring/settings",
+      "client": 375,
+      "error": false,
+      "heading": "Налаштування моніторингу",
+      "links": [],
+      "scroll": 375,
+      "table": [],
+      "width": 390
+    },
+    {
+      "path": "/portal/monitoring/sites/1",
+      "client": 375,
+      "error": false,
+      "heading": "Проєкт 01 — Інтернет-магазин",
+      "links": [
+        "http://127.0.0.1:8787/portal/monitoring/monitors/1",
+        "http://127.0.0.1:8787/portal/monitoring/monitors/2",
+        "http://127.0.0.1:8787/portal/monitoring/monitors/3"
+      ],
+      "scroll": 375,
+      "table": [
+        {
+          "rows": 31,
+          "w": 640,
+          "wrap": 275
+        },
+        {
+          "rows": 3,
+          "w": 640,
+          "wrap": 275
+        },
+        {
+          "rows": 2,
+          "w": 640,
+          "wrap": 275
+        }
+      ],
+      "width": 390
+    },
+    {
+      "path": "/portal/monitoring/monitors/1",
+      "client": 375,
+      "error": false,
+      "heading": "Основний HTTP — Проєкт 01 — Інтернет-магазин",
+      "links": [
+        "http://127.0.0.1:8787/portal/monitoring/sites/1"
+      ],
+      "scroll": 375,
+      "table": [
+        {
+          "rows": 31,
+          "w": 640,
+          "wrap": 309
+        },
+        {
+          "rows": 3,
+          "w": 640,
+          "wrap": 309
+        },
+        {
+          "rows": 2,
+          "w": 640,
+          "wrap": 309
+        }
+      ],
+      "width": 390
+    },
+    {
+      "path": "/portal/monitoring/monitors/2",
+      "client": 375,
+      "error": false,
+      "heading": "TCP HTTPS — Проєкт 01 — Інтернет-магазин",
+      "links": [
+        "http://127.0.0.1:8787/portal/monitoring/sites/1"
+      ],
+      "scroll": 375,
+      "table": [
+        {
+          "rows": 31,
+          "w": 640,
+          "wrap": 309
+        },
+        {
+          "rows": 2,
+          "w": 640,
+          "wrap": 309
+        },
+        {
+          "rows": 2,
+          "w": 640,
+          "wrap": 309
+        }
+      ],
+      "width": 390
+    },
+    {
+      "path": "/portal/monitoring/monitors/3",
+      "client": 375,
+      "error": false,
+      "heading": "Heartbeat резервного копіювання — Проєкт 01 — Інтернет-магазин",
+      "links": [
+        "http://127.0.0.1:8787/portal/monitoring/sites/1"
+      ],
+      "scroll": 375,
+      "table": [
+        {
+          "rows": 31,
+          "w": 640,
+          "wrap": 309
+        },
+        {
+          "rows": 2,
+          "w": 640,
+          "wrap": 309
+        },
+        {
+          "rows": 2,
+          "w": 640,
+          "wrap": 309
+        }
+      ],
+      "width": 390
+    }
+  ],
+  "extra": [
+    {
+      "path": "/portal/users/1",
+      "client": 1436,
+      "error": true,
+      "heading": "App",
+      "page": 1436
+    },
+    {
+      "path": "/portal/users/1/edit",
+      "client": 1440,
+      "error": false,
+      "heading": "Редагування користувача",
+      "page": 1440
+    },
+    {
+      "path": "/portal/companies/1/edit",
+      "client": 1436,
+      "error": true,
+      "heading": "App",
+      "page": 1436
+    },
+    {
+      "path": "/portal/support/companies/1",
+      "client": 1436,
+      "error": true,
+      "heading": "App",
+      "page": 1436
+    }
+  ],
+  "guest": [
+    {
+      "path": "/",
+      "values": [
+        {
+          "overflow": 0,
+          "width": 2560
+        },
+        {
+          "overflow": 0,
+          "width": 1920
+        },
+        {
+          "overflow": 0,
+          "width": 1440
+        },
+        {
+          "overflow": 0,
+          "width": 1366
+        },
+        {
+          "overflow": 0,
+          "width": 1024
+        },
+        {
+          "overflow": 0,
+          "width": 768
+        },
+        {
+          "overflow": 0,
+          "width": 390
+        },
+        {
+          "overflow": 0,
+          "width": 320
+        }
+      ]
+    },
+    {
+      "path": "/login",
+      "values": [
+        {
+          "overflow": 0,
+          "width": 2560
+        },
+        {
+          "overflow": 0,
+          "width": 1920
+        },
+        {
+          "overflow": 0,
+          "width": 1440
+        },
+        {
+          "overflow": 0,
+          "width": 1366
+        },
+        {
+          "overflow": 0,
+          "width": 1024
+        },
+        {
+          "overflow": 0,
+          "width": 768
+        },
+        {
+          "overflow": 0,
+          "width": 390
+        },
+        {
+          "overflow": 0,
+          "width": 320
+        }
+      ]
+    },
+    {
+      "path": "/register",
+      "values": [
+        {
+          "overflow": 0,
+          "width": 2560
+        },
+        {
+          "overflow": 0,
+          "width": 1920
+        },
+        {
+          "overflow": 0,
+          "width": 1440
+        },
+        {
+          "overflow": 0,
+          "width": 1366
+        },
+        {
+          "overflow": 0,
+          "width": 1024
+        },
+        {
+          "overflow": 0,
+          "width": 768
+        },
+        {
+          "overflow": 0,
+          "width": 390
+        },
+        {
+          "overflow": 0,
+          "width": 320
+        }
+      ]
+    },
+    {
+      "path": "/password/reset",
+      "values": [
+        {
+          "overflow": 0,
+          "width": 2560
+        },
+        {
+          "overflow": 0,
+          "width": 1920
+        },
+        {
+          "overflow": 0,
+          "width": 1440
+        },
+        {
+          "overflow": 0,
+          "width": 1366
+        },
+        {
+          "overflow": 0,
+          "width": 1024
+        },
+        {
+          "overflow": 0,
+          "width": 768
+        },
+        {
+          "overflow": 0,
+          "width": 390
+        },
+        {
+          "overflow": 0,
+          "width": 320
+        }
+      ]
+    }
+  ]
+}

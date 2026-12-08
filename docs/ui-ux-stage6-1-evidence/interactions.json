@@ -1,0 +1,74 @@
+{
+  "space": true,
+  "desktop": {
+    "columns": [
+      88,
+      280,
+      160,
+      292,
+      144,
+      96,
+      92,
+      64,
+      104,
+      120
+    ],
+    "overflow": false,
+    "theme": "dark",
+    "width": 1366
+  },
+  "outsideClosed": true,
+  "filters": {
+    "query": "?search=&status=closed&type=error",
+    "rows": 3,
+    "status": "closed",
+    "type": "error"
+  },
+  "pagination": {
+    "query": "?search=%D0%9A%D0%BB%D1%96%D1%94%D0%BD%D1%82&page=2",
+    "rows": 8
+  },
+  "attachment320": {
+    "actions": [
+      {
+        "text": "Відкрити файл",
+        "width": 132.453125
+      },
+      {
+        "text": "Завантажити",
+        "width": 102.09375
+      },
+      {
+        "text": "Відкрити файл",
+        "width": 132.453125
+      },
+      {
+        "text": "Завантажити",
+        "width": 102.09375
+      }
+    ],
+    "overflow": false,
+    "width": 320
+  },
+  "desktop1920": {
+    "columns": [
+      88,
+      280,
+      160,
+      427,
+      144,
+      96,
+      92,
+      64,
+      104,
+      120
+    ],
+    "overflow": false,
+    "theme": "light",
+    "width": 1920
+  },
+  "bottomEdge": {
+    "inViewport": true,
+    "placement": "top"
+  }
+}

@@ -1,0 +1,1466 @@
+[
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "fields": [
+          "search"
+        ],
+        "method": "get"
+      },
+      {
+        "action": "/portal/ftp/1",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/2",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/3",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/4",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/5",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/6",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/7",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/8",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/9",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/10",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/11",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/12",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/13",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/14",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/15",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/16",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/17",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/18",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/19",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/20",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "ftp-index",
+    "overflow": 0,
+    "title": "FTP · Портал керування",
+    "width": 1920
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp",
+        "fields": [
+          "_token",
+          "company_id",
+          "host",
+          "login",
+          "note",
+          "password",
+          "path",
+          "port",
+          "requires_ip_access"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "ftp-add",
+    "overflow": 0,
+    "title": "FTP · Портал керування",
+    "width": 1920
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/24",
+        "fields": [
+          "_method",
+          "_token",
+          "company_id",
+          "host",
+          "login",
+          "note",
+          "password",
+          "path",
+          "port",
+          "requires_ip_access",
+          "site_ids[]",
+          "site_ids[]",
+          "site_ids[]",
+          "site_ids[]",
+          "site_ids[]"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "ftp-edit",
+    "overflow": 0,
+    "title": "FTP · Портал керування",
+    "width": 1920
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "fields": [
+          "search"
+        ],
+        "method": "get"
+      },
+      {
+        "action": "/portal/hosting/1",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/2",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/3",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/4",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/5",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/6",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/7",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/8",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/9",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/10",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/11",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/12",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/13",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/14",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/15",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/16",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/17",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/18",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/19",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/20",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "hosting-index",
+    "overflow": 0,
+    "title": "Хостинг · Портал керування",
+    "width": 1920
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting",
+        "fields": [
+          "_token",
+          "name",
+          "note",
+          "panel_url",
+          "provider"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "hosting-add",
+    "overflow": 0,
+    "title": "Хостинг · Портал керування",
+    "width": 1920
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/24",
+        "fields": [
+          "_method",
+          "_token",
+          "name",
+          "note",
+          "panel_url",
+          "provider"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "hosting-edit",
+    "overflow": 0,
+    "title": "Хостинг · Портал керування",
+    "width": 1920
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "fields": [
+          "search"
+        ],
+        "method": "get"
+      },
+      {
+        "action": "/portal/hosting-accounts/1",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/2",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/3",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/4",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/5",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/6",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/7",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/8",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/9",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/10",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/11",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/12",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/13",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/14",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/15",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/16",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/17",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/18",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/19",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/20",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "accounts-index",
+    "overflow": 0,
+    "title": "Хостинг-акаунти · Портал керування",
+    "width": 1920
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts",
+        "fields": [
+          "_token",
+          "company_id",
+          "hosting_id",
+          "login",
+          "note",
+          "password",
+          "ssh_host",
+          "ssh_login",
+          "ssh_password",
+          "ssh_port",
+          "title"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "accounts-add",
+    "overflow": 0,
+    "title": "Хостинг-акаунти · Портал керування",
+    "width": 1920
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/24",
+        "fields": [
+          "_method",
+          "_token",
+          "company_id",
+          "hosting_id",
+          "login",
+          "note",
+          "password",
+          "site_ids[]",
+          "site_ids[]",
+          "site_ids[]",
+          "site_ids[]",
+          "site_ids[]",
+          "ssh_host",
+          "ssh_login",
+          "ssh_password",
+          "ssh_port",
+          "title"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "accounts-edit",
+    "overflow": 0,
+    "title": "Хостинг-акаунти · Портал керування",
+    "width": 1920
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "fields": [
+          "search"
+        ],
+        "method": "get"
+      },
+      {
+        "action": "/portal/ftp/1",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/2",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/3",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/4",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/5",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/6",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/7",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/8",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/9",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/10",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/11",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/12",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/13",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/14",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/15",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/16",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/17",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/18",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/19",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/20",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "ftp-index",
+    "overflow": 0,
+    "title": "FTP · Портал керування",
+    "width": 390
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp",
+        "fields": [
+          "_token",
+          "company_id",
+          "host",
+          "login",
+          "note",
+          "password",
+          "path",
+          "port",
+          "requires_ip_access"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "ftp-add",
+    "overflow": 0,
+    "title": "FTP · Портал керування",
+    "width": 390
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/ftp/24",
+        "fields": [
+          "_method",
+          "_token",
+          "company_id",
+          "host",
+          "login",
+          "note",
+          "password",
+          "path",
+          "port",
+          "requires_ip_access",
+          "site_ids[]",
+          "site_ids[]",
+          "site_ids[]",
+          "site_ids[]",
+          "site_ids[]"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "ftp-edit",
+    "overflow": 124,
+    "title": "FTP · Портал керування",
+    "width": 390
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "fields": [
+          "search"
+        ],
+        "method": "get"
+      },
+      {
+        "action": "/portal/hosting/1",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/2",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/3",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/4",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/5",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/6",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/7",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/8",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/9",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/10",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/11",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/12",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/13",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/14",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/15",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/16",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/17",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/18",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/19",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/20",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "hosting-index",
+    "overflow": 0,
+    "title": "Хостинг · Портал керування",
+    "width": 390
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting",
+        "fields": [
+          "_token",
+          "name",
+          "note",
+          "panel_url",
+          "provider"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "hosting-add",
+    "overflow": 0,
+    "title": "Хостинг · Портал керування",
+    "width": 390
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting/24",
+        "fields": [
+          "_method",
+          "_token",
+          "name",
+          "note",
+          "panel_url",
+          "provider"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "hosting-edit",
+    "overflow": 0,
+    "title": "Хостинг · Портал керування",
+    "width": 390
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "fields": [
+          "search"
+        ],
+        "method": "get"
+      },
+      {
+        "action": "/portal/hosting-accounts/1",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/2",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/3",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/4",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/5",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/6",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/7",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/8",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/9",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/10",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/11",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/12",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/13",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/14",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/15",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/16",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/17",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/18",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/19",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/20",
+        "fields": [
+          "_method",
+          "_token"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "accounts-index",
+    "overflow": 0,
+    "title": "Хостинг-акаунти · Портал керування",
+    "width": 390
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts",
+        "fields": [
+          "_token",
+          "company_id",
+          "hosting_id",
+          "login",
+          "note",
+          "password",
+          "ssh_host",
+          "ssh_login",
+          "ssh_password",
+          "ssh_port",
+          "title"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "accounts-add",
+    "overflow": 0,
+    "title": "Хостинг-акаунти · Портал керування",
+    "width": 390
+  },
+  {
+    "forms": [
+      {
+        "action": "/logout",
+        "fields": [
+          "_token"
+        ],
+        "method": "post"
+      },
+      {
+        "action": "/portal/hosting-accounts/24",
+        "fields": [
+          "_method",
+          "_token",
+          "company_id",
+          "hosting_id",
+          "login",
+          "note",
+          "password",
+          "site_ids[]",
+          "site_ids[]",
+          "site_ids[]",
+          "site_ids[]",
+          "site_ids[]",
+          "ssh_host",
+          "ssh_login",
+          "ssh_password",
+          "ssh_port",
+          "title"
+        ],
+        "method": "post"
+      }
+    ],
+    "name": "accounts-edit",
+    "overflow": 124,
+    "title": "Хостинг-акаунти · Портал керування",
+    "width": 390
+  }
+]

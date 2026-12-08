@@ -45,7 +45,7 @@
                 </div>
                 <div class="col-md-6">
                     <label class="form-label">{{ __('portal.email_verification') }}</label>
-                    <input class="form-control" value="{{ auth()->user()->email_verified_at?->format('d.m.Y H:i') ?? __('portal.not_verified') }}" readonly>
+                    <input class="form-control" value="{{ \App\Modules\Shared\Support\PortalTime::display(auth()->user()->email_verified_at, 'd.m.Y H:i', __('portal.not_verified')) }}" readonly>
                 </div>
                 <div class="col-md-6">
                     <label class="form-label">{{ __('portal.new_password') }}</label>
@@ -111,13 +111,13 @@
                     <div class="col-md-4">
                         <div class="portal-empty h-100 p-2">
                             <div class="small portal-soft">{{ __('portal.telegram_link_requested_at') }}</div>
-                            <div class="fw-semibold">{{ auth()->user()->telegram_link_requested_at?->format('d.m.Y H:i') ?? __('portal.empty') }}</div>
+                            <div class="fw-semibold">{{ \App\Modules\Shared\Support\PortalTime::display(auth()->user()->telegram_link_requested_at, 'd.m.Y H:i', __('portal.empty')) }}</div>
                         </div>
                     </div>
                     <div class="col-md-4">
                         <div class="portal-empty h-100 p-2">
                             <div class="small portal-soft">{{ __('portal.telegram_verified_at') }}</div>
-                            <div class="fw-semibold">{{ auth()->user()->telegram_verified_at?->format('d.m.Y H:i') ?? __('portal.empty') }}</div>
+                            <div class="fw-semibold">{{ \App\Modules\Shared\Support\PortalTime::display(auth()->user()->telegram_verified_at, 'd.m.Y H:i', __('portal.empty')) }}</div>
                         </div>
                     </div>
                 </div>
@@ -133,12 +133,33 @@
     </div>
 
     <div class="col-xl-5">
+        @if($myCompanies !== null)
+        <div class="portal-card p-4 mb-3">
+            <h3 class="h5 mb-3">Мої компанії <span class="badge text-bg-secondary">{{ $myCompanies->count() }}</span></h3>
+            <ul class="list-unstyled mb-0">
+                @forelse($myCompanies as $company)
+                    <li class="mb-2">
+                        <div class="fw-semibold">{{ $company->name }}</div>
+                        <div class="d-flex flex-wrap gap-1 mt-1">
+                            @foreach($company->supportUsers->pluck('pivot.support_topic_id')->unique() as $topicId)
+                                <span class="badge text-bg-light border">
+                                    {{ $assignmentTopics->get($topicId)?->displayLabel() ?? 'Напрям недоступний' }}@if(! $assignmentTopics->get($topicId)?->is_active) (неактивний)@endif
+                                </span>
+                            @endforeach
+                        </div>
+                    </li>
+                @empty
+                    <li class="portal-soft">Немає закріплених компаній.</li>
+                @endforelse
+            </ul>
+        </div>
+        @endif
         <div class="portal-card p-4">
             <h3 class="h5 mb-3">{{ __('portal.security') }}</h3>
             <div class="vstack gap-3">
                 <div>
                     <div class="portal-soft small">{{ __('portal.last_login') }}</div>
-                    <div class="fw-semibold">{{ auth()->user()->last_login_at?->format('d.m.Y H:i') ?? __('portal.empty') }}</div>
+                    <div class="fw-semibold">{{ \App\Modules\Shared\Support\PortalTime::display(auth()->user()->last_login_at, 'd.m.Y H:i', __('portal.empty')) }}</div>
                 </div>
                 <div>
                     <div class="portal-soft small">{{ __('portal.account_status') }}</div>

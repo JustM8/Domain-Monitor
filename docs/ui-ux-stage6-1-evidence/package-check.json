@@ -1,0 +1,28 @@
+{
+  "application_files": 3,
+  "total_files": 4,
+  "scope": "Full-width CSS-only delta over installed Stage 6.1",
+  "all_package_hashes_match_current_source": true,
+  "other_stage6_1_sources_and_assets_unchanged": true,
+  "sass_change_only_in_desktop_width_block": true,
+  "manifest_changes_only_css_entry": true,
+  "artisan_commands_required": false,
+  "migration_required": false,
+  "production_changed": false,
+  "computed_widths": "desktop-full-width.json",
+  "screenshot": "after-index-full-width-1920.jpg",
+  "inventory": [
+    {
+      "path": "resources/sass/portal/_support.scss",
+      "sha256": "d62cff0b6f3360b9075886e6001581073dd9399856d3df62cd458f386a95b94c"
+    },
+    {
+      "path": "public/build/assets/app-DN7ddrKh.css",
+      "sha256": "be0982084434d74be3e78688e94193e399ffe510c976e0531b85c32323508647"
+    },
+    {
+      "path": "public/build/manifest.json",
+      "sha256": "17936bcaf18189c9952c6f62a375dec65f8f9ae8fa56d6630181e3eba75a0e17"
+    }
+  ]
+}

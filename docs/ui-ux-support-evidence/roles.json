@@ -1,0 +1,74 @@
+[
+  {
+    "role": "manager",
+    "page": "ticket",
+    "attribution": true,
+    "error": 1,
+    "messages": 3,
+    "pm": 0,
+    "reply": 1,
+    "statusForms": 0
+  },
+  {
+    "role": "manager",
+    "page": "companies-mine",
+    "employeeSelector": false,
+    "people": "Консультація",
+    "rows": 14,
+    "scope": "<redacted>"
+  },
+  {
+    "role": "manager",
+    "page": "settings",
+    "enabled": 0,
+    "save": 0
+  },
+  {
+    "role": "pm",
+    "page": "ticket",
+    "attribution": true,
+    "error": 1,
+    "messages": 3,
+    "pm": 0,
+    "reply": 0,
+    "statusForms": 0
+  },
+  {
+    "role": "pm",
+    "page": "companies-mine",
+    "employeeSelector": true,
+    "people": "Консультація — Андрій Бондаренко",
+    "rows": 14,
+    "scope": "<redacted>"
+  },
+  {
+    "role": "pm",
+    "page": "settings",
+    "enabled": 0,
+    "save": 0
+  },
+  {
+    "role": "admin",
+    "page": "ticket",
+    "attribution": true,
+    "error": 1,
+    "messages": 3,
+    "pm": 1,
+    "reply": 1,
+    "statusForms": 2
+  },
+  {
+    "role": "admin",
+    "page": "companies-mine",
+    "employeeSelector": true,
+    "people": "Налаштування — Олена Коваль",
+    "rows": 20,
+    "scope": "<redacted>"
+  },
+  {
+    "role": "admin",
+    "page": "settings",
+    "enabled": 32,
+    "save": 1
+  }
+]

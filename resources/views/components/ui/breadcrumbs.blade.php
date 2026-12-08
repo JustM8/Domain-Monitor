@@ -1,0 +1,2 @@
+@props(['items' => []])
+<nav {{ $attributes }} aria-label="{{ __('portal.shell.breadcrumbs') }}"><ol class="adm-breadcrumbs">@foreach($items as $item)<li>@if(! $loop->first)<span aria-hidden="true">/</span> @endif @if(isset($item['url']) && ! $loop->last)<a href="{{ $item['url'] }}">{{ $item['label'] }}</a>@else<span @if($loop->last) aria-current="page" @endif>{{ $item['label'] }}</span>@endif</li>@endforeach{{ $slot }}</ol></nav>

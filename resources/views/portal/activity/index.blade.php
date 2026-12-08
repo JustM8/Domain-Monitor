@@ -35,7 +35,7 @@
             <tbody>
             @forelse($logs as $log)
                 <tr>
-                    <td class="text-nowrap">{{ $log->created_at?->format('d.m.Y H:i:s') }}</td>
+                    <td class="text-nowrap">{{ \App\Modules\Shared\Support\PortalTime::display($log->created_at, 'd.m.Y H:i:s', '') }}</td>
                     <td>
                         <div class="fw-semibold">{{ $log->user?->displayName() ?? __('portal.system') }}</div>
                         <div class="small portal-soft">{{ $log->user?->email ?? __('portal.empty') }}</div>

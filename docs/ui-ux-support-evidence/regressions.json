@@ -1,0 +1,130 @@
+[
+  {
+    "path": "/portal/monitoring",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "light",
+    "title": "Моніторинг · Портал керування",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "light",
+    "title": "Моніторинг · Портал керування",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "light",
+    "title": "Моніторинг · Портал керування",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "light",
+    "title": "Моніторинг · Портал керування",
+    "width": 320
+  },
+  {
+    "path": "/portal/sites",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "light",
+    "title": "Сайти · Портал керування",
+    "width": 1920
+  },
+  {
+    "path": "/portal/sites",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "light",
+    "title": "Сайти · Портал керування",
+    "width": 320
+  },
+  {
+    "path": "/portal/users/7",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "light",
+    "title": "Перегляд користувача · Портал керування",
+    "width": 1920
+  },
+  {
+    "path": "/portal/users/7",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "light",
+    "title": "Перегляд користувача · Портал керування",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "dark",
+    "title": "Моніторинг · Портал керування",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "dark",
+    "title": "Моніторинг · Портал керування",
+    "width": 320
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "dark",
+    "title": "Моніторинг · Портал керування",
+    "width": 1920
+  },
+  {
+    "path": "/portal/monitoring/settings",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "dark",
+    "title": "Моніторинг · Портал керування",
+    "width": 320
+  },
+  {
+    "path": "/portal/sites",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "dark",
+    "title": "Сайти · Портал керування",
+    "width": 1920
+  },
+  {
+    "path": "/portal/sites",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "dark",
+    "title": "Сайти · Портал керування",
+    "width": 320
+  },
+  {
+    "path": "/portal/users/7",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "dark",
+    "title": "Перегляд користувача · Портал керування",
+    "width": 1920
+  },
+  {
+    "path": "/portal/users/7",
+    "overflow": 0,
+    "supportRoots": 0,
+    "theme": "dark",
+    "title": "Перегляд користувача · Портал керування",
+    "width": 320
+  }
+]

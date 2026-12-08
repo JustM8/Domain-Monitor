@@ -1,0 +1,4 @@
+@php($record = $hosting ?? null)
+@php($readOnly = !auth()->user()->canPortal('hosting.write'))
+<fieldset class="access-form-section"><legend>Хостинг і панель керування</legend><p class="adm-field-help">Дані провайдера. Логіни та паролі зберігаються в окремих акаунтах хостингу.</p><div class="row g-3">
+<div class="col-12"><x-ui.input name="name" :label="__('portal.name')" :value="$record?->name" :readonly="$readOnly" required /></div><div class="col-12"><x-ui.input name="provider" :label="__('portal.provider')" :value="$record?->provider" :readonly="$readOnly"  /></div><div class="col-12"><x-ui.input name="panel_url" :label="__('portal.panel_url')" :value="$record?->panel_url" :readonly="$readOnly"  help="Повна адреса панелі з https:// або http://." /></div></div></fieldset><fieldset class="access-form-section"><legend>Примітки</legend><x-ui.textarea name="note" :label="__('portal.note')" :value="$record?->note" :readonly="$readOnly" rows="4" /></fieldset>

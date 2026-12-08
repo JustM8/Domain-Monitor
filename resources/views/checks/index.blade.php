@@ -53,7 +53,7 @@
                             <span class="badge bg-secondary">{{ $check->domain->method }}</span>
                         </td>
                         <td>{{ $check->domain->check_interval }}s</td>
-                        <td>{{ $check->checked_at }}</td>
+                        <td>{{ \App\Modules\Shared\Support\PortalTime::display($check->checked_at, 'd.m.Y H:i:s') }}</td>
                         <td>
                             @if($check->error)
                                 <span class="text-danger small"

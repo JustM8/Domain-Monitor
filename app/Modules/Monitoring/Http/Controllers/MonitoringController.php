@@ -7,6 +7,7 @@ use App\Models\User;
 use App\Modules\Monitoring\Models\Monitor;
 use App\Modules\Monitoring\Services\MonitorHeartbeat;
 use App\Modules\Monitoring\Services\MonitorHistory;
+use App\Modules\Monitoring\Services\MonitoringEligibility;
 use App\Modules\Monitoring\Services\MonitoringSettings;
 use App\Modules\Monitoring\Services\MonitoringTime;
 use App\Modules\Monitoring\Services\MonitorManager;
@@ -24,39 +25,53 @@ class MonitoringController extends Controller
 
     public function index(Request $r)
     {
-        $r->validate(['search' => 'nullable|string|max:255', 'type' => 'nullable|in:http,tcp,heartbeat']);
-        $q = Monitor::with('site')->whereHas('site');
+        $r->validate(['search' => 'nullable|string|max:255', 'type' => 'nullable|in:'.implode(',', MonitoringEligibility::TYPES)]);
+        $siteIds = MonitoringEligibility::sites();
+        $q = Site::whereIn('sites.id', $siteIds)->with(['monitors' => fn ($monitors) => $monitors
+            ->whereIn('type', MonitoringEligibility::TYPES)->orderByRaw('slot IS NULL')->orderBy('id')]);
         if ($r->filled('search')) {
-            $q->where('name', 'like', '%'.$r->input('search').'%');
+            $search = '%'.$r->input('search').'%';
+            $q->where(fn ($query) => $query->where('name', 'like', $search)->orWhere('url', 'like', $search)
+                ->orWhereHas('monitors', fn ($monitors) => $monitors->whereIn('type', MonitoringEligibility::TYPES)->where('name', 'like', $search)));
         }
         if ($r->filled('type')) {
-            $q->where('type', $r->input('type'));
+            $q->whereHas('monitors', fn ($monitors) => $monitors->where('type', $r->input('type')));
         }
-        $states = DB::table('monitoring_states')->get()->keyBy('monitor_id');
+        $activeIds = MonitoringEligibility::monitors(DB::table('monitoring_monitors'))->select('id');
+        $states = DB::table('monitoring_states')->whereIn('monitor_id', $activeIds)->get()->keyBy('monitor_id');
+        $heartbeatIds = MonitoringEligibility::monitors(DB::table('monitoring_monitors'))->where('type', 'heartbeat')->pluck('id')->flip();
         $totals = ['total' => 0, 'up' => 0, 'down' => 0, 'unknown' => 0, 'planned' => 0, 'heartbeat_misses' => 0];
-        foreach (Monitor::whereHas('site')->get() as $m) {
-            $state = $states[$m->id];
-            $status = $m->enabled ? MonitorHistory::availability($state) : 'unknown';
+        foreach ($states as $state) {
+            $status = MonitorHistory::availability($state);
             $totals['total']++;
             $totals[$status]++;
-            if ($m->type === 'heartbeat' && $status === 'down') {
+            if ($heartbeatIds->has($state->monitor_id) && $status === 'down') {
                 $totals['heartbeat_misses']++;
             }
         }
 
-        return view('portal.monitoring.index', ['monitors' => $q->orderBy('site_id')->orderBy('id')->paginate(30)->withQueryString(), 'states' => $states, 'totals' => $totals,
-            'incidents' => DB::table('monitoring_incidents')->whereNull('closed_at')->count(), 'sslWarnings' => DB::table('monitoring_certificates')->where('not_after', '<=', MonitoringTime::store(MonitoringTime::now()->addDays(app(MonitoringSettings::class)->get()->ssl_warning_days)))->count(),
-            'lastRun' => DB::table('monitoring_runs')->latest('id')->first(), 'sites' => Site::orderBy('name')->get(), 'users' => $this->users()]);
+        return view('portal.monitoring.index', ['siteRows' => $q->orderBy('name')->orderBy('id')->paginate(30)->withQueryString(), 'states' => $states, 'totals' => $totals,
+            'incidents' => DB::table('monitoring_incidents')->whereIn('monitor_id', $activeIds)->whereNull('closed_at')->count(),
+            'sslWarnings' => DB::table('monitoring_certificates')->whereIn('monitor_id', $activeIds)->where('not_after', '<=', MonitoringTime::store(MonitoringTime::now()->addDays(app(MonitoringSettings::class)->get()->ssl_warning_days)))->count(),
+            'lastRun' => DB::table('monitoring_runs')->latest('id')->first(), 'sites' => Site::whereIn('sites.id', $siteIds)->orderBy('name')->get(), 'users' => $this->users()]);
     }
 
     public function show(Monitor $monitor, MonitorHistory $history)
     {
         abort_unless($monitor->site, 404);
 
-        return view('portal.monitoring.show', ['monitor' => $monitor, 'state' => DB::table('monitoring_states')->where('monitor_id', $monitor->id)->first(),
+        return view('portal.monitoring.show', $this->detailData($monitor, $history));
+    }
+
+    private function detailData(Monitor $monitor, MonitorHistory $history): array
+    {
+        $eligible = MonitoringEligibility::siteAllows($monitor->site_id);
+
+        return ['monitor' => $monitor, 'monitorActive' => $eligible && $monitor->enabled && in_array($monitor->type, MonitoringEligibility::TYPES, true),
+            'manualAvailable' => $eligible && $monitor->type === 'http', 'state' => DB::table('monitoring_states')->where('monitor_id', $monitor->id)->first(),
             'incidents' => DB::table('monitoring_incidents')->where('monitor_id', $monitor->id)->latest('id')->limit(10)->get(), 'diagnostics' => DB::table('monitoring_diagnostics')->where('monitor_id', $monitor->id)->latest('id')->limit(20)->get(),
             'rollups' => $history->report($monitor->id), 'certificate' => DB::table('monitoring_certificates')->where('monitor_id', $monitor->id)->latest('verified_at')->first(), 'users' => $this->users(),
-            'selectedRecipients' => DB::table('monitoring_monitor_recipients')->where('monitor_id', $monitor->id)->pluck('user_id')->all(), 'zone' => MonitoringTime::zone($monitor->site_id)]);
+            'selectedRecipients' => DB::table('monitoring_monitor_recipients')->where('monitor_id', $monitor->id)->pluck('user_id')->all(), 'zone' => MonitoringTime::zone($monitor->site_id)];
     }
 
     private function input(Request $r, ?Monitor $m = null): array
@@ -68,14 +83,17 @@ class MonitoringController extends Controller
             'recipient_mode' => $r->input('recipient_mode', 'inherit'), 'recipient_ids' => $r->input('recipient_ids', []),
             'config' => match ($type) {
                 'http' => ['url' => $r->input('url'), 'status_codes' => $r->filled('status_codes') ? array_map('intval', explode(',', $r->input('status_codes'))) : null, 'content' => $r->input('content'), 'respect_site_control' => $r->boolean('respect_site_control')],
-                'tcp' => ['hostname' => $r->input('hostname'), 'port' => $r->input('port')],
                 'heartbeat' => ['expected_interval_seconds' => $r->input('expected_interval_seconds'), 'grace_seconds' => $r->input('grace_seconds')], default => [],
             }];
     }
 
     public function store(Request $r, MonitorManager $manager)
     {
-        $r->validate(['site_id' => 'required|exists:sites,id']);
+        $r->validate(['site_id' => ['required', 'integer', function ($attribute, $value, $fail) {
+            if (! MonitoringEligibility::siteAllows((int) $value)) {
+                $fail(MonitorRunner::reason('site_ineligible'));
+            }
+        }]]);
         $site = Site::findOrFail($r->input('site_id'));
         $monitor = $manager->create($site->id, $this->input($r));
 
@@ -84,7 +102,7 @@ class MonitoringController extends Controller
 
     public function update(Request $r, Monitor $monitor, MonitorManager $manager)
     {
-        abort_unless($monitor->site, 404);
+        abort_unless($monitor->site && in_array($monitor->type, MonitoringEligibility::TYPES, true), 404);
         $data = $this->input($r, $monitor);
         $data['slot'] = $monitor->slot;
         $manager->update($monitor->id, $data);
@@ -94,14 +112,15 @@ class MonitoringController extends Controller
 
     public function check(Monitor $monitor, MonitorRunner $runner)
     {
-        abort_unless($monitor->site && $monitor->type !== 'heartbeat', 422);
+        abort_unless($monitor->site && $monitor->type === 'http', 422);
         try {
             $r = $runner->manual($monitor->id);
         } catch (\RuntimeException) {
             return back()->with('warning', 'Ліміт ручних перевірок досягнуто.');
         }
 
-        return back()->with($r['up'] ? 'success' : 'warning', 'Manual: '.($r['error_kind'] ?? 'UP').($r['persisted'] ? '' : ' (quota: detail не збережено)'));
+        return back()->with($r['up'] ? 'success' : 'warning', 'Manual: '.($r['error_kind'] ?? 'UP')
+            .(! $r['persisted'] && $r['error_kind'] !== 'site_ineligible' ? ' (quota: detail не збережено)' : ''));
     }
 
     public function settings()
@@ -111,13 +130,7 @@ class MonitoringController extends Controller
 
     public function saveSettings(Request $r, MonitoringSettings $settings)
     {
-        $data = $r->all();
-        $data['tcp_allowed_ports'] = array_map('intval', explode(',', (string) $r->input('tcp_allowed_ports', '80,443')));
-        // The broad PM write permission does not confer permission to open scanning ports.
-        if (! $r->user()->isAdmin()) {
-            abort_unless($data['tcp_allowed_ports'] === $settings->ports(), 403);
-        }
-        $settings->update($data);
+        $settings->update($r->all());
 
         return back()->with('success', 'Monitoring Settings збережено.');
     }
@@ -137,7 +150,7 @@ class MonitoringController extends Controller
 
     public function preference(Request $r, Monitor $monitor)
     {
-        $r->validate(['display_timezone' => 'nullable|timezone']);
+        $r->validate(['display_timezone' => 'nullable|in:Europe/Kyiv']);
         if ($r->filled('display_timezone')) {
             DB::table('monitoring_site_preferences')->updateOrInsert(['site_id' => $monitor->site_id], ['display_timezone' => $r->input('display_timezone')]);
         } else {
@@ -147,8 +160,31 @@ class MonitoringController extends Controller
         return back();
     }
 
-    public function site(Site $site)
+    public function site(Site $site, MonitorHistory $history)
     {
-        return redirect()->route('portal.monitoring.show', $site->primaryMonitor()->firstOrFail()->id);
+        $site->load(['monitors' => fn ($monitors) => $monitors->orderByRaw('slot IS NULL')->orderBy('id')]);
+        $retired = $site->monitors->whereNotIn('type', MonitoringEligibility::TYPES);
+        $site->setRelation('monitors', $site->monitors->whereIn('type', MonitoringEligibility::TYPES));
+        $siteEligible = MonitoringEligibility::siteAllows($site->id);
+        $primary = $site->monitors->firstWhere('slot', 'primary_http');
+        $ids = $site->monitors->pluck('id');
+        $states = DB::table('monitoring_states')->whereIn('monitor_id', $ids)->get()->keyBy('monitor_id');
+        $certificates = DB::table('monitoring_certificates')->whereIn('monitor_id', $ids)->get();
+        $currentCertificates = collect();
+        foreach ($site->monitors->where('type', 'http') as $m) {
+            $url = $m->config['url'] ?? $site->url;
+            if (strtolower(parse_url($url, PHP_URL_SCHEME) ?? '') === 'https') {
+                $target = strtolower(parse_url($url, PHP_URL_HOST)).':'.(parse_url($url, PHP_URL_PORT) ?? 443);
+                $currentCertificates[$m->id] = $certificates->where('monitor_id', $m->id)->firstWhere('target_key', hash('sha256', $target));
+            }
+        }
+        $data = $primary ? $this->detailData($primary, $history) : [];
+
+        return view('portal.monitoring.site', array_merge($data, [
+            'site' => $site, 'siteEligible' => $siteEligible, 'retired' => $retired, 'primary' => $primary, 'siteStates' => $states, 'currentCertificates' => $currentCertificates,
+            'activeIncidents' => $siteEligible ? DB::table('monitoring_incidents')->whereIn('monitor_id', $site->monitors->where('enabled', true)->pluck('id'))->whereNull('closed_at')->count() : 0,
+            'globalSettings' => app(MonitoringSettings::class)->get(),
+            'users' => $data['users'] ?? $this->users(),
+        ]));
     }
 }

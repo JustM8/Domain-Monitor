@@ -1,0 +1,10 @@
+{
+  "package_files": 24,
+  "sha256_all_match": true,
+  "support_measurements": 120,
+  "regression_measurements": 16,
+  "page_overflow_failures": 0,
+  "clipped_open_actions": 0,
+  "before_after_images": 24,
+  "protected_backend_files": 202
+}
