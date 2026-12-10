@@ -82,12 +82,14 @@ class PortalPermissionsTest extends TestCase
     public function test_iframe_and_business_statuses_are_independent(): void
     {
         $this->seed(\Database\Seeders\StatusSeeder::class);
-        $this->assertSame(6, \App\Modules\Shared\Models\Status::count());
+        $statuses = \App\Modules\Shared\Models\Status::query()->orderBy('sort_order')->pluck('id', 'code');
+        $this->assertSame(['can_delete', 'prod', 'in_progress', 'blocked', 'backup'], $statuses->keys()->all());
         $this->actingAs($this->portalUser('developer'))->post('/portal/sites', [
             'name' => '3D embed', 'url' => 'https://example.com', 'site_type' => '3d', 'environment' => 'prod',
+            'status_id' => $statuses['in_progress'],
             'display_mode' => 'iframe', 'embed_origins_text' => 'https://client.example',
         ])->assertSessionHasNoErrors()->assertRedirect();
-        $this->assertDatabaseHas('sites', ['name' => '3D embed', 'display_mode' => 'iframe', 'environment' => 'prod', 'is_active' => true]);
+        $this->assertDatabaseHas('sites', ['name' => '3D embed', 'display_mode' => 'iframe', 'environment' => 'prod', 'status_id' => $statuses['in_progress'], 'is_active' => true]);
         $this->post('/portal/sites', ['name' => 'Invalid', 'url' => 'https://example.com', 'site_type' => 'site', 'environment' => 'dev', 'display_mode' => 'iframe'])->assertSessionHasErrors('display_mode');
         $this->post('/portal/sites', ['name' => 'No control', 'url' => 'https://example.com', 'site_type' => 'site', 'environment' => 'dev', 'remote_control_enabled' => 1])->assertSessionHasErrors('remote_control_enabled');
     }

@@ -6,7 +6,6 @@ use App\Modules\Ftp\Models\FtpAccount;
 use App\Modules\Hosting\Models\Hosting;
 use App\Modules\Hosting\Models\HostingAccount;
 use App\Modules\Shared\Models\Company;
-use App\Modules\Shared\Models\Status;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Crypt;
 use Tests\Concerns\CreatesPortalRecords;
@@ -21,7 +20,9 @@ class PortalDetailsTest extends TestCase
         $this->withoutExceptionHandling();
         $this->seed(\Database\Seeders\StatusSeeder::class);
         $company = Company::create(['name' => 'Company']);
-        $site = $this->site(['company_id' => $company->id, 'status_id' => Status::first()->id, 'admin_password' => Crypt::encryptString('test-password')]);
+        $site = $this->productionSite(['company_id' => $company->id, 'admin_password' => Crypt::encryptString('test-password')]);
+        $overview = route('portal.monitoring.site', $site, false);
+        $details = route('portal.monitoring.show', $site->primaryMonitor, false);
         $hosting = Hosting::create(['name' => 'Hosting', 'provider' => 'Test']);
         $account = HostingAccount::create(['hosting_id' => $hosting->id, 'company_id' => $company->id, 'title' => 'Account', 'password' => Crypt::encryptString('account-password')]);
         $ftp = FtpAccount::create(['company_id' => $company->id, 'host' => 'ftp.example.com', 'password' => Crypt::encryptString('ftp-password')]);
@@ -29,12 +30,18 @@ class PortalDetailsTest extends TestCase
         $site->hostingAccounts()->attach($account);
         foreach (['admin', 'pm', 'developer'] as $role) {
             $this->actingAs($this->portalUser($role));
-            foreach (['/portal/sites/'.$site->id, '/portal/companies/'.$company->id.'/edit', '/portal/ftp/'.$ftp->id.'/edit', '/portal/hosting/'.$hosting->id.'/edit', '/portal/hosting-accounts/'.$account->id.'/edit', '/portal/statuses/'.Status::first()->id.'/edit'] as $path) {
+            foreach (['/portal/sites/'.$site->id, '/portal/companies/'.$company->id.'/edit', '/portal/ftp/'.$ftp->id.'/edit', '/portal/hosting/'.$hosting->id.'/edit', '/portal/hosting-accounts/'.$account->id.'/edit', '/portal/statuses/'.$site->status_id.'/edit'] as $path) {
                 $this->get($path)->assertOk();
             }
             if ($role !== 'developer') {
-                $this->get('/portal/monitoring/sites/'.$site->id)->assertRedirect('/portal/monitoring/monitors/'.$site->primaryMonitor->id);
-                $this->get('/portal/monitoring/monitors/'.$site->primaryMonitor->id)->assertOk();
+                $this->get($overview)->assertOk()->assertViewIs('portal.monitoring.site')
+                    ->assertSee($site->name)->assertSee('id="site-checks"', false)
+                    ->assertSee(route('portal.monitoring.show', $site->primaryMonitor));
+                $this->get($details)->assertOk()->assertViewIs('portal.monitoring.show');
+            } else {
+                $this->withExceptionHandling();
+                $this->get($overview)->assertForbidden();
+                $this->get($details)->assertForbidden();
             }
         }
     }

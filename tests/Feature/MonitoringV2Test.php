@@ -445,13 +445,33 @@ class MonitoringV2Test extends TestCase
         }
     }
 
-    public function test_public_monitoring_info_and_manual_report_keep_internal_data_private(): void
+    public function test_public_monitoring_info_is_bilingual_and_only_displays_a_valid_contact_email(): void
     {
-        config(['monitoring.info_contact' => 'https://support.example/monitoring?secret=hidden']);
-        $this->get('/monitoring-info')->assertOk()->assertSee('SmartoMonitor')->assertDontSee('secret=hidden');
-        config(['monitoring.info_contact' => 'noc@example.test']);
-        $this->get('/monitoring-info')->assertOk()->assertSee('mailto:noc@example.test');
+        config(['monitoring.info_contact' => null]);
+        $this->get('/monitoring-info')->assertOk()
+            ->assertSee('lang="uk"', false)->assertSee('name="robots" content="noindex"', false)
+            ->assertSee('Smarto Monitoring')->assertSee('Smarto Agency')->assertSee('послуг технічної підтримки')
+            ->assertSee('HTTP/HTTPS')->assertSee(HttpProbe::USER_AGENT)
+            ->assertSee('href="/monitoring-info?lang=en"', false)->assertDontSee('id="contact-title"', false)
+            ->assertDontSee('/portal/', false);
+        $this->assertGuest();
 
+        config(['monitoring.info_contact' => 'https://support.example/monitoring']);
+        $this->get('/monitoring-info?lang=invalid')->assertOk()
+            ->assertSee('lang="uk"', false)->assertDontSee('id="contact-title"', false)->assertDontSee('support.example');
+
+        config(['monitoring.info_contact' => 'noc+monitoring@example.test']);
+        $this->get('/monitoring-info?lang=en')->assertOk()
+            ->assertSee('lang="en"', false)->assertSee('name="robots" content="noindex"', false)
+            ->assertSee('technical support services')->assertSee('Technical enquiries')
+            ->assertSee('href="/monitoring-info"', false)
+            ->assertSee('mailto:noc%2Bmonitoring@example.test')->assertSee('noc+monitoring@example.test');
+        $this->get('/monitoring-info?lang=uk')->assertOk()
+            ->assertSee('Технічні звернення')->assertSee('mailto:noc%2Bmonitoring@example.test');
+    }
+
+    public function test_manual_report_is_available_from_monitoring_and_site_cards(): void
+    {
         $m = $this->monitor();
         $path = '/portal/monitoring/monitors/'.$m->id;
         $this->actingAs($this->portalUser('admin'))->from($path)->post($path.'/check')

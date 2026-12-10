@@ -1,9 +1,11 @@
 <?php
 
 return [
-    'info_title' => 'SmartoMonitor',
-    'info_description' => 'SmartoMonitor periodically checks the availability and content of websites maintained by the Smarto team. The requests help detect outages and confirm recovery.',
-    'info_contact' => 'Contact for monitoring requests',
+    'info_description' => 'Smarto Agency automatically checks the availability of client websites as part of its technical support services.',
+    'info_language' => 'Page language',
+    'info_check_type' => 'Check type',
+    'info_contact' => 'Technical enquiries',
+    'info_contact_description' => 'Contact us about monitoring requests or blocks imposed by networks or security systems.',
     'manual_quota' => 'The daily quota for manual checks has been reached.',
     'manual_error' => 'An internal monitoring error prevented a result.',
     'manual_deferred' => 'The check was deferred until :time (Kyiv time). Reason — :reason.',

@@ -1,5 +1,5 @@
 Monitoring V2 — викладка патча стабільності HTTP
-Пакет від 2026-12-10
+Пакет від 2026-12-10 · патч стабільності та фінальна сторінка Smarto Monitoring
 
 Передумови
 
@@ -21,8 +21,9 @@ proc_open і робочий DNS worker. Якщо PHP CLI для DNS worker уж�
    наявними каталогами, перезаписуючи лише файли з переліку внизу.
    DEPLOY.txt залиште локально. Зберігайте .env, залежності та інші файли
    production-проєкту на місці.
-4. Укажіть затверджений публічний контакт у чинному production .env.
-   Інші нові змінні нижче можна залишити незаданими, щоб діяли defaults.
+4. Якщо публічну пошту для технічних звернень затверджено, укажіть її
+   в чинному production .env. За відсутності затвердженої адреси залиште
+   MONITORING_INFO_CONTACT порожнім. Решта нових змінних має типові значення.
 5. Якщо на хостингу використовується Composer authoritative classmap,
    перебудуйте autoload після викладки файлів:
      composer dump-autoload --optimize --classmap-authoritative
@@ -53,16 +54,21 @@ MONITORING_HTTP_CONFIRMATION_JITTER_SECONDS=15
 MONITORING_HTTP_MAX_RETRY_AFTER_SECONDS=86400
 MONITORING_HTTP_429_BACKOFF_SECONDS=30
 
-Для MONITORING_INFO_CONTACT використовуйте публічну email-адресу або
-HTTPS-адресу підтримки без облікових даних, параметрів і фрагмента.
-За порожнього значення контакт не відображається. Два параметри GAP_MS
+Для MONITORING_INFO_CONTACT використовуйте затверджену публічну email-адресу.
+За порожнього або некоректного значення контактний блок приховано.
+Два параметри GAP_MS
 задаються в мілісекундах. Таймаут, jitter і паузи задаються в секундах.
 Чинні MONITORING_BATCH_SIZE і MONITORING_MAX_SECONDS лишаються з
 налаштуваннями інсталяції. Їхні типові значення — 100 і 45.
 
 Контроль після викладки
 
-1. Відкрийте /monitoring-info без входу. Перевірте назву, опис і контакт.
+1. Відкрийте /monitoring-info без входу та перемкніться на англійську
+   (/monitoring-info?lang=en) і назад. Звірте назву Smarto Monitoring,
+   згадку Smarto Agency, тип HTTP/HTTPS, User-Agent та meta robots noindex
+   в обох версіях. На вузькому екрані User-Agent має переноситися без
+   горизонтальної прокрутки. Якщо задано затверджену адресу, перевірте
+   посилання mailto. За порожнього значення контактного блоку немає.
 2. На власному контрольованому prod-сайті з активним Primary HTTP виконайте
    ручні перевірки з картки Site та Monitoring. Звірте User-Agent
    SmartoMonitor/2.0 (+https://access.smarto.agency/monitoring-info),
