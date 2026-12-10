@@ -29,12 +29,13 @@ class AppServiceProvider extends ServiceProvider
 
         VerifyEmail::toMailUsing(function ($notifiable, string $url) {
             return (new MailMessage)
+                ->markdown('mail.auth.verify-email')
                 ->subject(__('Verify Email Address'))
                 ->line(__('Please click the button below to verify your email address.'))
                 ->line(__('This email verification link will expire in :count minutes.', [
                     'count' => config('auth.verification.expire', 60),
                 ]))
-                ->action(__('Verify Email Address'), $url)
+                ->action(__('Confirm email'), $url)
                 ->line(__('If you did not create an account, no further action is required.'));
         });
         if (config('app.env') === 'production') {

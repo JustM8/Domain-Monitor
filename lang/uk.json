@@ -1,5 +1,7 @@
 {
     "Verify Email Address": "Підтвердити email",
+    "Confirm email": "Підтвердити пошту",
+    "This email verification link is invalid, has expired, or belongs to another account.": "Посилання для підтвердження пошти недійсне, прострочене або належить іншому обліковому запису.",
     "Please click the button below to verify your email address.": "Натисніть кнопку нижче, щоб підтвердити свою електронну адресу.",
     "This email verification link will expire in :count minutes.": "Посилання для підтвердження email дійсне протягом :count хвилин.",
     "If you did not create an account, no further action is required.": "Якщо ви не створювали обліковий запис, жодних дій не потрібно.",
