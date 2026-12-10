@@ -1,5 +1,9 @@
 # Monitoring V2 implementation
 
+## Стабільність HTTP-перевірок, 2026-12-10
+
+[HTTP-патч](MONITORING-V2-HTTP-STABILITY.md) описує мережевий допуск для cron і ручної діагностики, відкладення, транспортні метрики, параметри та перелік файлів. Порядок викладки наведено в [deployment runbook](MONITORING-V2-DEPLOY.md#http-stability-update-2026-12-10).
+
 Для актуального пакета від 2026-10-06: [MONITORING-V2-TRANSFER.md](MONITORING-V2-TRANSFER.md). Перевірено Git d793da4→dbe2997; runtime 36 файлів, obsolete 7, lang excluded, поточні Kyiv display updates включено. Актуальний повний PHPUnit: 64 tests / 2746 assertions PASS; нижче результати початкового V2 patch збережені як історичні.
 
 Дата: 2026-10-05. Локальний patch; production deployment і hosting cron не виконувалися.

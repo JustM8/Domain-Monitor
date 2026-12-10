@@ -21,6 +21,19 @@
         @endphp<x-ui.badge :tone="$runStatus === 'failed' ? 'danger' : ($runStatus === 'completed' ? 'success' : 'neutral')">{{ __('portal.monitoring.run_status.'.$runStatus) }}</x-ui.badge>@endif
         <x-ui.info-tooltip :text="__('portal.monitoring.help.run')" />
         <span class="adm-monitor-meta">{{ __('portal.monitoring.labels.kyiv') }}</span>
+        @if(! empty($lastRun?->http_metrics))
+            @php
+                $httpMetrics = json_decode($lastRun->http_metrics, true);
+            @endphp
+            <details class="adm-technical-details">
+                <summary>{{ __('monitoring_http.network_detail') }}</summary>
+                <dl class="adm-facts">
+                    @foreach(__('monitoring_http.metrics') as $metric => $label)
+                        <div><dt>{{ $label }}</dt><dd>{{ $httpMetrics[$metric] ?? '—' }}</dd></div>
+                    @endforeach
+                </dl>
+            </details>
+        @endif
         @if($lastRun)<details class="adm-technical-details"><summary>{{ __('portal.monitoring.actions.technical') }}</summary><dl class="adm-facts"><div><dt>{{ __('portal.monitoring.labels.finished') }}</dt><dd>{{ \App\Modules\Monitoring\Services\MonitoringTime::display($lastRun->finished_at) }}</dd></div><div><dt>{{ __('portal.monitoring.labels.checked') }}</dt><dd>{{ $lastRun->checked }}</dd></div></dl>@if($runStatus === 'unknown' || $lastRun->error)<code>{{ $lastRun->status }} {{ $lastRun->error }}</code>@endif</details>@endif
     </div>
     <section class="adm-card">

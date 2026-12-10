@@ -4,7 +4,13 @@
 require __DIR__.'/../vendor/autoload.php';
 $app = require __DIR__.'/../bootstrap/app.php';
 $app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
+set_exception_handler(static function (Throwable $e): void {
+    fwrite(STDERR, $e->getMessage().PHP_EOL);
+    exit(1);
+});
 use App\Modules\Monitoring\Services\MonitoringInstaller;
+use App\Modules\Monitoring\Services\HttpAdmission;
+use App\Modules\Monitoring\Services\HttpProbeDeferred;
 use App\Modules\Monitoring\Services\MonitoringTime;
 use App\Modules\Monitoring\Services\MonitorManager;
 use App\Modules\Monitoring\Services\MonitorRunner;
@@ -17,6 +23,23 @@ config(['app.env' => 'testing', 'app.key' => 'base64:MTIzNDU2Nzg5MDEyMzQ1Njc4OTA
     'driver' => 'mysql', 'host' => '127.0.0.1', 'port' => 33927, 'database' => 'monitoring_v2_isolated_test', 'username' => 'root', 'password' => '', 'charset' => 'utf8mb4', 'collation' => 'utf8mb4_unicode_ci', 'prefix' => '', 'strict' => true,
 ]]);
 DB::purge('v2_isolated');
+if (($argv[1] ?? '') === '--admission-claim') {
+    config(['monitoring.http.endpoint_concurrency' => 1, 'monitoring.http.endpoint_gap_ms' => 0, 'monitoring.http.hostname_gap_ms' => 0]);
+    $gate = app(HttpAdmission::class);
+    $id = (int) $argv[2];
+    try {
+        $token = $gate->acquire($id);
+        $host = 'isolated-'.$id.'.example';
+        $gate->startHop($token, ['host' => $host, 'ip' => '93.184.216.34', 'port' => 443], 'https://'.$host.'/');
+        echo 'admitted:'.$token;
+    } catch (HttpProbeDeferred $e) {
+        if (isset($token)) {
+            $gate->release($id, $token);
+        }
+        echo $e->reason;
+    }
+    exit;
+}
 if (($argv[1] ?? '') === '--claim') {
     echo app(MonitorRunner::class)->claim((int) $argv[2]) ? 'claimed' : 'busy';
     exit;
@@ -95,6 +118,9 @@ $m = DB::table('monitoring_monitors')->first();
 verify($m->custom_interval_seconds === null, 'Legacy interval imported');
 verify(DB::table('monitoring_states')->value('availability') === 'unknown', 'Wrong initial state');
 (require database_path('migrations/2026_12_08_000001_update_sites_monitoring_eligibility.php'))->up();
+$httpMigration = require database_path('migrations/2026_12_10_000001_add_monitoring_http_admission.php');
+$httpMigration->up();
+$httpMigration->up();
 if (($argv[1] ?? '') === '--upgrade-only') {
     verify(DB::selectOne('SELECT @@session.time_zone AS zone')->zone === '+00:00', 'Non-UTC session');
     echo 'MySQL '.DB::selectOne('SELECT VERSION() AS version')->version.': final cutover + mapping verification + partial DDL retry + business/credentials preservation: PASS'.PHP_EOL;
@@ -121,3 +147,32 @@ verify(DB::selectOne('SELECT @@session.time_zone AS zone')->zone === '+00:00', '
 $columns = DB::select("SELECT DATA_TYPE, DATETIME_PRECISION FROM information_schema.COLUMNS WHERE TABLE_SCHEMA='monitoring_v2_isolated_test' AND TABLE_NAME='monitoring_states' AND COLUMN_NAME='last_observed_at'");
 verify($columns[0]->DATA_TYPE === 'datetime' && (int) $columns[0]->DATETIME_PRECISION === 6, 'Wrong timestamp type');
 echo 'MySQL '.DB::selectOne('SELECT VERSION() AS version')->version.': cutover, partial DDL retry, business preservation, UTC DATETIME(6), 1000 successes: PASS'.PHP_EOL;
+
+foreach ([[$m->id, $m->id, 'monitor_busy'], [$m->id, $m->id + 1, 'endpoint_limit']] as [$first, $second, $expected]) {
+    $jobs = [];
+    foreach ([$first, $second] as $id) {
+        $process = proc_open([PHP_BINARY, __FILE__, '--admission-claim', (string) $id], [0 => ['pipe', 'r'], 1 => ['pipe', 'w'], 2 => ['pipe', 'w']], $pipes);
+        verify(is_resource($process), 'HTTP admission child unavailable');
+        $jobs[] = [$id, $process, $pipes];
+    }
+    $results = [];
+    $winners = [];
+    foreach ($jobs as [$id, $process, $pipes]) {
+        fclose($pipes[0]);
+        $result = trim(stream_get_contents($pipes[1]));
+        $error = stream_get_contents($pipes[2]);
+        fclose($pipes[1]);
+        fclose($pipes[2]);
+        verify(proc_close($process) === 0, $error);
+        if (str_starts_with($result, 'admitted:')) {
+            $winners[$id] = substr($result, strlen('admitted:'));
+        } else {
+            $results[] = $result;
+        }
+    }
+    verify($results === [$expected] && count($winners) === 1, 'HTTP admission race failed: '.json_encode($results));
+    foreach ($winners as $id => $token) {
+        app(HttpAdmission::class)->release($id, $token);
+    }
+}
+echo 'MySQL HTTP admission, concurrent monitor and pinned-IP limits: PASS'.PHP_EOL;

@@ -125,9 +125,11 @@ final class MonitorManager
             }
             DB::table('monitoring_deliveries')->whereIn('event_id', DB::table('monitoring_events')->where('monitor_id', $id)->select('id'))->whereIn('status', ['pending', 'claimed', 'retry_wait'])->update(['status' => 'cancelled', 'terminal_at' => MonitoringTime::store($at), 'claim_token' => null]);
             DB::table('monitoring_monitors')->where('id', $id)->increment('revision');
+            // The eligibility migration also calls reset before the HTTP patch is installed.
+            $httpDeferral = property_exists($s, 'http_deferred_until') ? ['http_deferred_until' => null, 'http_defer_reason' => null] : [];
             DB::table('monitoring_states')->where('monitor_id', $id)->update(['availability' => 'unknown', 'phase' => $reason, 'claim_token' => null, 'lease_until' => null, 'next_due_at' => null,
                 'period_id' => null, 'active_incident_id' => null, 'valid_until' => null, 'first_failed_at' => null, 'failures' => 0, 'successes' => 0, 'candidate_evidence' => null,
-                'last_ping_at' => null, 'last_job_run_id' => null, 'last_observed_at' => null, 'deadline_at' => null, 'next_expected_at' => null, 'last_evaluated_at' => null, 'response_ms' => null, 'http_status' => null, 'error_kind' => null, 'error_signature' => null, 'http_context' => null]);
+                'last_ping_at' => null, 'last_job_run_id' => null, 'last_observed_at' => null, 'deadline_at' => null, 'next_expected_at' => null, 'last_evaluated_at' => null, 'response_ms' => null, 'http_status' => null, 'error_kind' => null, 'error_signature' => null, 'http_context' => null] + $httpDeferral);
             if ($resume && $s->period_id && MonitoringEligibility::allows($m)) {
                 $this->resume($id);
             }

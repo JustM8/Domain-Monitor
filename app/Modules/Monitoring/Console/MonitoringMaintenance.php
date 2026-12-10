@@ -4,7 +4,9 @@ namespace App\Modules\Monitoring\Console;
 
 use App\Modules\Monitoring\Services\MonitorEvents;
 use App\Modules\Monitoring\Services\MonitorRetention;
+use App\Modules\Monitoring\Services\HttpAdmission;
 use Illuminate\Console\Command;
+use Illuminate\Support\Facades\Schema;
 
 class MonitoringMaintenance extends Command
 {
@@ -19,6 +21,9 @@ class MonitoringMaintenance extends Command
         }
         if ($this->option('prune')) {
             $retention->prune(100);
+            if (Schema::hasColumn('monitoring_runs', 'http_metrics')) {
+                app(HttpAdmission::class)->prune();
+            }
         }
 
         return self::SUCCESS;

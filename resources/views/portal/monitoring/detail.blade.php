@@ -33,6 +33,7 @@
 @endphp
     <nav class="adm-section-nav" aria-label="{{ __('portal.monitoring.title') }}">@foreach($supported ? ['current','target','statistics','history','ssl','settings'] : ['current','target','statistics','history'] as $section)<a href="#{{ $section }}">{{ __('portal.monitoring.sections.'.$section) }}</a>@endforeach</nav>
     <p class="adm-monitor-meta">{{ __('portal.monitoring.labels.kyiv') }}</p>
+    @include('portal.monitoring.manual-report')
 
     <section id="current" class="adm-card">
         <header class="adm-card-header"><h2>{{ __('portal.monitoring.sections.current') }}</h2><x-monitoring.status :status="$status" :phase="$monitorActive ? $state->phase : null" /></header>
@@ -53,6 +54,9 @@
                 @endif
             </dl>
             @if($httpContext && $monitorActive)<x-monitoring.evidence :data="['http_context' => $httpContext]" />@endif
+            @if($monitorActive && ! empty($state->http_deferred_until) && \App\Modules\Monitoring\Services\MonitoringTime::parse($state->http_deferred_until)->gt($now))
+                <p>{{ __('monitoring_http.manual_deferred', ['reason' => __('monitoring_http.reasons.'.$state->http_defer_reason), 'time' => $displayTime($state->http_deferred_until)]) }}</p>
+            @endif
             @if($manualAvailable)
                 <x-ui.info-help :text="__('portal.monitoring.help.manual')" />
                 <form data-ui-form method="POST" action="{{ route('portal.monitoring.check', $monitor) }}" class="adm-form-actions">@csrf<x-ui.button type="submit" variant="secondary" icon="activity">{{ __('portal.monitoring.actions.manual') }}</x-ui.button></form>

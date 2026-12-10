@@ -4,6 +4,7 @@
 @section('content')
 <div class="adm-ui sites-ui">
 <x-ui.validation-summary />
+@include('portal.monitoring.manual-report')
 @php
     $remoteControlEnabled = (bool) $site->remote_control_enabled;
     $syncStatus = $site->last_sync_status ?? 'unknown';

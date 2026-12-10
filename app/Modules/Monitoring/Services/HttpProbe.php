@@ -2,27 +2,32 @@
 
 namespace App\Modules\Monitoring\Services;
 
-use App\Modules\Shared\Http\HttpRedirectException;
 use App\Modules\Shared\Http\SafeHttp;
 use GuzzleHttp\TransferStats;
+use Illuminate\Database\QueryException;
 
 class HttpProbe
 {
+    public const USER_AGENT = 'SmartoMonitor/2.0 (+https://access.smarto.agency/monitoring-info)';
+
     public function __construct(private MonitoringAddressPolicy $addresses, private HttpResponseInspector $inspector = new HttpResponseInspector()) {}
 
-    public function run(string $url, array $config, int $timeout): array
+    public function run(string $url, array $config, int $timeout, ?string $token = null, string $source = 'automatic', ?int $connectTimeout = null): array
     {
         $start = hrtime(true);
         $cert = null;
         $status = null;
         $trace = [];
-        $transfer = [];
+        $detail = null;
+        $retryUntil = null;
+        $retryReason = null;
+        $deferred = null;
         $unknown = false;
         $this->addresses->budget($start / 1e9 + $timeout);
         $http = new SafeHttp($this->addresses);
         try {
-            $response = $http->get($url, $timeout, function (TransferStats $stats) use (&$cert, &$transfer, $url) {
-                $transfer = $stats->getHandlerStats();
+            $response = $http->get($url, $timeout, function (TransferStats $stats) use (&$cert, &$trace, $url) {
+                $trace[array_key_last($trace)]['transfer'] = HttpProbeDiagnostics::transfer($stats);
                 if (! $stats->hasResponse() || $stats->getHandlerErrorData()) {
                     return;
                 }
@@ -44,38 +49,85 @@ class HttpProbe
                         'not_before' => MonitoringTime::store(\Carbon\CarbonImmutable::createFromTimestamp($parsed['validFrom_time_t'], 'UTC')),
                         'not_after' => MonitoringTime::store(\Carbon\CarbonImmutable::createFromTimestamp($parsed['validTo_time_t'], 'UTC'))];
                 }
-            }, true, $trace);
+            }, true, $trace, [
+                'user_agent' => self::USER_AGENT,
+                'connect_timeout' => $connectTimeout ?? HttpAdmission::setting('connect_timeout', 1, 10),
+                'before_hop' => $token === null ? null : fn ($target, $hopUrl) => app(HttpAdmission::class)->startHop($token, $target, $hopUrl),
+                'after_hop' => function ($target, $hopUrl, $response) use ($token, &$retryUntil, &$retryReason) {
+                    if (in_array($response->status(), [429, 503], true)) {
+                        $now = MonitoringTime::now();
+                        $retryUntil = HttpProbeDiagnostics::retryUntil($response->header('Retry-After'), $now);
+                        if ($retryUntil !== null) {
+                            $retryReason = 'retry_after';
+                        } elseif ($response->status() === 429 && ($seconds = HttpAdmission::setting('fallback_429_seconds', 0, 300)) > 0) {
+                            $retryUntil = $now->addSeconds($seconds);
+                            $retryReason = 'rate_limit_backoff';
+                        }
+                    }
+                    if ($token !== null) {
+                        app(HttpAdmission::class)->finishHop($token, $target, $hopUrl, $retryUntil, $retryReason);
+                    }
+                },
+            ]);
             $status = $response->status();
             [$kind, $unknown] = $this->inspector->inspect($response, $config, $this->hasExternalRedirect($url, $trace));
+            $detail = $kind === 'http' ? ([403 => 'http_forbidden', 429 => 'rate_limited', 503 => 'service_unavailable'][$status] ?? $kind) : $kind;
         } catch (\Exception $e) {
-            if ($e instanceof \RuntimeException && (str_contains($e->getMessage(), 'requires proc_open') || str_contains($e->getMessage(), 'worker'))) {
+            if ($e instanceof QueryException || $e instanceof \RuntimeException && (
+                str_contains($e->getMessage(), 'requires proc_open') || str_contains($e->getMessage(), 'worker')
+                || $e->getMessage() === 'Monitoring HTTP admission migration missing')) {
                 throw $e;
             }
-            $status = $trace[array_key_last($trace)]['status'] ?? null;
-            preg_match('/cURL error (\d+):/', $e->getMessage(), $curl);
-            $code = (int) ($curl[1] ?? 0);
-            $kind = match (true) {
-                $e instanceof HttpRedirectException => $e->getMessage(),
-                in_array($code, [35, 51, 58, 59, 60, 77, 83, 90, 91], true) => 'tls',
-                $code === 6, str_contains($e->getMessage(), 'DNS-адресу не знайдено'), $e->getMessage() === 'Monitoring DNS timeout' => 'dns',
-                $e instanceof \InvalidArgumentException => 'policy',
-                $code === 28 && ($transfer['connect_time'] ?? 0) > 0 => 'response_timeout',
-                $code === 28 => 'connection_timeout',
-                str_contains($e->getMessage(), 'timeout') => 'timeout',
-                in_array($code, [16, 18, 52, 56, 61, 92], true) => 'incomplete_response',
-                str_contains($e->getMessage(), '2 МБ') => 'body_limit',
-                default => 'connection',
-            };
-            $unknown = in_array($kind, ['policy', 'body_limit'], true);
+            $last = array_key_last($trace);
+            $transfer = $trace[$last]['transfer'] ?? [];
+            $status = $trace[$last]['status'] ?? $transfer['received_status'] ?? null;
+            if ($e instanceof HttpProbeDeferred) {
+                $deferred = self::deferral($e);
+                $kind = 'probe_deferred';
+                $detail = $e->reason;
+                $unknown = true;
+            } else {
+                [$kind, $detail, $errno] = HttpProbeDiagnostics::failure($e, $transfer, parse_url($trace[$last]['url'] ?? $url, PHP_URL_SCHEME) === 'https');
+                if ($last !== null && $errno !== null) {
+                    $trace[$last]['transfer']['curl_errno'] = $errno;
+                }
+                $unknown = in_array($kind, ['policy', 'body_limit'], true);
+            }
         }
+        $network = array_map(function (array $hop) {
+            $transfer = $hop['transfer'] ?? [];
+            unset($transfer['received_status']);
+            $ip = $transfer['ip'] ?? $hop['target']['ip'] ?? null;
+
+            return $transfer + array_filter([
+                'origin' => self::origin($hop['url']),
+                'status' => $hop['status'] ?? $hop['transfer']['received_status'] ?? null,
+                'port' => $hop['target']['port'] ?? null,
+                'selected_ip' => $hop['target']['ip'] ?? null,
+                'ip_version' => $ip === null ? null : (str_contains($ip, ':') ? 'IPv6' : 'IPv4'),
+                'dns_ms' => $hop['dns_ms'] ?? null,
+            ], fn ($value) => $value !== null);
+        }, $trace);
+        $dispatched = array_filter($trace, fn (array $hop) => $hop['dispatched'] ?? false);
         $chain = array_map(fn (array $hop) => ['url' => self::origin($hop['url']), 'status' => $hop['status']], $trace);
 
         return ['up' => $kind === null, 'unknown' => $unknown, 'error_kind' => $kind, 'http_status' => $status,
+            'deferred' => $deferred, 'dispatched' => count($dispatched), 'retry_until' => $retryUntil, 'retry_reason' => $retryReason,
             'response_ms' => (int) round((hrtime(true) - $start) / 1000000), 'certificate' => $cert, 'http_context' => [
-                'requested_url' => self::origin($url), 'final_url' => $chain[array_key_last($chain)]['url'] ?? null,
-                'redirect_count' => count(array_filter($chain, fn ($hop) => in_array($hop['status'], [301, 302, 303, 307, 308], true))),
-                'redirect_chain' => $chain,
+                'requested_url' => self::origin($url), 'final_url' => $chain[array_key_last($dispatched)]['url'] ?? null,
+                'redirect_count' => max(0, count($dispatched) - 1), 'redirect_chain' => $chain,
+                'source' => $source, 'network_detail' => $detail, 'network' => $network,
+                'retry_after_until_utc' => $retryReason === 'retry_after' ? MonitoringTime::store($retryUntil) : null,
+                'retry_after_seconds' => $retryReason === 'retry_after' ? max(0, (int) ceil(MonitoringTime::now()->floatDiffInSeconds($retryUntil, false))) : null,
+                'backoff_seconds' => $retryReason === 'rate_limit_backoff' ? max(0, (int) ceil(MonitoringTime::now()->floatDiffInSeconds($retryUntil, false))) : null,
+                'deferral' => $deferred,
             ]];
+    }
+
+    public static function deferral(HttpProbeDeferred $e): array
+    {
+        return ['reason' => $e->reason, 'until_utc' => MonitoringTime::store($e->until),
+            'seconds' => max(0, (int) ceil(MonitoringTime::now()->floatDiffInSeconds($e->until, false)))];
     }
 
     public static function origin(string $url): ?string

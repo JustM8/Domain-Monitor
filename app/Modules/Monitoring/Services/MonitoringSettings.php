@@ -22,7 +22,10 @@ final class MonitoringSettings
     {
         $s = $this->get();
 
-        return ['interval' => $m->custom_interval_seconds ?? $s->default_check_interval_seconds, 'timeout' => $m->timeout_seconds ?? $s->default_timeout_seconds,
+        $timeout = $m->timeout_seconds ?? $s->default_timeout_seconds;
+
+        return ['interval' => $m->custom_interval_seconds ?? $s->default_check_interval_seconds, 'timeout' => $timeout,
+            'connect_timeout' => min($timeout, HttpAdmission::setting('connect_timeout', 1, 10)),
             'failures' => $m->failure_threshold ?? $s->failure_threshold, 'recoveries' => $m->recovery_threshold ?? $s->recovery_threshold, 'retry' => $s->failure_retry_seconds, 'checks_revision' => $s->checks_revision];
     }
 

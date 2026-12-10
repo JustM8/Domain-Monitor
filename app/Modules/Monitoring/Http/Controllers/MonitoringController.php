@@ -113,14 +113,8 @@ class MonitoringController extends Controller
     public function check(Monitor $monitor, MonitorRunner $runner)
     {
         abort_unless($monitor->site && $monitor->type === 'http', 422);
-        try {
-            $r = $runner->manual($monitor->id);
-        } catch (\RuntimeException) {
-            return back()->with('warning', 'Ліміт ручних перевірок досягнуто.');
-        }
 
-        return back()->with($r['up'] ? 'success' : 'warning', 'Manual: '.($r['error_kind'] ?? 'UP')
-            .(! $r['persisted'] && $r['error_kind'] !== 'site_ineligible' ? ' (quota: detail не збережено)' : ''));
+        return \App\Modules\Monitoring\Http\ManualCheckResponse::back(fn () => $runner->manual($monitor->id));
     }
 
     public function settings()

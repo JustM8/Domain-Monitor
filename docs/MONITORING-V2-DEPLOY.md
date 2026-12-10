@@ -1,5 +1,28 @@
 # Monitoring V2 deployment
 
+## HTTP stability update, 2026-12-10
+
+Для інсталяції з завершеним V2 cutover і застосованою міграцією від 2026-12-08. Потрібні наявний MySQL/InnoDB, PHP CLI, cURL, OpenSSL, DOM/libxml, робочий DNS worker і одна БД для CLI та вебпроцесів.
+
+1. Призупиніть чинні Monitoring cron і ручні HTTP-перевірки на час викладки. Дочекайтеся завершення процесів. Збережіть резервну копію коду, БД і чинного `.env` із `APP_KEY`.
+2. Викладіть runtime-файли з [переліку патча](MONITORING-V2-HTTP-STABILITY.md#файли). Задайте `MONITORING_INFO_CONTACT` як затверджену публічну email-адресу або HTTPS-сторінку підтримки. Решта нових змінних має значення за замовчуванням. Для Composer authoritative classmap перебудуйте autoload.
+3. З кореня порталу, тим самим PHP CLI, що й cron, виконайте команди.
+
+~~~sh
+php artisan config:clear
+php artisan route:clear
+php artisan view:clear
+php artisan migrate --path=database/migrations/2026_12_10_000001_add_monitoring_http_admission.php --force
+php artisan migrate:status
+php artisan monitoring:verify
+~~~
+
+Міграція додає дві операційні таблиці й nullable поля без переписування історії. Якщо MySQL перервав DDL, після усунення причини повторіть ту саму targeted migration. Для відкату коду additive schema можна залишити після повного відновлення попередніх runtime-файлів.
+
+4. Відкрийте `/monitoring-info` без входу й звірте контакт. На власному контрольованому `prod`-сайті з увімкненим Primary HTTP запустіть probe з картки Site і Monitoring. Перевірте User-Agent, IP/таймінги, очищення URL у звіті та копіювання. Одночасний запит для того самого монітора має отримати відкладення без зміни автоматичного стану.
+5. На контрольованому 429 або 503 із `Retry-After` звірте, що до завершення паузи немає повторного запиту до origin відповіді. Перевірте 503 без заголовка, підтвердження інциденту, відновлення й Telegram на контрольованому одержувачі. Для Cloudflare challenge очікуйте `UNKNOWN`.
+6. Відновіть чинні `monitoring:run`, `monitoring:maintenance --deliver` і `--prune`. У Monitoring відкрийте діагностику останнього запуску. Протягом кількох повних інтервалів звірте заплановані, виконані та прострочені перевірки, найстаріший due lag, p95, кількість відмов у допуску та вік Telegram-доставок. Підбирайте batch, бюджет і м’які IP-ліміти за вимірами на контрольованому парку.
+
 ## Update Sites / Monitoring, 2026-12-08
 
 Ця послідовність призначена для інсталяції з уже завершеним V2 cutover. Секції нижче описують первинний перехід з V1.

@@ -12,7 +12,7 @@ class SafeHttp
 {
     public function __construct(private OutboundAddressPolicy $addresses) {}
 
-    public function get(string $url, int $timeout = 6, ?callable $onStats = null, bool $totalBudget = false, ?array &$trace = null): Response
+    public function get(string $url, int $timeout = 6, ?callable $onStats = null, bool $totalBudget = false, ?array &$trace = null, array $probeOptions = []): Response
     {
         $deadline = $totalBudget ? hrtime(true) / 1e9 + $timeout : null;
         $origin = fn (string $u) => [strtolower(parse_url($u, PHP_URL_SCHEME) ?? ''), strtolower(parse_url($u, PHP_URL_HOST) ?? ''), parse_url($u, PHP_URL_PORT) ?? (strtolower(parse_url($u, PHP_URL_SCHEME) ?? '') === 'https' ? 443 : 80)];
@@ -32,7 +32,12 @@ class SafeHttp
                 $visited[$key] = true;
                 $trace[] = ['url' => $url, 'status' => null];
             }
-            $response = $this->request('GET', $url, [], [], $origin($url) === $initialOrigin, $timeout, $onStats, $deadline, $trace !== null);
+            $attempt = null;
+            if ($trace !== null) {
+                $attempt = &$trace[$hop];
+            }
+            $response = $this->request('GET', $url, [], [], $origin($url) === $initialOrigin, $timeout, $onStats, $deadline, $trace !== null, $probeOptions, $attempt);
+            unset($attempt);
             if ($trace !== null) {
                 $trace[$hop]['status'] = $response->status();
             }
@@ -75,11 +80,24 @@ class SafeHttp
         return $this->request('POST', $url, $payload, ['X-Site-Token' => $token]);
     }
 
-    private function request(string $method, string $url, array $data = [], array $headers = [], bool $allowInternal = false, int $timeout = 6, ?callable $onStats = null, ?float $deadline = null, bool $boundedInspection = false): Response
+    private function request(string $method, string $url, array $data = [], array $headers = [], bool $allowInternal = false, int $timeout = 6, ?callable $onStats = null, ?float $deadline = null, bool $boundedInspection = false, array $probeOptions = [], ?array &$attempt = null): Response
     {
-        $target = $this->addresses->target($url, $method === 'POST', $allowInternal);
+        $startedResolving = hrtime(true);
+        try {
+            $target = $this->addresses->target($url, $method === 'POST', $allowInternal);
+        } finally {
+            if ($attempt !== null && ! filter_var(trim(parse_url($url, PHP_URL_HOST) ?? '', '[]'), FILTER_VALIDATE_IP)) {
+                $attempt['dns_ms'] = round((hrtime(true) - $startedResolving) / 1e6, 2);
+            }
+        }
+        if ($attempt !== null) {
+            $attempt['target'] = $target;
+        }
+        if (isset($probeOptions['before_hop'])) {
+            ($probeOptions['before_hop'])($target, $url);
+        }
         $remaining = $deadline === null ? max(2, min(10, $timeout)) : $deadline - hrtime(true) / 1e9;
-        if ($remaining <= 0) {
+        if ($remaining < 0.001) {
             throw new RuntimeException('Monitoring timeout');
         }
         $ip = str_contains($target['ip'], ':') ? '['.$target['ip'].']' : $target['ip'];
@@ -101,9 +119,17 @@ class SafeHttp
         }
         // Guzzle accepts fractional seconds; Laravel 10 timeout() casts to int,
         // which would turn a sub-second remainder into an unlimited timeout.
-        $request = Http::withOptions($options + ['connect_timeout' => min(3, $remaining), 'timeout' => $remaining])
-            ->withHeaders($headers + ['User-Agent' => 'Portal-Monitor/1.0', 'Accept-Encoding' => 'identity']);
+        $request = Http::withOptions($options + ['connect_timeout' => min($probeOptions['connect_timeout'] ?? 3, $remaining), 'timeout' => $remaining])
+            ->withHeaders($headers + ['User-Agent' => $probeOptions['user_agent'] ?? 'Portal-Monitor/1.0', 'Accept-Encoding' => 'identity']);
 
-        return $method === 'POST' ? $request->asJson()->post($url, $data) : $request->get($url);
+        if ($attempt !== null) {
+            $attempt['dispatched'] = true;
+        }
+        $response = $method === 'POST' ? $request->asJson()->post($url, $data) : $request->get($url);
+        if (isset($probeOptions['after_hop'])) {
+            ($probeOptions['after_hop'])($target, $url, $response);
+        }
+
+        return $response;
     }
 }

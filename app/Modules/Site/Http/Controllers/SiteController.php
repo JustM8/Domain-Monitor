@@ -224,17 +224,11 @@ class SiteController extends Controller
 
     public function check(Site $site, \App\Modules\Monitoring\Services\MonitorRunner $monitor)
     {
-        try {
+        return \App\Modules\Monitoring\Http\ManualCheckResponse::back(function () use ($site, $monitor) {
             $primary = app(\App\Modules\Monitoring\Services\MonitorManager::class)->primary($site);
-            $result = $monitor->manual($primary->id);
-        } catch (\RuntimeException $e) {
-            return back()->with('warning', 'Ліміт ручних перевірок досягнуто.');
-        }
 
-        $reason = $result['up'] ? 'UP' : \App\Modules\Monitoring\Services\MonitorRunner::reason($result['error_kind']);
-
-        return back()->with($result['up'] ? 'success' : 'warning', __('portal.monitoring.messages.manual_result', ['result' => $reason])
-            .(! $result['persisted'] && $result['error_kind'] !== 'site_ineligible' ? ' '.__('portal.monitoring.messages.detail_quota') : ''));
+            return $monitor->manual($primary->id);
+        });
     }
 
     public function sync(Site $site)

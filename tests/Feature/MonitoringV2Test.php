@@ -3,6 +3,10 @@
 namespace Tests\Feature;
 
 use App\Modules\Monitoring\Services\MonitorCertificates;
+use App\Modules\Monitoring\Services\HttpAdmission;
+use App\Modules\Monitoring\Services\HttpProbe;
+use App\Modules\Monitoring\Services\HttpProbeDeferred;
+use App\Modules\Monitoring\Services\HttpProbeDiagnostics;
 use App\Modules\Monitoring\Services\MonitorEvents;
 use App\Modules\Monitoring\Services\MonitorHeartbeat;
 use App\Modules\Monitoring\Services\MonitorHistory;
@@ -97,7 +101,9 @@ class MonitoringV2Test extends TestCase
         $this->assertSame('unknown', $this->state($m)->availability);
         $this->assertSame('confirming_failure', $this->state($m)->phase);
         $this->assertSame(0, DB::table('monitoring_events')->count());
-        $this->assertSame(60, MonitoringTime::now()->diffInSeconds(MonitoringTime::parse($this->state($m)->next_due_at)));
+        $delay = MonitoringTime::now()->diffInSeconds(MonitoringTime::parse($this->state($m)->next_due_at));
+        $this->assertGreaterThanOrEqual(60, $delay);
+        $this->assertLessThanOrEqual(75, $delay);
         for ($i = 0; $i < 100; $i++) {
             $this->tick($m, false);
         }
@@ -287,10 +293,226 @@ class MonitoringV2Test extends TestCase
         $this->assertSame(0, DB::table('monitoring_rollups')->count());
         $this->assertSame(0, DB::table('monitoring_events')->count());
         for ($i = 1; $i < 20; $i++) {
-            app(MonitorRunner::class)->manual($m->id);
+            CarbonImmutable::setTestNow(MonitoringTime::now()->addSecond());
+            $this->assertTrue(app(MonitorRunner::class)->manual($m->id)['up']);
         }
         $this->expectException(\RuntimeException::class);
         app(MonitorRunner::class)->manual($m->id);
+    }
+
+    public function test_http_admission_is_global_and_checks_every_pinned_hop(): void
+    {
+        config(['monitoring.http.concurrency' => 2, 'monitoring.http.endpoint_concurrency' => 1]);
+        $gate = app(HttpAdmission::class);
+        $one = $gate->acquire(1);
+        $two = $gate->acquire(2);
+        $this->assertDeferred('monitor_busy', fn () => $gate->acquire(1));
+        $this->assertDeferred('global_limit', fn () => $gate->acquire(3));
+
+        $a = ['host' => 'a.example', 'ip' => '93.184.216.34', 'port' => 443];
+        $b = ['host' => 'b.example', 'ip' => '93.184.216.34', 'port' => 443];
+        $gate->startHop($one, $a, 'https://a.example/start');
+        CarbonImmutable::setTestNow(MonitoringTime::now()->addSecond());
+        $this->assertDeferred('hostname_limit', fn () => $gate->startHop($two, $a, 'https://a.example/another'));
+        $this->assertDeferred('endpoint_limit', fn () => $gate->startHop($two, $b, 'https://b.example/'));
+        $gate->finishHop($one, $a, 'https://a.example/start', MonitoringTime::now()->addHour(), 'retry_after');
+        $gate->startHop($two, $b, 'https://b.example/');
+        $gate->release(2, $two);
+        $this->assertDeferred('retry_after', fn () => $gate->startHop($one, $a, 'https://a.example/redirect'));
+        // Short endpoint pacing survives a release and is shared across hostnames.
+        $this->assertDeferred('endpoint_limit', fn () => $gate->startHop($one, ['host' => 'cdn.example'] + $b, 'https://cdn.example/'));
+        CarbonImmutable::setTestNow(MonitoringTime::now()->addSecond());
+        $gate->startHop($one, ['host' => 'cdn.example'] + $b, 'https://cdn.example/');
+        $gate->release(1, $one);
+        $gate->prune();
+        $this->assertSame(0, DB::table('monitoring_http_leases')->count());
+        $this->assertDatabaseHas('monitoring_http_limits', ['reason' => 'retry_after']);
+    }
+
+    public function test_manual_and_automatic_probe_exclude_each_other_without_changing_availability(): void
+    {
+        $m = $this->monitor();
+        $runner = app(MonitorRunner::class);
+        $admission = app(HttpAdmission::class);
+        $lease = $admission->acquire($m->id);
+        CarbonImmutable::setTestNow(MonitoringTime::parse($this->state($m)->next_due_at)->min(MonitoringTime::now()->addSecond()));
+        DB::table('monitoring_states')->where('monitor_id', $m->id)->update(['next_due_at' => MonitoringTime::store(MonitoringTime::now())]);
+        $this->assertSame('monitor_busy', $runner->manual($m->id)['deferred']['reason']);
+        $this->assertSame(0, $runner->run(10, null, $metrics));
+        $this->assertSame(1, $metrics['deferred']);
+        $this->assertSame(2, $metrics['shared_denials_total']);
+        $state = $this->state($m);
+        $this->assertNull($state->last_observed_at);
+        $this->assertSame(0, (int) $state->failures);
+        $this->assertSame(0, (int) $state->manual_attempts);
+        $this->assertNull($state->claim_token);
+        Http::assertNothingSent();
+
+        $admission->release($m->id, $lease);
+        CarbonImmutable::setTestNow(MonitoringTime::parse($state->http_deferred_until));
+        $this->assertSame(1, $runner->run(10, null, $metrics));
+        $this->assertSame('up', $this->state($m)->availability);
+        $this->assertNull($this->state($m)->http_deferred_until);
+    }
+
+    public function test_retry_after_on_redirect_destination_preserves_confirmation_and_other_cdn_sites(): void
+    {
+        $m = app(MonitorManager::class)->primary($this->productionSite(['url' => 'https://retry.example/start']));
+        $other = app(MonitorManager::class)->primary($this->productionSite(['url' => 'https://other.example/']));
+        Http::fake([
+            'https://retry.example/start' => Http::response('', 302, ['Location' => 'https://rate.example/wait?secret=redact']),
+            'https://rate.example/*' => Http::sequence()->push('Busy', 429, ['Retry-After' => '900'])->push('Busy', 503),
+            'https://other.example/*' => Http::response('healthy', 200),
+        ]);
+        CarbonImmutable::setTestNow(MonitoringTime::parse($this->state($m)->next_due_at));
+        $runner = app(MonitorRunner::class);
+        $claim = $runner->claim($m->id);
+        $first = $runner->probe($m, $claim['effective'], source: $claim['source']);
+        $this->assertSame('rate_limited', $first['http_context']['network_detail']);
+        $this->assertSame(1, $first['http_context']['redirect_count']);
+        $this->assertStringNotContainsString('secret', json_encode(MonitorRunner::evidence($first)));
+        $this->assertTrue($runner->commit($claim, $first));
+        $this->assertSame('unknown', $this->state($m)->availability);
+        $this->assertSame('retry_after', $this->state($m)->http_defer_reason);
+
+        CarbonImmutable::setTestNow(MonitoringTime::now()->addSecond());
+        $this->assertSame('retry_after', $runner->manual($m->id)['deferred']['reason']);
+        CarbonImmutable::setTestNow(MonitoringTime::now()->addSecond());
+        $this->assertTrue($runner->manual($other->id)['up']);
+        $this->assertSame(0, DB::table('monitoring_incidents')->count());
+        CarbonImmutable::setTestNow(MonitoringTime::parse($this->state($m)->next_due_at));
+        $this->assertNull($runner->claim($m->id));
+        CarbonImmutable::setTestNow(MonitoringTime::parse($this->state($m)->http_deferred_until));
+        $claim = $runner->claim($m->id);
+        $confirm = $runner->probe($m, $claim['effective'], source: $claim['source']);
+        $this->assertSame('confirmation', $confirm['http_context']['source']);
+        $this->assertTrue($runner->commit($claim, $confirm));
+        $this->assertSame('down', $this->state($m)->availability);
+        $this->assertSame(1, DB::table('monitoring_events')->where('type', 'monitor_down')->count());
+        Http::assertSent(fn ($request) => $request->hasHeader('User-Agent', HttpProbe::USER_AGENT));
+    }
+
+    public function test_retry_after_formats_bounded_delay_and_http_forbidden_detail(): void
+    {
+        $now = MonitoringTime::now();
+        $this->assertEquals($now->addSeconds(7), HttpProbeDiagnostics::retryUntil('7', $now));
+        $this->assertEquals($now->addMinute(), HttpProbeDiagnostics::retryUntil('Mon, 05 Oct 2026 10:01:00 GMT', $now));
+        $this->assertEquals($now->addMinute(), HttpProbeDiagnostics::retryUntil('Mon Oct  5 10:01:00 2026', $now));
+        $this->assertEquals($now, HttpProbeDiagnostics::retryUntil('Sun, 04 Oct 2026 10:01:00 GMT', $now));
+        $this->assertEquals($now->addDay(), HttpProbeDiagnostics::retryUntil('999999999999999999999999999999999', $now));
+        $this->assertNull(HttpProbeDiagnostics::retryUntil('tomorrow', $now));
+        $this->assertNull(HttpProbeDiagnostics::retryUntil("12\000test", $now));
+        Http::fake([
+            'https://forbidden.example/*' => Http::response('Denied', 403),
+            'https://fallback.example/*' => Http::response('Busy', 429, ['Retry-After' => 'invalid']),
+        ]);
+        $probe = app(HttpProbe::class);
+        $result = $probe->run('https://forbidden.example/', [], 6);
+        $this->assertSame('http', $result['error_kind']);
+        $this->assertSame('http_forbidden', $result['http_context']['network_detail']);
+        $this->assertSame('rate_limit_backoff', $probe->run('https://fallback.example/', [], 6)['retry_reason']);
+    }
+
+    public function test_http_diagnostics_separate_transport_phases_and_connect_timeout(): void
+    {
+        config(['monitoring.http.connect_timeout' => 8]);
+        $cases = [
+            'connect' => [28, [], 'Operation timed out', 'connection_timeout', 'connection_timeout'],
+            'handshake' => [28, ['connect_time' => .12], 'Operation timed out', 'response_timeout', 'tls_handshake_timeout'],
+            'response' => [28, ['connect_time' => .12, 'appconnect_time' => .2], 'Operation timed out', 'response_timeout', 'response_timeout'],
+            'tls' => [60, ['connect_time' => .12], 'certificate verify failed', 'tls', 'tls'],
+            'refused' => [7, [], 'Connection refused', 'connection', 'connection_refused'],
+            'route' => [7, [], 'Network is unreachable', 'connection', 'network_unreachable'],
+            'dns' => [6, [], 'Could not resolve host', 'dns', 'dns'],
+        ];
+        Http::fake(['https://transport.example/*' => function ($request, $options) use ($cases) {
+            [$errno, $stats, $message] = $cases[basename($request->url())];
+            $this->assertGreaterThan(6, $options['connect_timeout']);
+            $this->assertLessThanOrEqual(8, $options['connect_timeout']);
+            $this->assertLessThanOrEqual($options['timeout'], $options['connect_timeout']);
+            ($options['on_stats'])(new \GuzzleHttp\TransferStats($request->toPsrRequest(), null, .5, $errno, $stats + ['total_time' => .5]));
+            throw new \RuntimeException('cURL error '.$errno.': '.$message);
+        }]);
+        foreach ($cases as $path => [$errno, , , $kind, $detail]) {
+            $result = app(HttpProbe::class)->run('https://transport.example/'.$path, [], 10);
+            $this->assertSame($kind, $result['error_kind']);
+            $this->assertSame($detail, $result['http_context']['network_detail']);
+            $hop = $result['http_context']['network'][0];
+            $this->assertSame($errno, $hop['curl_errno']);
+            $this->assertSame('IPv4', $hop['ip_version']);
+            $this->assertSame('93.184.216.34', $hop['selected_ip']);
+            $this->assertArrayHasKey('dns_ms', $hop);
+        }
+    }
+
+    public function test_public_monitoring_info_and_manual_report_keep_internal_data_private(): void
+    {
+        config(['monitoring.info_contact' => 'https://support.example/monitoring?secret=hidden']);
+        $this->get('/monitoring-info')->assertOk()->assertSee('SmartoMonitor')->assertDontSee('secret=hidden');
+        config(['monitoring.info_contact' => 'noc@example.test']);
+        $this->get('/monitoring-info')->assertOk()->assertSee('mailto:noc@example.test');
+
+        $m = $this->monitor();
+        $path = '/portal/monitoring/monitors/'.$m->id;
+        $this->actingAs($this->portalUser('admin'))->from($path)->post($path.'/check')
+            ->assertRedirect($path)->assertSessionHas('monitoringManualEvidence.http_context.source', 'manual');
+        $this->get($path)->assertOk()->assertSee('data-secret-copy="#monitoring-manual-report"', false);
+        $sitePath = '/portal/sites/'.$m->site_id;
+        $this->from($sitePath)->post($sitePath.'/check')->assertRedirect($sitePath)
+            ->assertSessionHas('monitoringManualEvidence.http_context.deferral.reason', 'hostname_limit');
+        $this->get($sitePath)->assertOk()->assertSee('data-secret-copy="#monitoring-manual-report"', false);
+
+        CarbonImmutable::setTestNow(MonitoringTime::parse($this->state($m)->next_due_at)->max(MonitoringTime::now()->addSecond()));
+        $this->artisan('monitoring:run')->assertSuccessful();
+        $this->assertSame(1, json_decode(DB::table('monitoring_runs')->value('http_metrics'), true)['completed']);
+        $this->get('/portal/monitoring')->assertOk()->assertSee('p95');
+    }
+
+    #[\PHPUnit\Framework\Attributes\DataProvider('fleetSizes')]
+    public function test_synthetic_fleet_respects_batch_and_skips_backlog_during_outage(int $size): void
+    {
+        config(['monitoring.http.hostname_gap_ms' => 0, 'monitoring.http.endpoint_gap_ms' => 0]);
+        $now = MonitoringTime::now();
+        for ($i = 0; $i < $size; $i++) {
+            $site = $this->productionSite(['name' => 'Fleet '.$i, 'url' => 'https://fleet-'.$i.'.example/']);
+            app(MonitorManager::class)->primary($site);
+        }
+        DB::table('monitoring_states')->update(['next_due_at' => MonitoringTime::store($now->subHour())]);
+        Http::fake(['https://fleet-*.example/*' => Http::response('Busy', 503)]);
+        $runner = app(MonitorRunner::class);
+        $this->assertSame(100, $runner->run(100, null, $metrics));
+        $this->assertSame($size, $metrics['scheduled']);
+        $this->assertSame($size, $metrics['overdue']);
+        $this->assertSame(3600, $metrics['due_lag_seconds']);
+        $this->assertSame(100, $metrics['http_requests']);
+        $this->assertSame(100, DB::table('monitoring_states')->where('phase', 'confirming_failure')->count());
+        $this->assertSame(0, DB::table('monitoring_incidents')->count());
+        $this->assertSame(0, DB::table('monitoring_http_leases')->count());
+        $this->assertSame($size - 100, DB::table('monitoring_states')->where('next_due_at', '<=', MonitoringTime::store($now))->count());
+        for ($remaining = $size - 100; $remaining > 0; $remaining -= 100) {
+            $this->assertSame(100, $runner->run(100, null, $metrics));
+            $this->assertSame($remaining, $metrics['scheduled']);
+        }
+        $this->assertSame(0, $runner->run(100));
+        $this->assertSame($size, DB::table('monitoring_states')->where('phase', 'confirming_failure')->count());
+        $this->assertSame($size, DB::table('monitoring_states')->where('dispatch_sequence', 1)->count());
+        $this->assertGreaterThan(1, DB::table('monitoring_states')->distinct()->count('next_due_at'));
+    }
+
+    public static function fleetSizes(): array
+    {
+        return [[300], [500], [1000]];
+    }
+
+    private function assertDeferred(string $reason, callable $operation): void
+    {
+        try {
+            $operation();
+            $this->fail('Expected a deferred probe.');
+        } catch (HttpProbeDeferred $e) {
+            $this->assertSame($reason, $e->reason);
+            $this->assertTrue($e->until->gt(MonitoringTime::now()));
+        }
     }
 
     public function test_claim_fencing_consumption_revision_and_expired_lease(): void

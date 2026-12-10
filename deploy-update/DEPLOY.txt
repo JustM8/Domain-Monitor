@@ -1,21 +1,116 @@
-ADM Portal — захист повідомлень TelegramAccess для Admin
-2026-12-08
+Monitoring V2 — викладка патча стабільності HTTP
+Пакет від 2026-12-10
 
-1. Збережіть резервну копію чинного файла на сервері. Завантажте один файл
-   із пакета в корінь порталу, зберігаючи відносний шлях.
+Передумови
 
-   app/Modules/TelegramAccess/Services/TelegramBotService.php
+На production має бути завершено Monitoring V2 cutover і застосовано
+2026_12_08_000001_update_sites_monitoring_eligibility.
+Використовуйте чинний PHP CLI для cron і спільну БД MySQL/InnoDB для CLI та
+вебпроцесів. Для HTTP-перевірок потрібні cURL, OpenSSL, DOM/libxml,
+proc_open і робочий DNS worker. Якщо PHP CLI для DNS worker уже задано
+через MONITORING_PHP_CLI, збережіть це налаштування.
 
-2. Якщо хостинг не підхоплює зміни PHP-файлів автоматично, оновіть PHP OPcache
-   штатним способом хостингу для Web і CLI, де це потрібно.
+Порядок FTP-викладки
 
-3. Попросіть підключених Admin і PM виконати /access в особистому чаті Access-бота.
-   Нове повідомлення для Admin має дозволяти копіювання й пересилання в межах
-   можливостей клієнта Telegram. Для PM захист має діяти як раніше.
-   Це саме правило застосовується до нових сповіщень Monitoring V2 через Access-бота.
-   Для перевірки в Monitoring використайте нову подію контрольованого монітора,
-   коли таку перевірку погоджено. Попередні повідомлення та історичні доставки
-   патч не переписує.
+1. З кореня production-проєкту виконайте php artisan migrate:status і
+   перевірте попередні міграції. Призупиніть Monitoring cron і ручні
+   HTTP-перевірки на час викладки. Дочекайтеся завершення активних процесів.
+2. Збережіть резервні копії коду, БД і чинного .env разом із APP_KEY.
+3. Через FTP у двійковому режимі завантажте в корінь Laravel-проєкту
+   каталоги app, database, lang і resources із пакета. Об’єднайте їх із
+   наявними каталогами, перезаписуючи лише файли з переліку внизу.
+   DEPLOY.txt залиште локально. Зберігайте .env, залежності та інші файли
+   production-проєкту на місці.
+4. Укажіть затверджений публічний контакт у чинному production .env.
+   Інші нові змінні нижче можна залишити незаданими, щоб діяли defaults.
+5. Якщо на хостингу використовується Composer authoritative classmap,
+   перебудуйте autoload після викладки файлів:
+     composer dump-autoload --optimize --classmap-authoritative
+6. З кореня production-проєкту, тим самим PHP CLI, що й cron, виконайте:
+     php artisan config:clear
+     php artisan route:clear
+     php artisan view:clear
+     php artisan migrate --path=database/migrations/2026_12_10_000001_add_monitoring_http_admission.php --force
+     php artisan migrate:status
+     php artisan monitoring:verify
+     php artisan route:list --path=monitoring-info
 
-Міграцій, очищення Laravel-кешів, змін cron і файлів для видалення немає.
-Для відкату відновіть резервну копію файла й за потреби оновіть PHP OPcache.
+   Міграція додає дві операційні таблиці й nullable поля. Якщо MySQL
+   перервав DDL, після усунення причини повторіть ту саму команду
+   міграції. Відновлюйте cron після успішної контрольної перевірки.
+
+Нові змінні .env та їхні типові значення
+
+MONITORING_INFO_CONTACT=
+MONITORING_CONNECT_TIMEOUT=3
+MONITORING_HTTP_CONCURRENCY=4
+MONITORING_HTTP_HOST_CONCURRENCY=1
+MONITORING_HTTP_HOST_GAP_MS=500
+MONITORING_HTTP_IP_CONCURRENCY=2
+MONITORING_HTTP_IP_GAP_MS=100
+MONITORING_HTTP_BUSY_RETRY_SECONDS=5
+MONITORING_HTTP_CONFIRMATION_JITTER_SECONDS=15
+MONITORING_HTTP_MAX_RETRY_AFTER_SECONDS=86400
+MONITORING_HTTP_429_BACKOFF_SECONDS=30
+
+Для MONITORING_INFO_CONTACT використовуйте публічну email-адресу або
+HTTPS-адресу підтримки без облікових даних, параметрів і фрагмента.
+За порожнього значення контакт не відображається. Два параметри GAP_MS
+задаються в мілісекундах. Таймаут, jitter і паузи задаються в секундах.
+Чинні MONITORING_BATCH_SIZE і MONITORING_MAX_SECONDS лишаються з
+налаштуваннями інсталяції. Їхні типові значення — 100 і 45.
+
+Контроль після викладки
+
+1. Відкрийте /monitoring-info без входу. Перевірте назву, опис і контакт.
+2. На власному контрольованому prod-сайті з активним Primary HTTP виконайте
+   ручні перевірки з картки Site та Monitoring. Звірте User-Agent
+   SmartoMonitor/2.0 (+https://access.smarto.agency/monitoring-info),
+   IP, фазові таймінги, очищення URL та копіювання діагностичного звіту.
+   Одночасний запуск для того самого монітора має відкластися без зміни
+   автоматичного статусу чи інциденту.
+3. Перевірте контрольований 429/503 із Retry-After. До кінця паузи
+   повторного запиту до origin відповіді бути не повинно. Для 503 без
+   заголовка після настання due запустіть php artisan monitoring:run,
+   звірте підтвердження збою й відновлення після повернення 200.
+   Для Cloudflare challenge очікуйте UNKNOWN. Для власного контрольованого
+   одержувача перевірте доставку через php artisan monitoring:maintenance --deliver.
+4. Поверніть чинні cron monitoring:run, monitoring:maintenance --deliver
+   і monitoring:maintenance --prune. Перевірте метрики останнього прогону
+   в Monitoring. Протягом кількох повних інтервалів звірте due lag, p95,
+   відкладення та вік Telegram-доставок.
+
+Відкат
+
+Призупиніть активність Monitoring і повністю поверніть попередній
+комплект runtime-файлів. Очистьте відповідні кеші. Додану схему можна
+залишити на місці після відкату коду.
+
+Файли для FTP (24)
+
+app/Modules/Monitoring/Console/MonitoringMaintenance.php
+app/Modules/Monitoring/Console/RunMonitoring.php
+app/Modules/Monitoring/Http/Controllers/MonitoringController.php
+app/Modules/Monitoring/Http/ManualCheckResponse.php
+app/Modules/Monitoring/Services/HttpAdmission.php
+app/Modules/Monitoring/Services/HttpProbe.php
+app/Modules/Monitoring/Services/HttpProbeDeferred.php
+app/Modules/Monitoring/Services/HttpProbeDiagnostics.php
+app/Modules/Monitoring/Services/MonitorManager.php
+app/Modules/Monitoring/Services/MonitorRunner.php
+app/Modules/Monitoring/Services/MonitoringSettings.php
+app/Modules/Monitoring/config.php
+app/Modules/Monitoring/routes/web.php
+app/Modules/Shared/Http/SafeHttp.php
+app/Modules/Site/Http/Controllers/SiteController.php
+database/migrations/2026_12_10_000001_add_monitoring_http_admission.php
+lang/en/monitoring_http.php
+lang/uk/monitoring_http.php
+resources/views/components/monitoring/evidence.blade.php
+resources/views/portal/monitoring/detail.blade.php
+resources/views/portal/monitoring/index.blade.php
+resources/views/portal/monitoring/info.blade.php
+resources/views/portal/monitoring/manual-report.blade.php
+resources/views/portal/sites/show.blade.php
+
+Файлів у пакеті разом із DEPLOY.txt — 25.

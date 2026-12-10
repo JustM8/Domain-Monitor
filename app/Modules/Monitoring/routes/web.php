@@ -3,6 +3,8 @@
 use App\Modules\Monitoring\Http\Controllers\MonitoringController;
 use Illuminate\Support\Facades\Route;
 
+Route::view('/monitoring-info', 'portal.monitoring.info')->name('monitoring.info');
+
 Route::middleware(['auth', 'active.user', 'can:monitoring.read', \App\Modules\Monitoring\Http\Middleware\MonitoringReady::class])->prefix('portal/monitoring')->name('portal.monitoring.')->group(function () {
     Route::get('/', [MonitoringController::class, 'index'])->name('index');
     Route::get('/settings', [MonitoringController::class, 'settings'])->name('settings');
